@@ -1077,7 +1077,6 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [plant-ai-biophysics-lab/imbalance_deep_regression_yield_forecasting](https://github.com/plant-ai-biophysics-lab/imbalance_deep_regression_yield_forecasting) - No description provided. `★ 2` `BSD-3-Clause`
 - [Rajeev-86/smart-crop-recommender-solution-challenge-2025](https://github.com/Rajeev-86/smart-crop-recommender-solution-challenge-2025) - AI-powered Crop Advisory System for small and marginal farmers — built for the Google Solution Challenge 2025. Recommends profitable crops using market demand prediction, soil-climate compatibility… `★ 2` `no licence`
 - [Revansiddappa02/Crop-Pield-Prediction-Using-Soil-Type](https://github.com/Revansiddappa02/Crop-Pield-Prediction-Using-Soil-Type) - Machine Learning model to accurately predict crop yield based on $\text{soil type}$ and other key agricultural and environmental factors. Aims to assist farmers and agricultural stakeholders in… `★ 2` `no licence`
-- [Ritviks21/F2-Farm-Friend-](https://github.com/Ritviks21/F2-Farm-Friend-) - An end-to-end Explainable AI (XAI) platform for Indian agriculture. Uses a Random Forest Regressor (R^2 = 0.9558) to deliver crop yield predictions, MSP-based revenue forecasting, and global SHAP… `★ 2` `MIT`
 - [ronanmccormack-ca/lstm-crop-yield-prediction](https://github.com/ronanmccormack-ca/lstm-crop-yield-prediction) - Masters thesis of the implementation of LSTM for crop yield prediction. `★ 2` `no licence`
 - [rvtagorereddy/Crop_Yield_Prediction](https://github.com/rvtagorereddy/Crop_Yield_Prediction) - The model focuses on predicting the crop yield in advance by analyzing factors like district (assuming same weather and soil parameters in a particular district), state, season, crop type using… `★ 2` `no licence`
 - [Sahil489s/Crop-Yield-Prediction-using-Machine-Learning](https://github.com/Sahil489s/Crop-Yield-Prediction-using-Machine-Learning) - Crop yield prediction with machine learning. `★ 2` `no licence`
@@ -1161,6 +1160,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [akbarzaidi/Crop-Yield-Prediction-using-Remote-Sensing-Data](https://github.com/akbarzaidi/Crop-Yield-Prediction-using-Remote-Sensing-Data) - Crop Yield Prediction using Remote Sensing Data. `★ 1` `no licence`
 - [Akhila-Dubasi/crop-yield-intelligence](https://github.com/Akhila-Dubasi/crop-yield-intelligence) - Crop yield prediction with machine learning. `★ 1` `no licence`
 - [AkhileshPant2004/Crop-Yield-Prediction](https://github.com/AkhileshPant2004/Crop-Yield-Prediction) - Deployment using Flask. `★ 1` `no licence`
+- [Akhilus26/crop-yield](https://github.com/Akhilus26/crop-yield) - Crop yield prediction. `★ 1` `no licence`
 - [aks060/indian-farming-prediction](https://github.com/aks060/indian-farming-prediction) - It will predict you the the Production of Specific Crop Using Linear Regression. `★ 1` `GPL-3.0`
 - [akshath123/CropYieldPrediction](https://github.com/akshath123/CropYieldPrediction) - Using GA to predict the features. `★ 1` `no licence`
 - [akshitanayak7/PrediCrop](https://github.com/akshitanayak7/PrediCrop) - Crop yield and price prediction. `★ 1` `no licence`
@@ -1284,6 +1284,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [DevendarMallelli/CropYieldPrediction](https://github.com/DevendarMallelli/CropYieldPrediction) - Crop yield prediction. `★ 1` `no licence`
 - [devprakashsahu348-glitch/agrosmart-ai](https://github.com/devprakashsahu348-glitch/agrosmart-ai) - Crop yield prediction with machine learning. `★ 1` `no licence`
 - [dewminigunasekera/Crop_sustainability-optimization](https://github.com/dewminigunasekera/Crop_sustainability-optimization) - Agricultural optimization, sustainability and environmental sustainability via ML predictions on crop yields. `★ 1` `no licence`
+- [Dhanush-2027/PranaDhanya](https://github.com/Dhanush-2027/PranaDhanya) - PranaDhanya-AI Powered crop and livestock managment Portal is a Java Spring Boot web application that helps farmers detect crop and livestock diseases using AI, predict crops, yields, prices, and… `★ 1` `MIT`
 - [Dhanya31-svg/Crop_Yield_Prediction_RandomForest](https://github.com/Dhanya31-svg/Crop_Yield_Prediction_RandomForest) - An end-to-end Random Forest Regression project that predicts crop yield using weather and agricultural features with feature engineering, ensemble learning, model evaluation, hyperparameter tuning… `★ 1` `no licence`
 - [dharaprajapati127-blip/Crop-Yield-Prediction-India](https://github.com/dharaprajapati127-blip/Crop-Yield-Prediction-India) - Machine Learning project to predict crop yield in India using Random Forest. `★ 1` `no licence`
 - [dheovanwa/Crop-yield-regression-deep-learning](https://github.com/dheovanwa/Crop-yield-regression-deep-learning) - No description provided. `★ 1` `no licence`
@@ -1561,6 +1562,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [RifkyFaris/Crop_Yield_Prediction](https://github.com/RifkyFaris/Crop_Yield_Prediction) - Crop yield prediction. `★ 1` `no licence`
 - [Rimsha-Bashir/crop-yield-prediction](https://github.com/Rimsha-Bashir/crop-yield-prediction) - Machine Learning Zoomcamp 2025 - MidTerm Project. `★ 1` `no licence`
 - [Rishabh124/Crop-Yeild-Prediction](https://github.com/Rishabh124/Crop-Yeild-Prediction) - Predicting the Crop Yield For the Agri-Financial Lending to Farmers. `★ 1` `no licence`
+- [Ritviks21/F2-Farm-Friend-](https://github.com/Ritviks21/F2-Farm-Friend-) - An end-to-end Explainable AI (XAI) platform for Indian agriculture. Uses a Random Forest Regressor (R^2 = 0.9558) to deliver crop yield predictions, MSP-based revenue forecasting, and global SHAP… `★ 1` `MIT`
 - [riyaaaarane/yield-lstm](https://github.com/riyaaaarane/yield-lstm) - This project focuses on predicting crop yields in five villages of Karnataka between 2007 and 2012. It uses climate data, vegetation indices, and historical yields, combining machine learning models… `★ 1` `no licence`
 - [Rklearns/AgroYield](https://github.com/Rklearns/AgroYield) - AgroYield: Reliable Crop Yield Forecasting(ML Mini Project). `★ 1` `MIT`
 - [rmokashi01/fertilizer-yield-optimization](https://github.com/rmokashi01/fertilizer-yield-optimization) - This repository contains a machine learning pipeline designed to predict crop yields and recommend the most profitable fertilizer application strategies. By analyzing soil metrics and simulating… `★ 1` `no licence`
@@ -1683,6 +1685,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [syrax-codes/AgriSense](https://github.com/syrax-codes/AgriSense) - An AI-powered dashboard for predicting crop yield in Karnataka using satellite imagery (NDVI) and historical data. `★ 1` `no licence`
 - [Tamizharasan1907/Crop_Yield_Forecast](https://github.com/Tamizharasan1907/Crop_Yield_Forecast) - Crop Yield Forecasting App. `★ 1` `no licence`
 - [tanishajain1604/Indian-Agricultural-Crop-Yield-Predictions](https://github.com/tanishajain1604/Indian-Agricultural-Crop-Yield-Predictions) - Crop yield prediction. `★ 1` `MIT`
+- [tanvi178/Sustainable-Fertilizer-Optimizer](https://github.com/tanvi178/Sustainable-Fertilizer-Optimizer) - Sustainable Fertilizer Usage Optimizer is a machine learning-based agricultural system designed to help farmers optimize fertilizer usage, predict crop yield, and promote efficient and sustainable… `★ 1` `no licence`
 - [tarachandprajapati/Crop_yield_prediction](https://github.com/tarachandprajapati/Crop_yield_prediction) - Crop_yield_prediction by using linear regression model. `★ 1` `no licence`
 - [tashifkhan/crop-mate](https://github.com/tashifkhan/crop-mate) - Next.js app offering crop recommendations, yield predictions, and insurance advice with an AI chatbot using Gemini's Gen AI API. It integrates Random Forest, KNN models, and weather risk analysis… `★ 1` `no licence`
 - [TecHAyusH6476/agri-ai](https://github.com/TecHAyusH6476/agri-ai) - Agri AI is an advanced precision agriculture platform designed to aid farmers and agricultural enthusiasts in making more informed decisions regarding crop management, pest control, and yield… `★ 1` `no licence`
@@ -2081,13 +2084,9 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [Akhil12004/Crop-Yield-prediction](https://github.com/Akhil12004/Crop-Yield-prediction) - This project focuses on building a machine learning model to accurately predict crop yields based on various environmental, soil, and geographical factors. By leveraging data science techniques, the… `no licence`
 - [akhileshvb/crop_yield_prediction](https://github.com/akhileshvb/crop_yield_prediction) - Crop yield prediction. `no licence`
 - [akhilkammila/crop-insight-backend](https://github.com/akhilkammila/crop-insight-backend) - predicts crop yields based on location, weather data, and other metrics. `no licence`
-- [Akhilus26/crop-yield](https://github.com/Akhilus26/crop-yield) - Crop yield prediction. `no licence`
 - [akhilvenk/bharat-crop-yield](https://github.com/akhilvenk/bharat-crop-yield) - Machine learning project to predict crop yields for Indian farmers. `no licence`
 - [akhnasj/Crop-Yield-Prediction](https://github.com/akhnasj/Crop-Yield-Prediction) - Data-driven machine learning for accurate crop yield forecasting. `no licence`
 - [Akhtar-Zaman/Crops-Yield-Prediction](https://github.com/Akhtar-Zaman/Crops-Yield-Prediction) - Crop yield prediction. `no licence`
 - [Akinjay0/Crop-Yield-Prediction](https://github.com/Akinjay0/Crop-Yield-Prediction) - Predicting crop yield using environmental and agricultural features. `MIT`
-- [akizaoo/agribio-intelligence](https://github.com/akizaoo/agribio-intelligence) - Agricultural data analytics project using Python for data cleaning, exploratory analysis, crop performance analysis, sustainability insights, risk analysis and yield prediction. `no licence`
-- [akkawimariam/Crop-Yield-Climate-Prediction-using-ML](https://github.com/akkawimariam/Crop-Yield-Climate-Prediction-using-ML) - Crop yield prediction with machine learning. `no licence`
-- [Akki1295/crop-yield-prediction](https://github.com/Akki1295/crop-yield-prediction) - Crop yield prediction. `Apache-2.0`
 
 Continued on [page 2](data-driven-2.md).

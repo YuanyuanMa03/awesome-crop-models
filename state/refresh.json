@@ -1,16 +1,16 @@
 {
   "last_owner_scan": {
     "cycle": 12,
-    "new_repositories": 67,
-    "observed_at": "2026-11-28T11:42:25Z",
+    "new_repositories": 97,
+    "observed_at": "2026-11-29T11:54:34Z",
     "pages": 10,
-    "remaining_accounts_or_pages": 24
+    "remaining_accounts_or_pages": 14
   },
   "last_refresh": {
     "checked_repositories": 40,
-    "known_identities": 53271,
+    "known_identities": 54762,
     "new_repositories": 0,
-    "observed_at": "2026-11-28T11:42:25Z",
+    "observed_at": "2026-11-29T11:54:34Z",
     "seed_count": 15291
   },
   "owner_cycle": 12,
@@ -149,56 +149,6 @@
     }
   ],
   "owner_queue": [
-    {
-      "kind": "org",
-      "login": "PalmStudio",
-      "page": 1
-    },
-    {
-      "kind": "user",
-      "login": "VEZY",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "openalea",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "Plant-Root-Soil-Interactions-Modelling",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "biocro",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "PIK-LPJmL",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "PSUmodeling",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "swat-model",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "pyet-org",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "Rothamsted-Models",
-      "page": 1
-    },
     {
       "kind": "org",
       "login": "VirtualPlantLab",
@@ -1163,6 +1113,10 @@
       "checked_at": "2026-10-24T08:06:24Z",
       "outcome": "public_metadata_checked"
     },
+    "Han153653/CyC2018": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "HannyYaung/Animation": {
       "checked_at": "2026-11-27T12:15:18Z",
       "outcome": "public_metadata_checked"
@@ -1221,6 +1175,10 @@
     },
     "Howling-17/CmdMMO": {
       "checked_at": "2026-11-09T11:28:26Z",
+      "outcome": "public_metadata_checked"
+    },
+    "HunnuMed/Article": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "IKWENZI/WOFOST": {
@@ -1295,6 +1253,10 @@
       "checked_at": "2026-11-17T11:50:02Z",
       "outcome": "public_metadata_checked"
     },
+    "JamieYin/APP_Team": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "JavangulaVyshnavi/crop-yield-": {
       "checked_at": "2026-11-23T12:34:35Z",
       "outcome": "public_metadata_checked"
@@ -1309,6 +1271,10 @@
     },
     "JbDev-tech/agrimeteo": {
       "checked_at": "2026-11-26T12:29:25Z",
+      "outcome": "public_metadata_checked"
+    },
+    "Jeansding/AiLearning": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "Jiang2019Code/WOFOST_crop_parameters": {
@@ -1339,6 +1305,10 @@
       "checked_at": "2026-10-23T07:22:54Z",
       "outcome": "public_metadata_checked"
     },
+    "Julius-c/Huluwa": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "Jurkkis/FS17_seasons": {
       "checked_at": "2026-10-29T09:56:28Z",
       "outcome": "public_metadata_checked"
@@ -1357,6 +1327,10 @@
     },
     "KITT3000/FarmSim_Mod_SoilMod": {
       "checked_at": "2026-10-26T08:53:10Z",
+      "outcome": "public_metadata_checked"
+    },
+    "KTMTGC/AiLearning": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "KUL-RSDA/AquaCrop": {
@@ -1522,6 +1496,10 @@
     "Louistatch/Saas": {
       "checked_at": "2026-11-25T12:51:20Z",
       "outcome": "not_found_or_inaccessible"
+    },
+    "LuckyGrx/CS-Notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
     },
     "LuisVillegas4708/AgroLuis": {
       "checked_at": "2026-11-25T12:51:20Z",
@@ -1883,6 +1861,10 @@
       "checked_at": "2026-10-22T10:39:16Z",
       "outcome": "public_metadata_checked"
     },
+    "PandaHigh/CS-NoteBook": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "Parag2705/Wheat-Yield-prediction-for-United-States-by-environmental-features": {
       "checked_at": "2026-11-04T10:53:17Z",
       "outcome": "public_metadata_checked"
@@ -1945,6 +1927,10 @@
     },
     "Pvijayadurga/crop-yield-predictor": {
       "checked_at": "2026-11-20T11:36:13Z",
+      "outcome": "public_metadata_checked"
+    },
+    "QihaoTom/Vocabulary-": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "Quamolit/2048": {
@@ -2527,6 +2513,10 @@
       "checked_at": "2026-11-19T11:37:17Z",
       "outcome": "public_metadata_checked"
     },
+    "Wangs1993/CS-Notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "Watabane/FS17_seasons": {
       "checked_at": "2026-10-30T09:59:02Z",
       "outcome": "public_metadata_checked"
@@ -2983,6 +2973,14 @@
       "checked_at": "2026-10-29T09:56:28Z",
       "outcome": "public_metadata_checked"
     },
+    "bdxdh/-": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
+    "bdxdh/Thinking-in-Java-Java-": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "beipiaocanglang/SSM-shiro": {
       "checked_at": "2026-11-27T12:15:18Z",
       "outcome": "public_metadata_checked"
@@ -3127,6 +3125,10 @@
       "checked_at": "2026-10-29T09:56:28Z",
       "outcome": "public_metadata_checked"
     },
+    "ccwwen/API_ML_AI": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "cdmuir/photosynthesis": {
       "checked_at": "2026-10-22T10:39:16Z",
       "outcome": "public_metadata_checked"
@@ -3177,6 +3179,10 @@
     },
     "chrystali2002/agmerra2dssat": {
       "checked_at": "2026-11-06T10:50:43Z",
+      "outcome": "public_metadata_checked"
+    },
+    "chungminglu/architect-awesome": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "cip8/EndtoEndCroppingSystem": {
@@ -3489,6 +3495,10 @@
     },
     "emaynard10/Crop_Yield_Analysis": {
       "checked_at": "2026-11-13T10:56:42Z",
+      "outcome": "public_metadata_checked"
+    },
+    "emdly/CS-Notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "erfanghoreishi/ml-crop-yield-predictor": {
@@ -3911,6 +3921,10 @@
       "checked_at": "2026-10-25T08:23:33Z",
       "outcome": "public_metadata_checked"
     },
+    "homerious/t-component-wiki": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "homonecloco/API": {
       "checked_at": "2026-10-31T09:36:59Z",
       "outcome": "public_metadata_checked"
@@ -3943,6 +3957,10 @@
       "checked_at": "2026-10-31T09:36:59Z",
       "outcome": "public_metadata_checked"
     },
+    "huang530/knowledgeGraph": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "huangduan2018/Mapping-Rice-Extent-Using-Satellite-Images": {
       "checked_at": "2026-11-05T10:52:57Z",
       "outcome": "public_metadata_checked"
@@ -3973,6 +3991,10 @@
     },
     "hyinhe/Burnt-and-Flooded-Crop-Benchmark-Data": {
       "checked_at": "2026-11-07T10:04:25Z",
+      "outcome": "public_metadata_checked"
+    },
+    "hyzho/Marketing": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "iamsergeo22/dotTerra": {
@@ -4239,6 +4261,10 @@
       "checked_at": "2026-11-20T11:36:13Z",
       "outcome": "public_metadata_checked"
     },
+    "jwrwst/java-summarize": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "jxlin/awesome-python": {
       "checked_at": "2026-10-25T08:23:33Z",
       "outcome": "public_metadata_checked"
@@ -4499,6 +4525,10 @@
       "checked_at": "2026-11-01T10:26:00Z",
       "outcome": "public_metadata_checked"
     },
+    "liangzisong/Java-": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "libyyu/wLua2": {
       "checked_at": "2026-11-18T11:39:20Z",
       "outcome": "public_metadata_checked"
@@ -4561,6 +4591,10 @@
     },
     "liuvei/architect": {
       "checked_at": "2026-11-27T12:15:18Z",
+      "outcome": "public_metadata_checked"
+    },
+    "liuzhangxian/architect-learning": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "llqqzz/apsimRegions": {
@@ -4641,6 +4675,10 @@
     },
     "lycHappyGit/Java-back-tech": {
       "checked_at": "2026-11-28T11:42:25Z",
+      "outcome": "public_metadata_checked"
+    },
+    "lyp19940604/java": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "lyxidontknow/EndtoEndCroppingSystem": {
@@ -4797,6 +4835,10 @@
     },
     "mdzzyyy/-biographical-notes": {
       "checked_at": "2026-11-18T11:39:20Z",
+      "outcome": "public_metadata_checked"
+    },
+    "mediaProduct2017/learn_modeling": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "melimore86/Hydrology": {
@@ -5151,6 +5193,10 @@
       "checked_at": "2026-11-01T10:26:00Z",
       "outcome": "public_metadata_checked"
     },
+    "ousp2008/Note": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "ovevans/soil-hydraulic-simulation-backup": {
       "checked_at": "2026-11-05T10:52:57Z",
       "outcome": "public_metadata_checked"
@@ -5177,6 +5223,10 @@
     },
     "para2x/biocro": {
       "checked_at": "2026-10-29T09:56:28Z",
+      "outcome": "public_metadata_checked"
+    },
+    "paulbroadmission/cs-notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "pavansathwik1101/Crop_Yield_Predictor": {
@@ -5303,6 +5353,10 @@
       "checked_at": "2026-11-13T10:56:42Z",
       "outcome": "public_metadata_checked"
     },
+    "purple-worthy/Python-Web-": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "purple9366/apsimRegions": {
       "checked_at": "2026-11-04T10:53:17Z",
       "outcome": "public_metadata_checked"
@@ -5325,6 +5379,14 @@
     },
     "qiuqiuxiaomaomi/JavaAlgorithmTree": {
       "checked_at": "2026-11-28T11:42:25Z",
+      "outcome": "public_metadata_checked"
+    },
+    "qiuqiuxiaomaomi/LinuxTree": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
+    "qiuqiuxiaomaomi/WiredtigerTree": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "qiuxiaolei/agmip-common-functions": {
@@ -5545,6 +5607,10 @@
     },
     "saiteja792/AI-Product-Prototype": {
       "checked_at": "2026-11-21T10:58:38Z",
+      "outcome": "public_metadata_checked"
+    },
+    "sakanatile/Candy-store": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "salmaouelaa/Intelligent-Agricultural-Resource-Optimization": {
@@ -5769,6 +5835,10 @@
     },
     "skeletonsec/scientific-agents": {
       "checked_at": "2026-11-07T10:04:25Z",
+      "outcome": "public_metadata_checked"
+    },
+    "skure69/AiLearning": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "skyler-dao/LearnAlgorithm": {
@@ -6015,6 +6085,10 @@
       "checked_at": "2026-10-28T09:38:19Z",
       "outcome": "public_metadata_checked"
     },
+    "trianglecat/learning": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "twistedmove/awesome-python": {
       "checked_at": "2026-10-25T08:23:33Z",
       "outcome": "public_metadata_checked"
@@ -6183,6 +6257,10 @@
       "checked_at": "2026-11-06T10:50:43Z",
       "outcome": "public_metadata_checked"
     },
+    "wenyongsong/wenyongsong.github.io": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "werwolf72/pcse": {
       "checked_at": "2026-10-29T09:56:28Z",
       "outcome": "public_metadata_checked"
@@ -6211,6 +6289,10 @@
       "checked_at": "2026-11-07T10:04:25Z",
       "outcome": "public_metadata_checked"
     },
+    "wlj5240/CS-Notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "womenkang/cs-note": {
       "checked_at": "2026-11-28T11:42:25Z",
       "outcome": "public_metadata_checked"
@@ -6225,6 +6307,10 @@
     },
     "wouterpeters/pcse": {
       "checked_at": "2026-10-26T08:53:10Z",
+      "outcome": "public_metadata_checked"
+    },
+    "wovert/iOSTutorials": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "wtJoker/suanfa": {
@@ -6283,6 +6369,14 @@
       "checked_at": "2026-11-19T11:37:17Z",
       "outcome": "public_metadata_checked"
     },
+    "xiaocaoh/javaj": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
+    "xiaocaoh/jiagou": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "xiaofang168/java-backend-graph": {
       "checked_at": "2026-11-28T11:42:25Z",
       "outcome": "public_metadata_checked"
@@ -6327,6 +6421,10 @@
       "checked_at": "2026-11-10T11:09:04Z",
       "outcome": "public_metadata_checked"
     },
+    "xuxiaoleilancy/xl-notes": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
     "xuyulou/java-architecture": {
       "checked_at": "2026-11-27T12:15:18Z",
       "outcome": "public_metadata_checked"
@@ -6357,6 +6455,10 @@
     },
     "yassinemaazaoui114-git/WaterGPT": {
       "checked_at": "2026-11-25T12:51:20Z",
+      "outcome": "public_metadata_checked"
+    },
+    "yccock/ssm-example": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "ycjung/ace-ui": {
@@ -6505,6 +6607,14 @@
     },
     "zq-dot-lab/SciencePlots": {
       "checked_at": "2026-11-10T11:09:04Z",
+      "outcome": "public_metadata_checked"
+    },
+    "zrlwoaini/architect-awesome-": {
+      "checked_at": "2026-11-29T11:54:34Z",
+      "outcome": "public_metadata_checked"
+    },
+    "zrlwoaini/architectStudy": {
+      "checked_at": "2026-11-29T11:54:34Z",
       "outcome": "public_metadata_checked"
     },
     "zs1001/zjbd": {

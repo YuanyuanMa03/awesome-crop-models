@@ -8,6 +8,9 @@ Continued from [page 1](data-driven.md). See the [contents](data-driven.md#conte
 
 #### Python (continued)
 
+- [akizaoo/agribio-intelligence](https://github.com/akizaoo/agribio-intelligence) - Agricultural data analytics project using Python for data cleaning, exploratory analysis, crop performance analysis, sustainability insights, risk analysis and yield prediction. `no licence`
+- [akkawimariam/Crop-Yield-Climate-Prediction-using-ML](https://github.com/akkawimariam/Crop-Yield-Climate-Prediction-using-ML) - Crop yield prediction with machine learning. `no licence`
+- [Akki1295/crop-yield-prediction](https://github.com/Akki1295/crop-yield-prediction) - Crop yield prediction. `Apache-2.0`
 - [Akkshat-0307/Crop-Yield-Predictor](https://github.com/Akkshat-0307/Crop-Yield-Predictor) - A Python-based tool using Linear Regression to predict agricultural crop yield based on annual rainfall data. `no licence`
 - [Akkshi-17/crop_yield_prediction](https://github.com/Akkshi-17/crop_yield_prediction) - Crop yield prediction. `no licence`
 - [AkratiNigam/CropCare](https://github.com/AkratiNigam/CropCare) - CropCare is a data-driven solution designed to empower farmers and agricultural stakeholders with actionable insights for better crop management. The project integrates machine learning, data… `no licence`
@@ -894,7 +897,6 @@ Continued from [page 1](data-driven.md). See the [contents](data-driven.md#conte
 - [Dhanavandhan2/Agriculture-Crop-Production-Yield-Prediction](https://github.com/Dhanavandhan2/Agriculture-Crop-Production-Yield-Prediction) - Crop yield prediction. `no licence`
 - [Dhanavandhan2/Crop-Yield-Prediction-Using-Weather-Data](https://github.com/Dhanavandhan2/Crop-Yield-Prediction-Using-Weather-Data) - Crop yield prediction. `no licence`
 - [dhanish0711/Seasonal-Agriculture-Performance-Analysis](https://github.com/dhanish0711/Seasonal-Agriculture-Performance-Analysis) - Analyzing seasonal agricultural performance across 4,000 farms in India using Python, Scikit-Learn, Pandas, and Streamlit. Built predictive models for crop yield and profitability with climate… `MIT`
-- [Dhanush-2027/PranaDhanya](https://github.com/Dhanush-2027/PranaDhanya) - PranaDhanya-AI Powered crop and livestock managment Portal is a Java Spring Boot web application that helps farmers detect crop and livestock diseases using AI, predict crops, yields, prices, and… `MIT`
 - [dhanush2610/Crop-Yield-Prediction-using-Machine-Learning](https://github.com/dhanush2610/Crop-Yield-Prediction-using-Machine-Learning) - Crop yield prediction with machine learning. `no licence`
 - [dhanushkarthik-kr/Crop-Yield-Prediction](https://github.com/dhanushkarthik-kr/Crop-Yield-Prediction) - Crop yield prediction. `no licence`
 - [dhanuvagman006/CropPrediction](https://github.com/dhanuvagman006/CropPrediction) - Crop yield prediction with machine learning. `no licence`
@@ -2022,6 +2024,5 @@ Continued from [page 1](data-driven.md). See the [contents](data-driven.md#conte
 - [LidetuTadesse/Suitable_crop_recommendation_and_Yield_predition](https://github.com/LidetuTadesse/Suitable_crop_recommendation_and_Yield_predition) - An end-to-end machine learning project for crop suitability recommendation and yield prediction in Ethiopia. It integrates soil, climate, and agronomic data, applies robust preprocessing and feature… `no licence`
 - [LightningBoltz21/DeepHarvest](https://github.com/LightningBoltz21/DeepHarvest) - Agricultural commodity yield and price prediction for traders and farmers. `no licence`
 - [likhith2853/Crop-Yield-prediction-and-optimal-crop-recommendation](https://github.com/likhith2853/Crop-Yield-prediction-and-optimal-crop-recommendation) - Crop yield prediction. `no licence`
-- [likhitha2223/Crop-Yield-Predictor](https://github.com/likhitha2223/Crop-Yield-Predictor) - Crop yield prediction. `no licence`
 
 Continued on [page 3](data-driven-3.md).

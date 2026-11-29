@@ -164,7 +164,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 
 #### C++
 
-- [openalea/lpy](https://github.com/openalea/lpy) - An open source python version of the Lindenmayer Systems. `★ 101` `custom licence`
+- [openalea/lpy](https://github.com/openalea/lpy) - An open source python version of the Lindenmayer Systems. `★ 102` `custom licence`
 - [openalea/plantgl](https://github.com/openalea/plantgl) - Geometry tools for building and analyzing virtual plant representations. `★ 81` `custom licence`
 - [ARPA-SIMC/agrolib](https://github.com/ARPA-SIMC/agrolib) - Agrolib are a set of libraries for agrometeorological modeling and climate analysis. They include a numerical solution for three-dimensional water and heat flow in the soil, water balance… `★ 12` `LGPL-3.0`
 - [openalea/StructureAnalysis](https://github.com/openalea/StructureAnalysis) - Plant structure analysis. `★ 5` `no licence`
@@ -247,7 +247,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 - [openalea-incubator/lightvegemanager](https://github.com/openalea-incubator/lightvegemanager) - Light management tool for plant modelling. `★ 4` `custom licence`
 - [openalea-incubator/plantfusion](https://github.com/openalea-incubator/plantfusion) - API for mixed crop modelling. `★ 4` `custom licence`
 - [openalea/core](https://github.com/openalea/core) - Core functionality of openalea. `★ 4` `custom licence`
-- [openalea/metafspm](https://github.com/openalea/metafspm) - Components and coupling infrastructure for functional-structural plant models. `★ 4` `custom licence`
+- [openalea/metafspm](https://github.com/openalea/metafspm) - Components and coupling infrastructure for functional-structural plant models. `★ 3` `custom licence`
 - [AgriculturalModelExchangeInitiative/LLM4Crop](https://github.com/AgriculturalModelExchangeInitiative/LLM4Crop) - LLM4Crop is a Python workflow to transform crop model components from any languages/platforms to any languages/platforms supported by Crop2ML. To perform the transformation, LLM4Crop documents and… `★ 2` `MIT`
 - [APSIMInitiative/CropGen](https://github.com/APSIMInitiative/CropGen) - Crop design optimisation platform coupling the APSIM sorghum model with an optimiser to quantify trade-offs of cropping strategies. `★ 2` `no licence`
 - [prakau/PyCIAT](https://github.com/prakau/PyCIAT) - Python Crop Impact Assessment Tool (PyCIAT): A framework for climate change impact assessment on crop production. `★ 2` `custom licence`

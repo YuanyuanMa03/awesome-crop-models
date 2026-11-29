@@ -8,6 +8,7 @@ Continued from [page 2](data-driven-2.md). See the [contents](data-driven.md#con
 
 #### Python (continued)
 
+- [likhitha2223/Crop-Yield-Predictor](https://github.com/likhitha2223/Crop-Yield-Predictor) - Crop yield prediction. `no licence`
 - [likitha-2829/Crop-yield-prediction-using-machine-learning-mac](https://github.com/likitha-2829/Crop-yield-prediction-using-machine-learning-mac) - Crop yield prediction with machine learning. `no licence`
 - [lilou9221/mcgill_team2_capstone](https://github.com/lilou9221/mcgill_team2_capstone) - Crop yield prediction. `no licence`
 - [LilPhantum/Crop-Yield-Prediction-System](https://github.com/LilPhantum/Crop-Yield-Prediction-System) - Machine learning-based crop yield prediction system for West Africa using ensemble models Random Forest, Gradient Boosting, Ridge Regression. Trained on 12 African countries 2,776 samples, 1990-2013… `no licence`
