@@ -673,6 +673,7 @@ Continued from [page 2](data-driven-2.md). See the [contents](data-driven.md#con
 - [NwachukwuSarah/ml-crop-yield-prediction](https://github.com/NwachukwuSarah/ml-crop-yield-prediction) - Crop yield prediction ML pipeline — CipherSense AI Technical Assessment . Link to Model: (https://drive.google.com/file/d/13mkfw04rB2gucKwupAAh73hiPRaU28Hq/view?usp=drive_link). `no licence`
 - [oaolatunji12/Nigeria-Crop-Yield-Prediction](https://github.com/oaolatunji12/Nigeria-Crop-Yield-Prediction) - Machine learning-based crop yield prediction system for Nigeria using crop production, climate, and soil data to support data-driven agricultural decision-making. `no licence`
 - [Obita6032/SMART-CROP-YIELD-PREDICTOR](https://github.com/Obita6032/SMART-CROP-YIELD-PREDICTOR) - Crop yield prediction. `no licence`
+- [ochieng-frankline/Crop_Yield_Prediction_Model](https://github.com/ochieng-frankline/Crop_Yield_Prediction_Model) - Machine learning project for predicting crop yield using multiple linear regression. `no licence`
 - [OD-EDWARD/crop-yield-prediction](https://github.com/OD-EDWARD/crop-yield-prediction) - Crop yield prediction. `no licence`
 - [OdedaraBhavesh/Crop_Yield_Predictor](https://github.com/OdedaraBhavesh/Crop_Yield_Predictor) - 🌾 Yield Prediction using Machine Learning. `no licence`
 - [oderenivskyi/combine-harvest-prediction](https://github.com/oderenivskyi/combine-harvest-prediction) - Crop yield prediction with machine learning. `no licence`
@@ -726,7 +727,6 @@ Continued from [page 2](data-driven-2.md). See the [contents](data-driven.md#con
 - [Oyebamiji-Micheal/Estimating-the-Yield-of-Digital-Green-Crop](https://github.com/Oyebamiji-Micheal/Estimating-the-Yield-of-Digital-Green-Crop) - An active competition on Zindi which involves estimating the crop yield for farms in India with a focus on Bayesian Optimization. `MIT`
 - [Oyebamiji-Micheal/Prediction-of-Agricultural-Crop-Yield-CSC476-Project](https://github.com/Oyebamiji-Micheal/Prediction-of-Agricultural-Crop-Yield-CSC476-Project) - Development of Machine Learning Driven Prediction of Tropical Agricultural Produce in Nigeria (Food Crop). `MIT`
 - [oyewoleayomide02/crop_prediction](https://github.com/oyewoleayomide02/crop_prediction) - Developed a system for predicting crop yields by analyzing environmental variables including temperature, rainfall, humidity, and soil data using GIS technologies. `no licence`
-- [Oyoo-Frankline/Crop_Yield_Prediction_Model](https://github.com/Oyoo-Frankline/Crop_Yield_Prediction_Model) - Machine learning project for predicting crop yield using multiple linear regression. `no licence`
 - [paavamaani/Crop-Yield-Estimator](https://github.com/paavamaani/Crop-Yield-Estimator) - Crop yield prediction. `no licence`
 - [pabodaR/crop-yield-prediction](https://github.com/pabodaR/crop-yield-prediction) - Crop yield prediction. `no licence`
 - [pacifiquecorw-svg/CAT-CROP-YIELD-PREDICTION](https://github.com/pacifiquecorw-svg/CAT-CROP-YIELD-PREDICTION) - Crop yield prediction. `no licence`
@@ -1547,6 +1547,7 @@ Continued from [page 2](data-driven-2.md). See the [contents](data-driven.md#con
 - [santhoshkumargolla32/Hybrid-ML-Model-for-Crop-Yield-Prediction](https://github.com/santhoshkumargolla32/Hybrid-ML-Model-for-Crop-Yield-Prediction) - Hybrid ML Model for Crop Yield Prediction. `no licence`
 - [santosh-koliwad/ai-smart-crop-yield-prediction](https://github.com/santosh-koliwad/ai-smart-crop-yield-prediction) - AI-powered crop yield prediction and crop recommendation system built with Django, Python, and Machine Learning. `no licence`
 - [santosh-raj-n/Yield-AI](https://github.com/santosh-raj-n/Yield-AI) - Crop prediction system. `no licence`
+- [Santosh202007/DS_S7_T7_AI-Crop-Yield-Forecast](https://github.com/Santosh202007/DS_S7_T7_AI-Crop-Yield-Forecast) - Crop yield prediction with machine learning. `no licence`
 - [Santtu777/Playground-Series---Season-3--Episode-14](https://github.com/Santtu777/Playground-Series---Season-3--Episode-14) - Kaggle Playground S3E14 solution — benchmarks 10 regression models and a LightGBM/GBM/RF/CatBoost voting ensemble to predict wild blueberry crop yield from pollination and environmental features. `MIT`
 - [santu6471/D-crop_yield_prediction_ml1](https://github.com/santu6471/D-crop_yield_prediction_ml1) - This project focuses on predicting crop yield using Machine Learning techniques. The model analyzes features such as rainfall, temperature, soil nutrients, and environmental conditions to estimate… `no licence`
 - [Sany20/Crop_yield_production_in_India](https://github.com/Sany20/Crop_yield_production_in_India) - This repository includes a project that predicts the crop production in India. `no licence`
@@ -2023,6 +2024,5 @@ Continued from [page 2](data-driven-2.md). See the [contents](data-driven.md#con
 - [Sravya-Parsha/Crop-Yield-Prediction](https://github.com/Sravya-Parsha/Crop-Yield-Prediction) - Crop yield prediction. `no licence`
 - [sree453/crop-yield-forecast-dashboard-ML-](https://github.com/sree453/crop-yield-forecast-dashboard-ML-) - Machine Learning-powered Crop Yield Forecast Dashboard built with Streamlit, Scikit-Learn, and Regression Models for agricultural yield prediction. `no licence`
 - [sreea42c1/Crop_Yield_Prediction](https://github.com/sreea42c1/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
-- [sreejareddypinninti/ANKUR](https://github.com/sreejareddypinninti/ANKUR) - Automated Crop Yield Prediction. `no licence`
 
 Continued on [page 4](data-driven-4.md).

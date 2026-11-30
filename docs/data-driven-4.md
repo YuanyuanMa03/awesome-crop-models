@@ -8,6 +8,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 
 #### Python (continued)
 
+- [sreejareddypinninti/ANKUR](https://github.com/sreejareddypinninti/ANKUR) - Automated Crop Yield Prediction. `no licence`
 - [Sreejavedururu/Agriculture-crop-selection-and-yield-forecasting-using-machine-learning-techniques](https://github.com/Sreejavedururu/Agriculture-crop-selection-and-yield-forecasting-using-machine-learning-techniques) - Crop yield prediction with machine learning. `no licence`
 - [sreelakshmi1512/Crop_Yield_Prediction](https://github.com/sreelakshmi1512/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
 - [SreelakshmiSuresh05/Agricultural-Crop-Yield-Prediction](https://github.com/SreelakshmiSuresh05/Agricultural-Crop-Yield-Prediction) - Crop yield prediction. `no licence`

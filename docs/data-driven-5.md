@@ -652,7 +652,6 @@ Continued from [page 4](data-driven-4.md). See the [contents](data-driven.md#con
 - [santanuremote/Crop-Yield-Prediction-Using-Farm-Level-Agricultural-Data](https://github.com/santanuremote/Crop-Yield-Prediction-Using-Farm-Level-Agricultural-Data) - Crop yield prediction. `no licence`
 - [santhi-sagar/crop-yield-prediction-dataset](https://github.com/santhi-sagar/crop-yield-prediction-dataset) - Crop yield prediction. `no licence`
 - [Santhiyaa07/crop-yield-prediction](https://github.com/Santhiyaa07/crop-yield-prediction) - Crop yield prediction and sowing recommondation. `no licence`
-- [Santosh202007/DS_S7_T7_AI-Crop-Yield-Forecast](https://github.com/Santosh202007/DS_S7_T7_AI-Crop-Yield-Forecast) - Crop yield prediction with machine learning. `no licence`
 - [santu6471/D-crop_yield_prediction_ml](https://github.com/santu6471/D-crop_yield_prediction_ml) - This project focuses on predicting crop yield using Machine Learning techniques. The model analyzes features such as rainfall, temperature, soil nutrients, and environmental conditions to estimate… `no licence`
 - [saran121/-CROP-YIELD-PREDICTION-USING-DEEP-LEARNING](https://github.com/saran121/-CROP-YIELD-PREDICTION-USING-DEEP-LEARNING) - The project addresses the critical challenge in agriculture of accurately forecasting crop yields. Existing methods often lack precision and struggle to account for various factors influencing crop… `no licence`
 - [sargunaraja/Uzhavan-Nanban](https://github.com/sargunaraja/Uzhavan-Nanban) - Uzhavan Nanban — Smart Farm Assistant: A multilingual (English/Tamil/Hindi) web app helping farmers with crop yield prediction, pest alerts, market price tracking, seasonal advisory, and income… `no licence`
@@ -1954,7 +1953,7 @@ Continued from [page 4](data-driven-4.md). See the [contents](data-driven.md#con
 - [vedpiyush93-stack/maize-gxe-prediction](https://github.com/vedpiyush93-stack/maize-gxe-prediction) - Our Genomes-to-Fields entry predicting maize yield across genotypes and environments, written as a reproducible pipeline. `no licence`
 - [vvandavasi-source/corn-yield-prediction-ml](https://github.com/vvandavasi-source/corn-yield-prediction-ml) - County-level corn yield prediction using remote sensing and machine learning. `no licence`
 - [walter45oyugi/crop-model-ai-workflow](https://github.com/walter45oyugi/crop-model-ai-workflow) - Maize yield prediction with machine learning. `no licence`
-- [walterhamptonIII/cropyieldmodel](https://github.com/walterhamptonIII/cropyieldmodel) - Created a machine learning model that predicts bushel yield of corn in the US corn belt. `no licence`
+- [walterhamptonIII/Crop-Yield-Model](https://github.com/walterhamptonIII/Crop-Yield-Model) - Created a machine learning model that predicts bushel yield of corn in the US corn belt. `no licence`
 - [wamanagba/Maize-Yield-Analysis](https://github.com/wamanagba/Maize-Yield-Analysis) - Maize yield prediction with machine learning. `no licence`
 - [Wanjiru-1/crop-yield-prediction](https://github.com/Wanjiru-1/crop-yield-prediction) - Machine Learning model for predicting maize yields in Kenya using satellite data. `custom licence`
 - [wdbastidas/Prediccion-de-Rendimiento-de-Cultivos-de-Maiz-mediante-EDA-y-ML](https://github.com/wdbastidas/Prediccion-de-Rendimiento-de-Cultivos-de-Maiz-mediante-EDA-y-ML) - Este informe presenta un análisis exploratorio (EDA) y un modelo predictivo de Machine Learning en Python para estimar el rendimiento de cultivos de maíz. Incluye limpieza de datos, visualizaciones… `no licence`
@@ -1975,5 +1974,6 @@ Continued from [page 4](data-driven-4.md). See the [contents](data-driven.md#con
 - [JohMast/cornXplain](https://github.com/JohMast/cornXplain) - An app for explainable and interactive crop modeling, contribution to the ML4Earth-Hackathon-2022. `★ 6` `no licence`
 - [joycezw/yield_prediction](https://github.com/joycezw/yield_prediction) - To predict corn yield based on historical yield and weather information. `★ 5` `no licence`
 - [AramburuMerlos/SSA_maize_management](https://github.com/AramburuMerlos/SSA_maize_management) - Effect of agronomic management practices on maize yields in Sub-Saharan Africa. `★ 4` `no licence`
+- [yhaochen/Climate_CornYield](https://github.com/yhaochen/Climate_CornYield) - No description provided. `★ 2` `no licence`
 
 Continued on [page 6](data-driven-6.md).

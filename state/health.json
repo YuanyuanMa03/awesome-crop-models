@@ -1,29 +1,29 @@
 {
   "all_github_coverage_verified": false,
-  "attempted_at": "2026-11-29T11:54:34Z",
+  "attempted_at": "2026-11-30T13:35:50Z",
   "coverage_gaps": {
-    "historical": 336,
+    "historical": 338,
     "recent": 66
   },
-  "finished_at": "2026-11-29T11:59:52Z",
-  "last_healthy_at": "2026-11-29T11:54:34Z",
+  "finished_at": "2026-11-30T13:42:42Z",
+  "last_healthy_at": "2026-11-30T13:35:50Z",
   "last_historical_pass_at": null,
   "maintainer_accounts": {
     "cycle": 12,
-    "new_repositories": 97,
-    "observed_at": "2026-11-29T11:54:34Z",
+    "new_repositories": 124,
+    "observed_at": "2026-11-30T13:35:50Z",
     "pages": 10,
-    "remaining_accounts_or_pages": 14
+    "remaining_accounts_or_pages": 5
   },
-  "new_repository_identities": 1593,
+  "new_repository_identities": 1597,
   "owner_listing_gaps": 0,
   "pending_search_jobs": {
-    "historical": 10,
-    "recent": 3
+    "historical": 8,
+    "recent": 4
   },
-  "previous_healthy_at": "2026-11-28T11:42:25Z",
+  "previous_healthy_at": "2026-11-29T11:54:34Z",
   "recent_search": {
-    "completed_windows": 565,
+    "completed_windows": 567,
     "coverage_gaps": [
       {
         "cycle": 2,
@@ -663,22 +663,22 @@
     "cycle_end": "2026-10-22T11:09:10Z",
     "cycle_start": "2026-09-22T11:09:10Z",
     "cycle_started_at": "2026-10-22T11:09:10Z",
-    "discovered_repositories": 1592,
-    "observed_at": "2026-11-29T11:54:34Z",
+    "discovered_repositories": 1583,
+    "observed_at": "2026-11-30T13:35:50Z",
     "plan_completed": false,
-    "remaining_jobs": 3,
+    "remaining_jobs": 4,
     "requests": 20,
     "status": "partial",
     "unresolved_gap_count": 66
   },
   "refresh": {
     "checked_repositories": 40,
-    "known_identities": 54762,
+    "known_identities": 56355,
     "new_repositories": 0,
-    "observed_at": "2026-11-29T11:54:34Z",
+    "observed_at": "2026-11-30T13:35:50Z",
     "seed_count": 15291
   },
   "requests": 160,
   "status": "partial_budget",
-  "tracked_repositories": 56355
+  "tracked_repositories": 57952
 }

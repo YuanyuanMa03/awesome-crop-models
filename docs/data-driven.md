@@ -20,7 +20,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
     - [Go](#general-crop-go) (1)
     - [Hack](#general-crop-hack) (15)
     - [Java](#general-crop-java) (26)
-    - [JavaScript](#general-crop-javascript) (361)
+    - [JavaScript](#general-crop-javascript) (360)
     - [Kotlin](#general-crop-kotlin) (2)
     - [Lua](#general-crop-lua) (1)
     - [MATLAB](#general-crop-matlab) (6)
@@ -28,7 +28,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
     - [PHP](#general-crop-php) (22)
     - [Pkl](#general-crop-pkl) (1)
     - [PLpgSQL](#general-crop-plpgsql) (2)
-    - [Python](#general-crop-python) (6104)
+    - [Python](#general-crop-python) (6106)
     - [R](data-driven-4.md#general-crop-r) (106)
     - [Rust](data-driven-4.md#general-crop-rust) (2)
     - [Shell](data-driven-4.md#general-crop-shell) (1)
@@ -40,7 +40,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
     - [Visual Basic](data-driven-4.md#general-crop-visual-basic) (1)
     - [Vue](data-driven-4.md#general-crop-vue) (3)
     - [Wolfram Language](data-driven-4.md#general-crop-wolfram-language) (1)
-    - [Other](data-driven-4.md#general-crop-other) (1893)
+    - [Other](data-driven-4.md#general-crop-other) (1892)
   - [Rice](data-driven-5.md#rice) (327)
     - [C++](data-driven-5.md#rice-cplusplus) (3)
     - [Dart](data-driven-5.md#rice-dart) (1)
@@ -411,7 +411,6 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [rohitdeore2151/Smart-Agriculture-MLOps](https://github.com/rohitdeore2151/Smart-Agriculture-MLOps) - End-to-end smart agriculture platform using Machine Learning, FastAPI, React, and MLOps for crop, fertilizer, irrigation, price, and yield predictions. `★ 1` `no licence`
 - [sakarmoharil21-oss/crop-yield-prediction-adv](https://github.com/sakarmoharil21-oss/crop-yield-prediction-adv) - precision crop yield prediction. `★ 1` `no licence`
 - [sanapala-krishnakanth/Agri-heat](https://github.com/sanapala-krishnakanth/Agri-heat) - Crop yield prediction with machine learning. `★ 1` `no licence`
-- [Sanketbacchanna/Crop-Yield-Market-Price-Prediction-System](https://github.com/Sanketbacchanna/Crop-Yield-Market-Price-Prediction-System) - 🌾 Crop Yield & Market Price Prediction Portal is a machine learning-based web application that predicts crop yield and market prices using agricultural, weather, soil, and historical data. It… `★ 1` `no licence`
 - [SanthoshKumar1714/HarvestIQ-An-Intelligent-Crop-Yield-Predictor-SIH2025](https://github.com/SanthoshKumar1714/HarvestIQ-An-Intelligent-Crop-Yield-Predictor-SIH2025) - Crop yield prediction. `★ 1` `no licence`
 - [Soumyareddy2004/AgriVerse](https://github.com/Soumyareddy2004/AgriVerse) - AI-powered smart farming platform that integrates crop health monitoring, yield prediction models, and an agro-marketplace with affiliate marketing opportunities. It empowers farmers and… `★ 1` `no licence`
 - [suryagokvarpu1-coder/Agri-Ai-](https://github.com/suryagokvarpu1-coder/Agri-Ai-) - Crop yield prediction with machine learning. `★ 1` `no licence`
@@ -896,6 +895,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [tanmayjain69/Crop-Yield-Prediction](https://github.com/tanmayjain69/Crop-Yield-Prediction) - Prediction of the yield of the crop in an area in the basis of different factors. `★ 6` `no licence`
 - [ucg-uv/CropModels-Egypt-EOAfrica](https://github.com/ucg-uv/CropModels-Egypt-EOAfrica) - Models for Crop type mapping and yield retrieval for wheat and rice in Nile Delta. `★ 6` `MIT`
 - [viditgarg1999/Farmer-s-Advisor](https://github.com/viditgarg1999/Farmer-s-Advisor) - A Mobile and Web application using which farmers can analyze the crops yield in the given set of environmental conditions. `★ 6` `no licence`
+- [WUR-AI/AgML-CY-Bench-Modeling](https://github.com/WUR-AI/AgML-CY-Bench-Modeling) - Modeling and evaluation code for benchmarking AI crop yield forecasting on CY-Bench (paper companion). Results: https://wur-ai.github.io/AgML-CY-Bench-dashboard/. `★ 6` `custom licence`
 - [yabsera-e/Crop-Segmentation-Yield-Estimation](https://github.com/yabsera-e/Crop-Segmentation-Yield-Estimation) - The project was designed to develop a deep learning based convolutional neural network(CNN) model using satellite imageries of farmlands for the identification of crop types from images through a… `★ 6` `no licence`
 - [2000pawan/Crop-Predictions](https://github.com/2000pawan/Crop-Predictions) - "Excited to share my latest project on LinkedIn: a crop yield prediction ML model deployed with Streamlit! 🌱 Leveraging the power of Stochastic Gradient Descent regression(SGD) algorithm, this… `★ 5` `MIT`
 - [aditisinghxd/TIME-SERIES-ANALYSIS-OF-AGRICULTURAL-DATA-WHEAT-RICE-AND-MAIZE](https://github.com/aditisinghxd/TIME-SERIES-ANALYSIS-OF-AGRICULTURAL-DATA-WHEAT-RICE-AND-MAIZE) - With decreasing food security around the world, crop yield forecasting is crucial for proper planning and policymaking in the agriculture sector of the country. The present study was undertaken to… `★ 5` `no licence`
@@ -913,7 +913,6 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [Vamshireddy199/Crop-Yield-Prediction-using-Integrated-Multi-Stage-Transformer-Model](https://github.com/Vamshireddy199/Crop-Yield-Prediction-using-Integrated-Multi-Stage-Transformer-Model) - Crop yield prediction with machine learning. `★ 5` `no licence`
 - [Varsha-Jaiswal/H60-Yield-Prediction](https://github.com/Varsha-Jaiswal/H60-Yield-Prediction) - This model is designed to predict the production of enormous number of crops produced across India in different seasons. It will provide a crisp detail to the farmers that what crops are beneficial… `★ 5` `no licence`
 - [Vijayyadav05/Crop-Production-Prediction-in-India--ML](https://github.com/Vijayyadav05/Crop-Production-Prediction-in-India--ML) - The Crop Production Prediction project aims to forecast crop yields in India using historical data on weather, soil conditions, and agricultural practices. This project utilizes machine learning… `★ 5` `no licence`
-- [WUR-AI/AgML-CY-Bench-Modeling](https://github.com/WUR-AI/AgML-CY-Bench-Modeling) - Modeling and evaluation code for benchmarking AI crop yield forecasting on CY-Bench (paper companion). Results: https://wur-ai.github.io/AgML-CY-Bench-dashboard/. `★ 5` `custom licence`
 - [adityapichikala/Crop-Yield-prediction](https://github.com/adityapichikala/Crop-Yield-prediction) - Crop yield prediction. `★ 4` `no licence`
 - [Ajay-Kumar-Jaiswal/state-wise-crop-production-analysis](https://github.com/Ajay-Kumar-Jaiswal/state-wise-crop-production-analysis) - State-wise analysis and machine learning-based prediction of crop production trends in India using Python. `★ 4` `no licence`
 - [akkaneko/africa-crop-yield](https://github.com/akkaneko/africa-crop-yield) - Crop yield prediction with machine learning. `★ 4` `no licence`
@@ -940,6 +939,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [tingfeng347/crops_predict](https://github.com/tingfeng347/crops_predict) - Crop yield prediction with machine learning. `★ 4` `no licence`
 - [Tinu01kumar/Crop_prediction_ml_pipeline](https://github.com/Tinu01kumar/Crop_prediction_ml_pipeline) - ⭐⭐⭐Predict crop yields in India using ML. Utilizes a comprehensive pipeline for data ingestion, preprocessing, training, and prediction and deployed on AWS EC2.⭐⭐⭐. `★ 4` `no licence`
 - [Wang-Shengzhe/TCN_DANN-Crops-Growth-Prediction](https://github.com/Wang-Shengzhe/TCN_DANN-Crops-Growth-Prediction) - code for TCN_DANN. `★ 4` `no licence`
+- [yz-wang99/global-crop-yield-code](https://github.com/yz-wang99/global-crop-yield-code) - No description provided. `★ 4` `custom licence`
 - [Abhip2109/Crop-Yield-Analysis-Prediction](https://github.com/Abhip2109/Crop-Yield-Analysis-Prediction) - Predict crop yields in India using machine learning on data from 1997-2020. This project provides yield forecasts based on weather, soil, and fertilizer data, along with actionable recommendations… `★ 3` `no licence`
 - [Aghawafaabbass/OmniTerra-Global-M](https://github.com/Aghawafaabbass/OmniTerra-Global-M) - A Multi-Modal Spatio-Temporal Transformer Framework for Global Yield Intelligence & Carbon Modeling. `★ 3` `no licence`
 - [alok-108/smart-agriculture-ai](https://github.com/alok-108/smart-agriculture-ai) - AI-based Smart Agriculture system with disease detection, crop recommendation, yield prediction, soil fertility classification, and NDVI simulation. `★ 3` `no licence`
@@ -990,7 +990,6 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [WestonAnderson/yld-fcsts](https://github.com/WestonAnderson/yld-fcsts) - ENSO-based crop yield forecasts. `★ 3` `no licence`
 - [YoungCoderQuest/Crop-Yeild-Prediction](https://github.com/YoungCoderQuest/Crop-Yeild-Prediction) - GitHub repo for Crop Yield Prediction using Decision Trees, SVR, KNN, and ensemble models (XGBoost, AdaBoost, Gradient Boosting). Features data preprocessing, model training, hyperparameter tuning… `★ 3` `no licence`
 - [YuvashreeSugumar/Crop-Yield-Prediction](https://github.com/YuvashreeSugumar/Crop-Yield-Prediction) - Predicting agricultural crop yield using regression models. `★ 3` `no licence`
-- [yz-wang99/global-crop-yield-code](https://github.com/yz-wang99/global-crop-yield-code) - No description provided. `★ 3` `custom licence`
 - [ZDH4869/Meteorology-Assisted-Crop-Yield-Prediction](https://github.com/ZDH4869/Meteorology-Assisted-Crop-Yield-Prediction) - Crop yield prediction. `★ 3` `MIT`
 - [1543siddhant/StateWise-Yield-prediction](https://github.com/1543siddhant/StateWise-Yield-prediction) - State and Yield prediction based on the type of Crop. Ref-Black Rock (American multinational investment company) Hackathon. Crop Recommendation Model. `★ 2` `no licence`
 - [611noorsaeed/crop-yield-predictor](https://github.com/611noorsaeed/crop-yield-predictor) - Crop yield prediction. `★ 2` `no licence`
@@ -1597,6 +1596,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [sanath-2512/cropyeild_ml](https://github.com/sanath-2512/cropyeild_ml) - Crop yield prediction with machine learning. `★ 1` `no licence`
 - [sanchitbajaj123/ECO-INNOVATIVE](https://github.com/sanchitbajaj123/ECO-INNOVATIVE) - Eco Innovate is a pioneering project dedicated to transforming agricultural practices through the application of cutting-edge deep learning techniques. Developed using Keras and TensorFlow… `★ 1` `no licence`
 - [sanchitj3099/Crop-Yield-Prediction-Comparison-using-Machine-Learning-and-Deep-Learning-Techniques](https://github.com/sanchitj3099/Crop-Yield-Prediction-Comparison-using-Machine-Learning-and-Deep-Learning-Techniques) - Crop yield prediction with machine learning. `★ 1` `no licence`
+- [Sanketbacchanna/Crop-Yield-Market-Price-Prediction-System](https://github.com/Sanketbacchanna/Crop-Yield-Market-Price-Prediction-System) - 🌾 Crop Yield & Market Price Prediction Portal is a machine learning-based web application that predicts crop yield and market prices using agricultural, weather, soil, and historical data. It… `★ 1` `no licence`
 - [Sarthakagarwal22/crop-yield-predictor](https://github.com/Sarthakagarwal22/crop-yield-predictor) - Crop yield prediction. `★ 1` `no licence`
 - [sarukesh2218/Smart-Crop-Yield-Prediction-System](https://github.com/sarukesh2218/Smart-Crop-Yield-Prediction-System) - Crop yield prediction. `★ 1` `no licence`
 - [sathwikjbhat2006-dot/crop-yield-prediction-xai](https://github.com/sathwikjbhat2006-dot/crop-yield-prediction-xai) - Explainable AI framework for crop yield prediction. `★ 1` `no licence`
