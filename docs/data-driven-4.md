@@ -8,6 +8,8 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 
 #### Python (continued)
 
+- [sree453/crop-yield-forecast-dashboard-ML-](https://github.com/sree453/crop-yield-forecast-dashboard-ML-) - Machine Learning-powered Crop Yield Forecast Dashboard built with Streamlit, Scikit-Learn, and Regression Models for agricultural yield prediction. `no licence`
+- [sreea42c1/Crop_Yield_Prediction](https://github.com/sreea42c1/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
 - [sreejareddypinninti/ANKUR](https://github.com/sreejareddypinninti/ANKUR) - Automated Crop Yield Prediction. `no licence`
 - [Sreejavedururu/Agriculture-crop-selection-and-yield-forecasting-using-machine-learning-techniques](https://github.com/Sreejavedururu/Agriculture-crop-selection-and-yield-forecasting-using-machine-learning-techniques) - Crop yield prediction with machine learning. `no licence`
 - [sreelakshmi1512/Crop_Yield_Prediction](https://github.com/sreelakshmi1512/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
@@ -141,7 +143,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [sunderrajd/Crop_Yield_Prediction](https://github.com/sunderrajd/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
 - [Suneeth12/crop-yield-prediction](https://github.com/Suneeth12/crop-yield-prediction) - Crop yield prediction. `MIT`
 - [sunkarasnigdha/Crop-yield-prediction-using-ML](https://github.com/sunkarasnigdha/Crop-yield-prediction-using-ML) - Crop yield prediction with machine learning. `Apache-2.0`
-- [Supercola07/Crop_residue_cover](https://github.com/Supercola07/Crop_residue_cover) - Code for manuscript entitled “Long-term soil improvement through crop residue cover delivers greater climate resilience to crop yields than currently estimated”. `no licence`
+- [Supercola07/Crop_residue_cover](https://github.com/Supercola07/Crop_residue_cover) - Code for manuscript entitled “Long-term soil improvement through crop residue cover delivers greater climate resilience to crop yields than currently estimated”. `no licence` `not found or inaccessible`
 - [supermarmar/crop_modelling](https://github.com/supermarmar/crop_modelling) - Crop yield prediction. `no licence`
 - [supragnasri/crop_recommendation_yield_prediction_app](https://github.com/supragnasri/crop_recommendation_yield_prediction_app) - AI-based crop recommendation and yield prediction system built using Streamlit and machine learning. It analyzes soil nutrients and weather conditions to suggest suitable crops and estimate yield… `no licence`
 - [supragnasri/crop_recommendation_yield_prediction_system](https://github.com/supragnasri/crop_recommendation_yield_prediction_system) - Developed a machine learning system that recommends suitable crops based on soil nutrients and environmental factors and predicts crop yield using historical agricultural data. Implemented multiple… `no licence`
@@ -427,7 +429,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [ushasri2005/Crop-yield-prediction](https://github.com/ushasri2005/Crop-yield-prediction) - Crop yield prediction. `no licence`
 - [usman-codez/Crop_Yield_Prediction](https://github.com/usman-codez/Crop_Yield_Prediction) - Crop yield prediction. `no licence`
 - [usmust/Crop--yield--estimator-](https://github.com/usmust/Crop--yield--estimator-) - Crop yield prediction. `no licence`
-- [UssamaBarki/Crop_Yield_Forecasting](https://github.com/UssamaBarki/Crop_Yield_Forecasting) - A Multilayer Perceptron (MLP) machine learning model for crop yield forecasting. `no licence`
+- [UssamaBarki/Crop_Yield_Forecasting](https://github.com/UssamaBarki/Crop_Yield_Forecasting) - A Multilayer Perceptron (MLP) machine learning model for crop yield forecasting. `no licence` `not found or inaccessible`
 - [utkarsh-vashistha/Code-Profiling-Green-Software-Practices](https://github.com/utkarsh-vashistha/Code-Profiling-Green-Software-Practices) - Crop yield prediction with machine learning. `no licence`
 - [utkarsh30singh/Crop-Yield-Prediction-Using-Big-BDA-Analytics](https://github.com/utkarsh30singh/Crop-Yield-Prediction-Using-Big-BDA-Analytics) - Crop yield prediction. `no licence`
 - [Utkarsh5100/Crop-Yield-Prediction](https://github.com/Utkarsh5100/Crop-Yield-Prediction) - Crop yield prediction. `no licence`
@@ -766,7 +768,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [YXu556/BJAN](https://github.com/YXu556/BJAN) - Crop yield prediction with machine learning. `no licence`
 - [Zahra786-Syd/Crop-yield-prediction-using-Random-Forest](https://github.com/Zahra786-Syd/Crop-yield-prediction-using-Random-Forest) - # Crop Yield Prediction using Random Forest This ML project predicts agricultural crop yield using Random Forest Regressor. It processes crop_yield.csv with features like Crop, Year, Season, State… `no licence`
 - [zaid-sharieff/FarmSense-AI](https://github.com/zaid-sharieff/FarmSense-AI) - AI-powered climate-smart agriculture platform for crop recommendation, yield prediction, climate risk assessment, fertilizer optimization, crop health monitoring, and farm economics. `no licence`
-- [zaidalib/CropYieldPrediction](https://github.com/zaidalib/CropYieldPrediction) - Academic project with streamlit and python libraries for yield prediction, using kaggle dataset. `no licence` `archived`
+- [zaidalib/CropYieldPrediction](https://github.com/zaidalib/CropYieldPrediction) - Academic project with streamlit and python libraries for yield prediction, using kaggle dataset. `no licence` `archived` `not found or inaccessible`
 - [zaidpashacodes/Crop-Yield-Prediction-Based-On-Indian-Agriculture-](https://github.com/zaidpashacodes/Crop-Yield-Prediction-Based-On-Indian-Agriculture-) - Crop yield prediction. `no licence`
 - [zaki391/Predicting-Crop-Yields-Weather-Impact-Agriculture-Disaster-Management-](https://github.com/zaki391/Predicting-Crop-Yields-Weather-Impact-Agriculture-Disaster-Management-) - Crop yield prediction. `no licence`
 - [ZalakPatel14/Crop-Yield-Prediction-using-Machine-Learning-Algorithms](https://github.com/ZalakPatel14/Crop-Yield-Prediction-using-Machine-Learning-Algorithms) - Crop yield prediction with machine learning. `no licence`
@@ -981,7 +983,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [adityas0505/AgriMitra-AI-Powered-Precision-Agriculture-Crop-Yield-Predictor](https://github.com/adityas0505/AgriMitra-AI-Powered-Precision-Agriculture-Crop-Yield-Predictor) - A full-stack, data-driven farm management platform designed to help farmers optimize yields through AI insights. AgriMitra combines regional weather forecasting, intelligent task scheduling, and… `no licence`
 - [advika-bhargav/Dynamic-Crop-Yield-Prediction-and-Resource-Optimization-Platform](https://github.com/advika-bhargav/Dynamic-Crop-Yield-Prediction-and-Resource-Optimization-Platform) - Explainable, weather-aware crop yield prediction and sustainable input planning. `no licence`
 - [AJBrownson/crop-yield-colab](https://github.com/AJBrownson/crop-yield-colab) - Crop yield prediction with machine learning. `no licence`
-- [akshayaksh1508-creator/farm-wise-ai](https://github.com/akshayaksh1508-creator/farm-wise-ai) - ?? AI-powered smart farming assistant - crop recommendations, weather insights & yield prediction using TypeScript + Astro. `no licence`
+- [akshayaksh1508-creator/farm-wise-ai](https://github.com/akshayaksh1508-creator/farm-wise-ai) - ?? AI-powered smart farming assistant - crop recommendations, weather insights & yield prediction using TypeScript + Astro. `no licence` `not found or inaccessible`
 - [amadhan882/Smart-Agri-AI-System](https://github.com/amadhan882/Smart-Agri-AI-System) - Crop yield prediction with machine learning. `no licence`
 - [AmirHarounOfficial/GeoNutria](https://github.com/AmirHarounOfficial/GeoNutria) - GeoNutria is an AI-powered agricultural platform that helps farms monitor crop health, detect diseases, analyze soil, and predict yield using smart models and real-time data. It delivers actionable… `no licence`
 - [anguzamwasia/AGRIWATCH-KE](https://github.com/anguzamwasia/AGRIWATCH-KE) - Crop yield prediction with machine learning. `custom licence`
@@ -1113,7 +1115,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [Shaik-Abdul-Sammed/cropyield-pro](https://github.com/Shaik-Abdul-Sammed/cropyield-pro) - Develop an AI-based platform to predict crop yields using historical agricultural data, weather patterns, and soil health metrics. The system should provide actionable recommendations for farmers to… `no licence`
 - [Shamim-Akhtar375/AI-Enabled-Geospatial-Intelligence-System-for-Large-Scale-Agricultural-Analytics](https://github.com/Shamim-Akhtar375/AI-Enabled-Geospatial-Intelligence-System-for-Large-Scale-Agricultural-Analytics) - AI-powered geospatial agriculture analytics platform for crop health monitoring, yield forecasting, and irrigation optimization using satellite, IoT, and deep learning models. `no licence`
 - [shanmukha-belide-pixel/Predicting-Crop-Yield-Using-Environmental-and-Agricultural-Factors](https://github.com/shanmukha-belide-pixel/Predicting-Crop-Yield-Using-Environmental-and-Agricultural-Factors) - Crop yield prediction from environmental and agricultural factors. `no licence`
-- [shejinjinu-ux/ai-farm-assistant-final](https://github.com/shejinjinu-ux/ai-farm-assistant-final) - Crop yield prediction with machine learning. `no licence`
+- [shejinjinu-ux/ai-farm-assistant-final](https://github.com/shejinjinu-ux/ai-farm-assistant-final) - Crop yield prediction with machine learning. `no licence` `not found or inaccessible`
 - [Shivasai-mallarapu/crop-yield-prediction](https://github.com/Shivasai-mallarapu/crop-yield-prediction) - Crop yield prediction. `no licence`
 - [Shiwang0-0/Crop-Yield-Predictor](https://github.com/Shiwang0-0/Crop-Yield-Predictor) - Empowering farmers with AI-driven crop yield prediction. View and analyze real-time field data, support struggling farms, and connect with stakeholders to drive sustainable agriculture forward. `no licence`
 - [ShreenandBandre/WhiteGold](https://github.com/ShreenandBandre/WhiteGold) - An AI-powered platform that integrates climate pattern prediction, IoT-based farm monitoring, and yield forecasting with carbon footprint analytics to help farmers make data-driven, sustainable… `MIT`
@@ -1988,7 +1990,7 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [Jeyasree-667/AgriPredict](https://github.com/Jeyasree-667/AgriPredict) - Crop Yield prediction. `no licence`
 - [jhondados/previsao-produtividade](https://github.com/jhondados/previsao-produtividade) - Previsão de produtividade por talhão com IA. Combina histórico, manejo e dados ambientais para estimar a colheita com precisão. `no licence`
 - [JilsyXavier/Crop-Yield-Predictor](https://github.com/JilsyXavier/Crop-Yield-Predictor) - Crop yield prediction. `no licence`
-- [JinuTS2006/agrisense_website](https://github.com/JinuTS2006/agrisense_website) - A Django-based smart agriculture platform with ML-powered crop recommendation, yield prediction, market analysis, and an integrated farmer-to-buyer marketplace. `no licence`
+- [JinuTS2006/agrisense_website](https://github.com/JinuTS2006/agrisense_website) - A Django-based smart agriculture platform with ML-powered crop recommendation, yield prediction, market analysis, and an integrated farmer-to-buyer marketplace. `no licence` `not found or inaccessible`
 - [jiveshkaushik05/Crop-Yield-Prediction-System](https://github.com/jiveshkaushik05/Crop-Yield-Prediction-System) - Crop yield prediction. `no licence`
 - [jmravnd/Crop-Yield-Prediction](https://github.com/jmravnd/Crop-Yield-Prediction) - Machine Learning Model Deployment using Flask and Jinja2. `no licence`
 - [jnana-chandrika/crop-yield-prediction](https://github.com/jnana-chandrika/crop-yield-prediction) - Crop yield prediction. `no licence`
@@ -2006,8 +2008,5 @@ Continued from [page 3](data-driven-3.md). See the [contents](data-driven.md#con
 - [kabila96/Yield-Prediction-Dashboard-using-Neural-Networks](https://github.com/kabila96/Yield-Prediction-Dashboard-using-Neural-Networks) - An AI-powered agricultural analytics dashboard developed using Streamlit and Neural Networks for intelligent crop yield prediction and decision support. The platform transforms agricultural… `no licence`
 - [kalasaurabh16-sketch/Agriculture-Crop-Production-Prediction](https://github.com/kalasaurabh16-sketch/Agriculture-Crop-Production-Prediction) - Crop yield prediction. `no licence`
 - [kalashsharma452/crop-yield-prediction](https://github.com/kalashsharma452/crop-yield-prediction) - Crop yield prediction. `no licence`
-- [kalvaamrutha/Crop-Yield-Prediction-ML](https://github.com/kalvaamrutha/Crop-Yield-Prediction-ML) - Crop yield prediction with machine learning. `no licence`
-- [KamAnil/Crop-yield-prediction-based-on-Weather-condiotion-](https://github.com/KamAnil/Crop-yield-prediction-based-on-Weather-condiotion-) - Indian Major Crops Price and Yield Estimation Based On Global Weather Condition. `no licence`
-- [kanchanabalamurugan/crop-yield-prediction](https://github.com/kanchanabalamurugan/crop-yield-prediction) - Crop yield prediction. `no licence`
 
 Continued on [page 5](data-driven-5.md).

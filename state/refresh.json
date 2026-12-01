@@ -1,16 +1,16 @@
 {
   "last_owner_scan": {
     "cycle": 12,
-    "new_repositories": 124,
-    "observed_at": "2026-11-30T13:35:50Z",
-    "pages": 10,
-    "remaining_accounts_or_pages": 5
+    "new_repositories": 23,
+    "observed_at": "2026-12-01T20:59:24Z",
+    "pages": 5,
+    "remaining_accounts_or_pages": 0
   },
   "last_refresh": {
     "checked_repositories": 40,
-    "known_identities": 56355,
+    "known_identities": 57952,
     "new_repositories": 0,
-    "observed_at": "2026-11-30T13:35:50Z",
+    "observed_at": "2026-12-01T20:59:24Z",
     "seed_count": 15291
   },
   "owner_cycle": 12,
@@ -148,33 +148,7 @@
       "login": "openalea-incubator"
     }
   ],
-  "owner_queue": [
-    {
-      "kind": "org",
-      "login": "Crop2ML-Catalog",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "SiriusQuality",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "openalea-incubator",
-      "page": 1
-    },
-    {
-      "kind": "org",
-      "login": "zalf-rpm",
-      "page": 2
-    },
-    {
-      "kind": "org",
-      "login": "AgMIP",
-      "page": 2
-    }
-  ],
+  "owner_queue": [],
   "seed_checks": {
     "02fe24bci048-beep/smart-business-idea-generator": {
       "checked_at": "2026-11-10T11:09:04Z",
@@ -508,6 +482,10 @@
       "checked_at": "2026-11-21T10:58:38Z",
       "outcome": "public_metadata_checked"
     },
+    "AthrvK20/Seasonal-Agriculture-Performance-Analysis": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "AunCly/agriculture-recommandations": {
       "checked_at": "2026-11-26T12:29:25Z",
       "outcome": "not_found_or_inaccessible"
@@ -554,6 +532,10 @@
     },
     "Balvij1/Crop_Yield_balaji_vanposh": {
       "checked_at": "2026-11-16T11:13:56Z",
+      "outcome": "public_metadata_checked"
+    },
+    "Basheer909/AI-Based-Crop-Yield-Prediction": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "public_metadata_checked"
     },
     "BhadraMohit09/Crop_Analysis_with_Flask_API": {
@@ -804,6 +786,10 @@
       "checked_at": "2026-11-07T10:04:25Z",
       "outcome": "public_metadata_checked"
     },
+    "Drntth/farm-production-recipe-dependency-graph": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "DrosoNeuro/rebugged": {
       "checked_at": "2026-11-01T10:26:00Z",
       "outcome": "public_metadata_checked"
@@ -1012,6 +998,10 @@
       "checked_at": "2026-10-31T09:36:59Z",
       "outcome": "public_metadata_checked"
     },
+    "Gab-stixx/crop-yield-predictor": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "Gagandeep-N/Crop-Yield-Prediciton": {
       "checked_at": "2026-11-13T10:56:42Z",
       "outcome": "public_metadata_checked"
@@ -1042,6 +1032,10 @@
     },
     "GraduacionesUVG/PG-2024-20593": {
       "checked_at": "2026-11-17T11:50:02Z",
+      "outcome": "not_found_or_inaccessible"
+    },
+    "Greenaomotor/Welcome-to-Elderfield-modkit": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "not_found_or_inaccessible"
     },
     "Greenfire-solutions/open-sustainable-technology": {
@@ -1196,6 +1190,10 @@
       "checked_at": "2026-11-09T11:28:26Z",
       "outcome": "public_metadata_checked"
     },
+    "InventiveGit-12/agrisense": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "Ironhide78/FS17_seasons": {
       "checked_at": "2026-10-30T09:59:02Z",
       "outcome": "public_metadata_checked"
@@ -1259,6 +1257,10 @@
     "Jiang2019Code/WOFOST_crop_parameters": {
       "checked_at": "2026-11-04T10:53:17Z",
       "outcome": "public_metadata_checked"
+    },
+    "JinuTS2006/agrisense_website": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "Joizra/Python-Random-Forest-Hybrid-Feature-Selection-Method-and-Random-Forest-for-Predicting-Crop-Yield": {
       "checked_at": "2026-11-21T10:58:38Z",
@@ -1427,6 +1429,10 @@
     "Lavanyakan-nan/IBM-Project-2545-1665376498": {
       "checked_at": "2026-11-15T10:50:34Z",
       "outcome": "public_metadata_checked"
+    },
+    "LegacySeven/crop-yield-capstone": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "Leikun0303/AI100-W10": {
       "checked_at": "2026-11-27T12:15:18Z",
@@ -1712,6 +1718,10 @@
       "checked_at": "2026-11-18T11:39:20Z",
       "outcome": "public_metadata_checked"
     },
+    "MrigankaBanerjee-prime/College-projects": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "Mrjinx453/Survival-Industry": {
       "checked_at": "2026-10-28T09:38:19Z",
       "outcome": "public_metadata_checked"
@@ -1747,6 +1757,10 @@
     "Navadeepan-git/IBM-Project-21130-1659774084": {
       "checked_at": "2026-11-14T10:23:22Z",
       "outcome": "public_metadata_checked"
+    },
+    "Nbill27/Analisis-crop-yield": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "Nekesa-kod/Agricultural-Data-Exploration": {
       "checked_at": "2026-11-22T11:21:01Z",
@@ -1864,6 +1878,10 @@
       "checked_at": "2026-11-11T10:54:57Z",
       "outcome": "public_metadata_checked"
     },
+    "Peter-Bruggemans/exifextract_db_L_py3": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "Phali-bit/LAAVA": {
       "checked_at": "2026-11-19T11:37:17Z",
       "outcome": "public_metadata_checked"
@@ -1938,6 +1956,10 @@
     },
     "RJ2019/Awesome-Geospatial": {
       "checked_at": "2026-11-05T10:52:57Z",
+      "outcome": "public_metadata_checked"
+    },
+    "ROHIT-JS18/Crop-yield-prediction-using-Machine-Learning-": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "public_metadata_checked"
     },
     "Rabina2002/IBM-Project-9497-1659012938": {
@@ -2020,6 +2042,10 @@
       "checked_at": "2026-11-11T10:54:57Z",
       "outcome": "public_metadata_checked"
     },
+    "RipperLom/akg_django_project": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "RisperN/DavidsonFarm_GHGs": {
       "checked_at": "2026-11-11T10:54:57Z",
       "outcome": "public_metadata_checked"
@@ -2043,6 +2069,10 @@
     "Rohan-0310/CropYield": {
       "checked_at": "2026-11-23T12:34:35Z",
       "outcome": "public_metadata_checked"
+    },
+    "Rohith293/AI-Powered-Farming": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "RongjianDai/Framework-of-Maching-Learning": {
       "checked_at": "2026-11-30T13:35:50Z",
@@ -2152,6 +2182,10 @@
       "checked_at": "2026-11-23T12:34:35Z",
       "outcome": "public_metadata_checked"
     },
+    "Shrad-Shukla1/crop_yield_forecasting": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "Shreyas024/LastCommit": {
       "checked_at": "2026-11-07T10:04:25Z",
       "outcome": "public_metadata_checked"
@@ -2251,6 +2285,10 @@
     "Sumit609-arc/Predicting-Crop-Yields-Using-Integrated-Climatic-and-Agricultural-Data": {
       "checked_at": "2026-11-23T12:34:35Z",
       "outcome": "public_metadata_checked"
+    },
+    "Supercola07/Crop_residue_cover": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "SupriyaJagtap56/PredictingCropYield": {
       "checked_at": "2026-11-15T10:50:34Z",
@@ -2460,6 +2498,10 @@
       "checked_at": "2026-11-21T10:58:38Z",
       "outcome": "public_metadata_checked"
     },
+    "UssamaBarki/Crop_Yield_Forecasting": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "UtkChaand45/Crop-Yield-Production-2024": {
       "checked_at": "2026-11-20T11:36:13Z",
       "outcome": "public_metadata_checked"
@@ -2471,6 +2513,10 @@
     "Vaishnaviii25/Kisaan-Welfare": {
       "checked_at": "2026-11-17T11:50:02Z",
       "outcome": "public_metadata_checked"
+    },
+    "Vane2611/SolarFlow": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "Vasanthi83/IBM-Project-27369-1660054822": {
       "checked_at": "2026-11-14T10:23:22Z",
@@ -2523,6 +2569,10 @@
     "XYY1010/CS-Notes": {
       "checked_at": "2026-11-28T11:42:25Z",
       "outcome": "public_metadata_checked"
+    },
+    "Xenocideplayer/Otter-Fellas": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "XuYong/awesome-python": {
       "checked_at": "2026-10-24T08:06:24Z",
@@ -2628,6 +2678,10 @@
       "checked_at": "2026-11-16T11:13:56Z",
       "outcome": "public_metadata_checked"
     },
+    "a-kash-1/DeepL_PyPrgmng": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "a-manri/RL_WEF_MS": {
       "checked_at": "2026-11-07T10:04:25Z",
       "outcome": "public_metadata_checked"
@@ -2640,6 +2694,10 @@
       "checked_at": "2026-11-22T11:21:01Z",
       "outcome": "public_metadata_checked"
     },
+    "aayushupadhyay1595/Crop-yield-prediction-system": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "abdollahzakeri/Growth": {
       "checked_at": "2026-11-11T10:54:57Z",
       "outcome": "public_metadata_checked"
@@ -2651,6 +2709,10 @@
     "abhedwig-cell/pcse": {
       "checked_at": "2026-11-08T10:18:40Z",
       "outcome": "public_metadata_checked"
+    },
+    "abhinayac04-bot/seasonal-agriculture-performance-analysis": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "abhishekamitroy/gait_analysis": {
       "checked_at": "2026-11-10T11:09:04Z",
@@ -2744,6 +2806,10 @@
       "checked_at": "2026-11-24T13:40:07Z",
       "outcome": "public_metadata_checked"
     },
+    "akshayaksh1508-creator/farm-wise-ai": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "alaer82/ios_introduction": {
       "checked_at": "2026-11-12T11:04:15Z",
       "outcome": "public_metadata_checked"
@@ -2814,6 +2880,10 @@
     },
     "amoussoubaruch/pyDSSAT": {
       "checked_at": "2026-11-01T10:26:00Z",
+      "outcome": "public_metadata_checked"
+    },
+    "amritmxlhi/agri-advisor": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "public_metadata_checked"
     },
     "ams2990/WAILAPlugins": {
@@ -2895,6 +2965,10 @@
     "aquacropos/aquacrop": {
       "checked_at": "2026-10-22T10:39:16Z",
       "outcome": "public_metadata_checked"
+    },
+    "ardanarx/sylvaren": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "armandosolisvillegas-max/rain_detector": {
       "checked_at": "2026-11-26T12:29:25Z",
@@ -3252,6 +3326,10 @@
       "checked_at": "2026-11-09T11:28:26Z",
       "outcome": "public_metadata_checked"
     },
+    "crop-yield-federated-learning/crop-yield-federated-learning": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "cropbox/Cropbox.jl": {
       "checked_at": "2026-10-22T10:39:16Z",
       "outcome": "public_metadata_checked"
@@ -3594,6 +3672,10 @@
     },
     "femiguez/apsimx": {
       "checked_at": "2026-10-22T10:39:16Z",
+      "outcome": "public_metadata_checked"
+    },
+    "fikalirous/awd-dasboard": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "public_metadata_checked"
     },
     "filipas123/openlens": {
@@ -4304,6 +4386,10 @@
       "checked_at": "2026-11-12T11:04:15Z",
       "outcome": "not_found_or_inaccessible"
     },
+    "kalvaamrutha/Crop-Yield-Prediction-ML": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "kam212/SCIPE_Project": {
       "checked_at": "2026-11-20T11:36:13Z",
       "outcome": "public_metadata_checked"
@@ -4499,6 +4585,10 @@
     "laurenamber2004/CS-CourseWork": {
       "checked_at": "2026-11-13T10:56:42Z",
       "outcome": "public_metadata_checked"
+    },
+    "laxmikantmamidwar15-ctrl/Crop-Production-Analysis-Yield-Prediction": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "lazycrazyowl/awesome-python": {
       "checked_at": "2026-10-25T08:23:33Z",
@@ -5032,6 +5122,10 @@
       "checked_at": "2026-11-01T10:26:00Z",
       "outcome": "public_metadata_checked"
     },
+    "mun387344/crop-yield-data-visualization": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "mwasjos/Wheat-Yield-prediction-for-United-States-by-environmental-features": {
       "checked_at": "2026-10-30T09:59:02Z",
       "outcome": "public_metadata_checked"
@@ -5392,9 +5486,17 @@
       "checked_at": "2026-11-16T11:13:56Z",
       "outcome": "public_metadata_checked"
     },
+    "pranshu-rajan/smart-irrigation-fuzzy-system": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "public_metadata_checked"
+    },
     "prasanth-99/Data_Analysis_on_Flaring": {
       "checked_at": "2026-11-16T11:13:56Z",
       "outcome": "public_metadata_checked"
+    },
+    "praveenkumarjda007/Crop-Yield-Prediction-Under-the-Combined-Influence-of-Agro-Climate-and-Regional-Industrialization": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "premijasmine/IBM-Project-25042-1659952979": {
       "checked_at": "2026-11-15T10:50:34Z",
@@ -5672,6 +5774,10 @@
       "checked_at": "2026-11-06T10:50:43Z",
       "outcome": "public_metadata_checked"
     },
+    "sadiafiaz/Crops-Yield-Predictor": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "safwanahmadsaffi/Enhanced-Crops-Yield-Production": {
       "checked_at": "2026-11-21T10:58:38Z",
       "outcome": "public_metadata_checked"
@@ -5716,6 +5822,10 @@
       "checked_at": "2026-11-11T10:54:57Z",
       "outcome": "not_found_or_inaccessible"
     },
+    "sampadadandkar/CropYieldPrediction": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "sampathweb/awesome-python": {
       "checked_at": "2026-10-23T07:22:54Z",
       "outcome": "public_metadata_checked"
@@ -5739,6 +5849,10 @@
     "sandercdevries/pcse": {
       "checked_at": "2026-10-27T08:57:51Z",
       "outcome": "public_metadata_checked"
+    },
+    "sarathsanthoshd/Crop-Yield-Prediction": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "sashka/awesome-python": {
       "checked_at": "2026-10-24T08:06:24Z",
@@ -5807,6 +5921,10 @@
     "scarlettlee/BEPS-SIF-model": {
       "checked_at": "2026-11-05T10:52:57Z",
       "outcome": "public_metadata_checked"
+    },
+    "schirko/nebraska-yield-predictor": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "scottmiao/awesome-python": {
       "checked_at": "2026-10-24T08:06:24Z",
@@ -5880,6 +5998,10 @@
       "checked_at": "2026-10-25T08:23:33Z",
       "outcome": "public_metadata_checked"
     },
+    "shejinjinu-ux/ai-farm-assistant-final": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
+    },
     "shironakoushi/CropsNH": {
       "checked_at": "2026-11-08T10:18:40Z",
       "outcome": "public_metadata_checked"
@@ -5914,6 +6036,10 @@
     },
     "sjk-wt/jkaiwt": {
       "checked_at": "2026-11-26T12:29:25Z",
+      "outcome": "not_found_or_inaccessible"
+    },
+    "skandax-nexus/NG-NEW": {
+      "checked_at": "2026-12-01T20:59:24Z",
       "outcome": "not_found_or_inaccessible"
     },
     "skeletonsec/scientific-agents": {
@@ -6103,6 +6229,10 @@
     "tanuja-cse/smart-agriculture-ai-system-tanuja": {
       "checked_at": "2026-11-07T10:04:25Z",
       "outcome": "public_metadata_checked"
+    },
+    "tanveerkhann1914-stack/crop_yield_ML": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "taoboq/awesome-python": {
       "checked_at": "2026-10-25T08:23:33Z",
@@ -6651,6 +6781,10 @@
     "zTotto/CropsNH": {
       "checked_at": "2026-11-09T11:28:26Z",
       "outcome": "public_metadata_checked"
+    },
+    "zaidalib/CropYieldPrediction": {
+      "checked_at": "2026-12-01T20:59:24Z",
+      "outcome": "not_found_or_inaccessible"
     },
     "zakariaelaoufi/crop-yield-application": {
       "checked_at": "2026-11-24T13:40:07Z",

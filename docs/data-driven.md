@@ -28,7 +28,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
     - [PHP](#general-crop-php) (22)
     - [Pkl](#general-crop-pkl) (1)
     - [PLpgSQL](#general-crop-plpgsql) (2)
-    - [Python](#general-crop-python) (6106)
+    - [Python](#general-crop-python) (6107)
     - [R](data-driven-4.md#general-crop-r) (106)
     - [Rust](data-driven-4.md#general-crop-rust) (2)
     - [Shell](data-driven-4.md#general-crop-shell) (1)
@@ -40,7 +40,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
     - [Visual Basic](data-driven-4.md#general-crop-visual-basic) (1)
     - [Vue](data-driven-4.md#general-crop-vue) (3)
     - [Wolfram Language](data-driven-4.md#general-crop-wolfram-language) (1)
-    - [Other](data-driven-4.md#general-crop-other) (1892)
+    - [Other](data-driven-4.md#general-crop-other) (1891)
   - [Rice](data-driven-5.md#rice) (327)
     - [C++](data-driven-5.md#rice-cplusplus) (3)
     - [Dart](data-driven-5.md#rice-dart) (1)
@@ -423,7 +423,7 @@ Statistical and machine-learning models that predict crop variables (yield, grow
 - [0xFazal/cropredict](https://github.com/0xFazal/cropredict) - Crop Yield Prediction Using Gemini and BigQuery. `MIT`
 - [1hi12/Project_AgriPredict-](https://github.com/1hi12/Project_AgriPredict-) - 🌾 AgriPredict - Agricultural Yield Prediction System 📊 Overview AgriPredict is an advanced machine learning application designed to predict agricultural crop yields using historical data and… `no licence`
 - [25104012-maka/Crop-Yield-Prediction](https://github.com/25104012-maka/Crop-Yield-Prediction) - Crop yield prediction. `no licence`
-- [aayushupadhyay1595/Crop-yield-prediction-system](https://github.com/aayushupadhyay1595/Crop-yield-prediction-system) - Crop yield prediction. `no licence`
+- [aayushupadhyay1595/Crop-yield-prediction-system](https://github.com/aayushupadhyay1595/Crop-yield-prediction-system) - Crop yield prediction. `no licence` `not found or inaccessible`
 - [Abhay1930/AI-Powered-Crop-Yield-Prediction](https://github.com/Abhay1930/AI-Powered-Crop-Yield-Prediction) - Crop yield prediction with machine learning. `no licence`
 - [abhilash-santhan/AI-based-crop-yield-prediction-system-](https://github.com/abhilash-santhan/AI-based-crop-yield-prediction-system-) - An AI-based crop yield prediction system uses machine learning and data like weather, soil, and past yields to estimate future crop production. It helps farmers make better decisions, improve… `no licence`
 - [abhilipshabiswal1/YieldSense-AI](https://github.com/abhilipshabiswal1/YieldSense-AI) - AI-powered crop yield prediction and farm intelligence platform using machine learning. `no licence`

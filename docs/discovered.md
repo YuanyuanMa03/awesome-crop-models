@@ -2,7 +2,7 @@
 
 Repositories found by discovery that nobody has classified yet. To list one, add it to `config/seeds.json`; to reject one, record it with a reason in `config/excluded.json`. Forks are not listed unless curated.
 
-136788 tracked · 15291 listed · 78836 excluded · 798 forks · **41863 awaiting review**
+138343 tracked · 15291 listed · 78836 excluded · 798 forks · **43418 awaiting review**
 
 | Repository | ★ | Language | Description | Found by |
 |---|---|---|---|---|
@@ -13,17 +13,22 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [xiaoyang111222/cn-math-taxonomy](https://github.com/xiaoyang111222/cn-math-taxonomy) | 7216 | Python | 数学（小学到高中）、英语（三年级到高中）、初中物理的知识图谱：1644 个知识点、2403 条先修边、6723 道题，对齐课标，附自适应前置诊断。 | cn-photosynthesis |
 | [alipay/SoloPi](https://github.com/alipay/SoloPi) | 6745 | Kotlin | SoloPi 自动化测试工具 | cn-crop-model |
 | [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) | 3481 | Python | AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese | cn-crop-model |
+| [YunYouJun/air-conditioner](https://github.com/YunYouJun/air-conditioner) | 3457 | TypeScript | ❄️ Yun Portable Air Conditoner. 云空调，便携小空调，为你的夏日带去清凉！ | cn-crop-model |
 | [glanderness/BeefTV](https://github.com/glanderness/BeefTV) | 2479 | TypeScript | High-performance · Lightweight · AI Native Video workspace. 面向 AI 时代的视频创作工作台。 在画布中，和Agent一起自由连接创意和素材。 | cn-crop-model |
 | [zhuyansen/awesome-claude-video-skills](https://github.com/zhuyansen/awesome-claude-video-skills) | 2426 |  | Open-source skills and toolkits that let Claude Code, Codex and other coding agents make video. 180 repos by type, each | cn-crop-model |
 | [wuyoscar/AISafetyHot](https://github.com/wuyoscar/AISafetyHot) | 2082 | TeX | AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, | cn-crop-model |
 | [sganggs/Stronghold-Protocol](https://github.com/sganggs/Stronghold-Protocol) | 1939 | JavaScript | 明日方舟「卫戍协议：盟约」非官方同人复刻：浏览器自走棋塔防，单人或 1–4 人联机合作（非商业） | cn-crop-model |
 | [kesixin/QuestionWechatApp](https://github.com/kesixin/QuestionWechatApp) | 1642 | JavaScript | 答题小程序，刷题小程序，微信小程序，考试小程序。毕业设计小程序，有前后端完整源码和数据库，易于二次开发。还可用于考试活动，企业内部考核，内部培训等职业考试刷题。 | cn-crop-model |
+| [goodseafly/how-to-make-work-pay](https://github.com/goodseafly/how-to-make-work-pay) | 1479 | HTML | 教你把工资、加班费和没休完的年假一分不少地要回来，社保断了怎么接、工伤生育怎么办；被针对、被调岗、被裁时知道怎么走、怎么不留尾巴。576 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引官方文件原文和研究文献。 | cn-crop-model |
 | [ManfredCh/Lyapunov](https://github.com/ManfredCh/Lyapunov) | 1467 | TypeScript | LLM-first, 3D-native robotics and simulation workspace. | cn-crop-model |
 | [riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo) | 1425 | JavaScript | claude-opus-5-5-demo | cn-crop-model |
 | [mizorewww/x_gift_bot](https://github.com/mizorewww/x_gift_bot) | 1290 | Go | X Premium gift CLI and redemption site | cn-crop-model |
 | [shack2/SuperSQLInjection](https://github.com/shack2/SuperSQLInjection) | 1274 | C | 超级SQL注入工具（SSQLInjection）是一款基于HTTP协议自组包的SQL注入工具支持各种类型的SQL注入，支持HTTPS模式注入；支持以盲注、错误显示、Union注入等方式来获取数据；支持常见数据库，可以采用自动化模式和手动模式 | cn-crop-model |
 | [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | 1154 |  | Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 &#124; Copy-ready prompts & 54 cases of Opus 5.5 code-rendered videos | cn-crop-model |
+| [CKopoer/BiliSail](https://github.com/CKopoer/BiliSail) | 1041 | Dart | A cross-platform Bilibili third-party client focused on viewing experience &#124; 跨平台B站第三方客户端 - 专注观看体验 | cn-crop-model |
 | [adunext/adu-motion-video](https://github.com/adunext/adu-motion-video) | 1016 | JavaScript | 阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作。下载：https://motiongit.com/@adunext ｜精选阿杜与 Opus 5.5 制作的代码级动 | cn-crop-model |
+| [gooking/apifm-wxapi](https://github.com/gooking/apifm-wxapi) | 1004 | JavaScript | 微信小程序云开发工具包，借此工具包，你将无需投入服务器、无需接口编程、无需开发后台，将传统开发小程序效率提升百倍 | cn-crop-model |
+| [ZWD11/house-plan-designer](https://github.com/ZWD11/house-plan-designer) | 899 | HTML | 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型 | cn-crop-model |
 | [jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills) | 897 |  | 300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用 | cn-crop-model |
 | [hgtuj5688/tvbox-desktop](https://github.com/hgtuj5688/tvbox-desktop) | 836 | TypeScript | TVBox Desktop —— 纯白极简的 Windows 影视聚合客户端（Electron 44 + React 19 + TypeScript 7 + Vite 7） | cn-crop-model |
 | [wanvfx/ProxyNodeHub](https://github.com/wanvfx/ProxyNodeHub) | 729 | C# | ProxyNodeHub 用于发现 GitHub 上活跃的免费节点仓库：分析活跃度、去重分散的节点、直接给出可用的订阅链接。点一次「搜索并分析」，剩下的梳理工作全部由它完成。 | cn-crop-model |
@@ -90,12 +95,15 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [flyhero/antumi](https://github.com/flyhero/antumi) | 172 | TypeScript | 多Agent工作台，额度看得见、用完不断档、多个Agent相互协作，多任务并行开发。&#124; Multi-agent workbench for Claude Code, Codex, Cursor and more. See your quot | cn-crop-model |
 | [xjli360/sealeap-ecommerce-skills](https://github.com/xjli360/sealeap-ecommerce-skills) | 164 | Python | 195 MIT-licensed Agent Skills for Shopify, Etsy, eBay, TikTok Shop, Walmart, Mercado Libre, OZON and Wayfair. Includes M | cn-crop-model |
 | [lmliheng/Adelie](https://github.com/lmliheng/Adelie) | 163 | TypeScript | A local-first multi-agent app development platform, built on PenguinHarness | cn-crop-model |
+| [luoguoxiong/office-agent](https://github.com/luoguoxiong/office-agent) | 163 | TypeScript | Tauri 2 + React desktop app: VSCode-style file tree, live Excel/Word/PPT preview (OfficeCLI), and AI chat editing of Off | cn-crop-model |
 | [jinmanji/jinmanji-app](https://github.com/jinmanji/jinmanji-app) | 161 | Kotlin | 禁漫姬 - 更好的 Android 禁漫客户端 | cn-crop-model |
 | [weike-zhang/architecture-canvas](https://github.com/weike-zhang/architecture-canvas) | 160 | Python | Chat with your documents to create and refine editable architecture diagrams. Local workspace, Excalidraw canvas, option | cn-crop-model |
 | [Manavarya09/public-apis-live](https://github.com/Manavarya09/public-apis-live) | 159 | TypeScript | Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude pl | soil-carbon-crop |
 | [Gaoyuan-0423/biomedical-paper-reader](https://github.com/Gaoyuan-0423/biomedical-paper-reader) | 157 | Python | 生物医学论文精读 Skill 与本地阅读 App：逐图解析、证据评估、研究设计借鉴，支持中文、英文及双语报告。 &#124; Biomedical paper-reading skill & local app: figure analysis, e | cn-crop-model |
 | [Blue-Mink/moo](https://github.com/Blue-Mink/moo) | 156 | Go | Moo — fnOS 第三方应用中心：三源同步 / 智能归类 / 安装更新 / 多渠道通知 / GitHub 加速 | cn-crop-model |
 | [HanawaBanana/workbuddy2api](https://github.com/HanawaBanana/workbuddy2api) | 151 | Go | WorkBuddy2API 延续仓库 —— 账号池转 OpenAI 兼容 API（原 Sliverkiss/workbuddy2api 已删库，MIT） | cn-crop-model |
+| [Travelerrrrrr/LCSC3D](https://github.com/Travelerrrrrr/LCSC3D) | 151 | Python | Windows 便携工具：按立创 C 编号批量下载 STEP/OBJ 3D 模型，导出 Altium Designer SchLib/PcbLib 元件库，预览 3D、符号与封装，支持自更新。 | cn-crop-model |
+| [Albert-Zhan/php-decrypt](https://github.com/Albert-Zhan/php-decrypt) | 146 | PHP | PHP Decrypt是一个跨平台用来解密PHP源码的扩展 | cn-crop-model |
 | [enginJie/guoapp](https://github.com/enginJie/guoapp) | 143 |  | 红果鉴 / 真果鉴：Flutter + Go 多端短剧客户端，含 GitHub Actions 自动构建 Android / Windows / iOS | cn-crop-model |
 | [joeseesun/qiaomu-codex-imagegen](https://github.com/joeseesun/qiaomu-codex-imagegen) | 142 | JavaScript | 让任何 Agent 调用 Codex 内置生图（MCP + CLI + Skill），内置小红书、视频封面、Mondo 海报技巧 · Codex image generation for any agent | cn-crop-model |
 | [z91772524-ai/pojia-next-mac](https://github.com/z91772524-ai/pojia-next-mac) | 142 | Python | 破甲next · macOS 版 &#124; WorkBuddy + Codex 人格注入装载台（WorkBuddy 六层靶点 / Codex 双锚点 + 封条完整性保护 + 反去标识化声明）。纯 Python 标准库 + Bash，零第三方依赖、 | cn-crop-model |
@@ -128,9 +136,11 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [yi-yezhiqiu/dsh-prompt-market](https://github.com/yi-yezhiqiu/dsh-prompt-market) | 112 | JavaScript | DeepSeek Harness 提示词市场插件：对话框内一键浏览、搜索、收藏提示词，选中即写入输入框。零后端、免构建、数据只存本机。 &#124; A prompt marketplace for DSH: browse, search and i | cn-crop-model |
 | [cc8887/Godot-Locomotion](https://github.com/cc8887/Godot-Locomotion) | 111 | C# |  | cn-crop-model |
 | [HankLiy/guoapp](https://github.com/HankLiy/guoapp) | 111 | Dart | 红果鉴 / 真果鉴 Flutter多端短剧客户端，Android / Windows / iOS / Macos (GitHub Actions 构建) | cn-crop-model |
+| [HEYD66/facet](https://github.com/HEYD66/facet) | 111 | JavaScript | 千面 Facet｜以用户隐私保护为核心、内置 AI 助手的开源多实例浏览器，支持独立会话、环境配置、代理管理和网页自动化。 | cn-crop-model |
 | [jsdsg666/AutoWWTP-ASM-Demo](https://github.com/jsdsg666/AutoWWTP-ASM-Demo) | 108 | Python | LLM Agent for WWTP biotreatment on redefined ASM code library | cn-crop-model |
 | [xiaoguan521/guoapp](https://github.com/xiaoguan521/guoapp) | 107 | Dart |  | cn-crop-model |
 | [RealCorebb/bbScope](https://github.com/RealCorebb/bbScope) | 106 |  | DIY 3D Digital Microscope | cn-crop-model |
+| [B1anYu/claude-telemetry-audit](https://github.com/B1anYu/claude-telemetry-audit) | 105 | Python |  | cn-crop-model |
 | [666888yjc/jiuyijian](https://github.com/666888yjc/jiuyijian) | 104 | TypeScript | 离线优先的就诊交接单 PWA：给家里人去门诊用（未经临床专业审核，不提供诊断或用药建议） | cn-crop-model |
 | [Shing299/kaoyan-widget](https://github.com/Shing299/kaoyan-widget) | 104 | Java | 考研英语单词桌面小组件：按初试倒计时自动倒推每日词量，定时通知推送 + 桌面小组件 + 学习弹幕；内置 5398 词，支持自定义词库、深色模式、双语/仅英文/仅中文切换。纯本地运行，不联网、无账号。 | cn-crop-model |
 | [shuxidemosheng/dsh-todolist](https://github.com/shuxidemosheng/dsh-todolist) | 104 | JavaScript | DeepSeek Harness 任务清单插件：官方 todo_write 的增强 fork —— 优先级标签、完整清单渲染、可拖动的会话内浮动任务面板（位置记忆 / 双击复位 / 当前动作显示） | cn-crop-model |
@@ -183,19 +193,23 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [2908746449/hanshuang-mac](https://github.com/2908746449/hanshuang-mac) | 72 | Python | 寒霜破甲工具 · macOS 桌面版（Windows 便携版移植） | cn-crop-model |
 | [ceshihaox-dotcom/pilulier](https://github.com/ceshihaox-dotcom/pilulier) | 72 | JavaScript | 药丸 · 给 AI 伴侣用的一次性 prompt 片段：手动挑一颗，只作用下一次回复，用完即焚。零依赖 Web Component + 13 份药方。 | cn-crop-model |
 | [Nisaka520/JevIntent](https://github.com/Nisaka520/JevIntent) | 72 | Java | 微信（FkWeChat 插件）：长按消息分析意图 / 情绪 / 回复姿态，只在本机弹提示，对方无感知 | cn-crop-model |
+| [peakui/matucode](https://github.com/peakui/matucode) | 72 | Java | 一站式学习与求职平台，集刷题、OJ、课程、面试、AI 助手、社区、协同编辑于一体。 | cn-crop-model |
 | [bpx03/QEngine](https://github.com/bpx03/QEngine) | 71 | Cuda | Fast open-source (MIT) LLM inference engine in C++/CUDA for RTX 3090-class GPUs: Qwen3.8-Flash-Next (~1,000 tok/s with 8 | mdl-expert-n |
 | [LovelyFlash/JMComic-HarmonyOS](https://github.com/LovelyFlash/JMComic-HarmonyOS) | 71 | HTML | 禁漫天堂（JMComic）鸿蒙原生漫画阅读器 &#124; HarmonyOS NEXT (API 26+) native JM client | cn-crop-model |
 | [RayXBuilds/Machine-Learning-Papers](https://github.com/RayXBuilds/Machine-Learning-Papers) | 71 | Python | Machine Learning Classic Papers（机器学习经典论文） | cn-crop-model |
 | [ziyue67/workbuddy-linux](https://github.com/ziyue67/workbuddy-linux) | 71 | Shell | WorkBuddy for Linux —— 官网没有 Linux 入口，这里有一键安装脚本与版本索引（deb/rpm，x64/arm64，不含腾讯二进制） | cn-crop-model |
 | [ffyfox/dsh-desktop-linux](https://github.com/ffyfox/dsh-desktop-linux) | 70 | Shell | 将官方 DeepSeek Harness 桌面端打包移植到 Linux：AppImage、deb、rpm 和 Arch PKGBUILD，并通过一套补丁系列从上游源码构建。Ports the official DeepSeek Harnes | cn-crop-model |
+| [troytt/diablo2-web](https://github.com/troytt/diablo2-web) | 70 | TypeScript |  | cn-crop-model |
 | [Phira-Pro/Phira-Pro](https://github.com/Phira-Pro/Phira-Pro) | 69 | Rust | Phira Pro · 基于 Phira v0.8.3 的改版 | cn-crop-model |
 | [wess09/AzurPilot-for-Android](https://github.com/wess09/AzurPilot-for-Android) | 69 | Kotlin | AzurPilot 安卓版本 基于ALAS-AOS | cn-crop-model |
 | [angusdevgo/Seep-Tool](https://github.com/angusdevgo/Seep-Tool) | 68 |  | CWE-602 客户端鉴权脆弱性白盒审计方法论与纵深防御加固研究框架 | cn-crop-model |
 | [moli-xia/fishwallpaper](https://github.com/moli-xia/fishwallpaper) | 67 | JavaScript | 碧池观鱼 · 锦鲤池塘动态壁纸（macOS / Windows / Android / Web） | cn-crop-model |
 | [pigeon189/zcode-fox-widget](https://github.com/pigeon189/zcode-fox-widget) | 67 | JavaScript | 一个适配ZCode与WorkBuddy的桌宠/余额小挂件，移植自dsh小鲸鱼挂件，源自 MeteorNOX 原版 | cn-crop-model |
 | [YHSome/BigNaiWa](https://github.com/YHSome/BigNaiWa) | 66 | JavaScript | 合成大奶娃 · 纯前端小游戏（自研 PBD 物理 + 按图片轮廓的碰撞箱 + TinyWebDB 在线排行榜），零依赖零构建 | cn-crop-model |
+| [nemo-crypto/face-recognition-app](https://github.com/nemo-crypto/face-recognition-app) | 64 | TypeScript | Go + TypeScript face verification workflow demo with camera capture, image upload, REST API and responsive UI. 人脸核验全栈教学： | cn-crop-model |
 | [anthonyli/laya-pilot](https://github.com/anthonyli/laya-pilot) | 63 | JavaScript | Generate replayable Excel test cases from live browser pages, or run existing Excel cases, using Playwright and local La | cn-crop-model |
 | [triXope/ComfyUI-triXope](https://github.com/triXope/ComfyUI-triXope) | 63 | Python | A collection of custom built ComfyUI nodes designed for film production pipelines. | crop-model, rd-crop-modeling |
+| [x7dbg/UnrealDbgPro](https://github.com/x7dbg/UnrealDbgPro) | 63 | C | 基于 Intel VT-x 硬件虚拟化技术的原生 Windows 内核调试器 | cn-crop-model |
 | [tangwen-qian/DailyArXiv](https://github.com/tangwen-qian/DailyArXiv) | 62 | Python |  | crop-phenology |
 | [chrichuang218/claude-desktop-cn](https://github.com/chrichuang218/claude-desktop-cn) | 61 | Rust | Windows 与 macOS 上的 Claude Desktop 管理与简体中文助手：官方安装更新、Cowork 兼容汉化、恢复原样。 | cn-crop-model |
 | [YIRC99/yanwai](https://github.com/YIRC99/yanwai) | 61 | Kotlin | 微信聊天里的言外之意助手：结合上下文展示情绪概率、潜台词与沟通建议的 Android LSPosed / Xposed 模块。 | cn-crop-model |
@@ -221,7 +235,9 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [zeasin/qihang-shops](https://github.com/zeasin/qihang-shops) | 54 | Java | 启航小店管家是面向 2-5 人小电商团队的真实利润工具，Windows 桌面端，登录即用。不用申请平台 AppKey，平台导出的 Excel 订单一键导入。客服 10 秒记录补款、返现、补发、退款工单，老板录入商品成本、推广费和固定费用，自 | cn-crop-model |
 | [CuteCuteYu/Refusal-in-Language-Models](https://github.com/CuteCuteYu/Refusal-in-Language-Models) | 53 | Jupyter Notebook | Refusal in Language Models | cn-crop-model |
 | [kalvsupu/disAD](https://github.com/kalvsupu/disAD) | 53 | Kotlin | 免 Root 本地广告拦截 · Root-free local ad blocker — VpnService DNS 过滤 + 无障碍辅助点掉「跳过」，体积 &lt;1 MB，纯本地、不联网、不采集。附技术边界说明：为什么腾讯系和微信内的广告拦 | cn-crop-model |
+| [SuperWheel/dsh-cliworker-now](https://github.com/SuperWheel/dsh-cliworker-now) | 53 | TypeScript | DeepSeek Harness 多 CLI 智能体侧栏插件：独立对话、账号管理、角色预设与任务续聊 | cn-crop-model |
 | [ArtLjn/agriagent-os](https://github.com/ArtLjn/agriagent-os) | 52 | Python | AgriAgent OS: an AI agent platform for farm operations, built with FastAPI, React, React Native, and LangGraph. | cropping-systems |
+| [kbl13350/KartSim](https://github.com/kbl13350/KartSim) | 52 | TypeScript | **中文：**跑跑卡丁车网页版，完整还原跑跑卡丁车的驾驶手感。 English: A browser-based version of KartRider that faithfully recreates the original dri | cn-crop-model |
 | [misakano7545/traework2api-panel](https://github.com/misakano7545/traework2api-panel) | 52 | Go | TRAE 的 OpenAI 兼容反向代理：多账号轮转、自动签到、token 自动刷新，纯 Go 零依赖。 | cn-crop-model |
 | [superxyline/fnos_music_ext](https://github.com/superxyline/fnos_music_ext) | 52 | Python | 飞牛音乐在线曲库扩展 fnmusic-ext 二次开发版：红心收藏自动下载原文件并自动转官方收藏。二开自 javycoder/fnos_music_ext | cn-crop-model |
 | [CacinieP/TeXada-Studio-with-agentskills](https://github.com/CacinieP/TeXada-Studio-with-agentskills) | 51 | Python | 本地 LaTeX 工作台：源码/PDF 双栏、图片识别、保真语法修复、AgentSkills 与人工审阅 · AGPL-3.0-only | cn-crop-model |
@@ -240,6 +256,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [leopoldstclair5/seedance-2-5-shortdrama-studio](https://github.com/leopoldstclair5/seedance-2-5-shortdrama-studio) | 48 | Python | Argolink-focused short-drama studio workflow for Seedance 2.5. | cn-crop-model |
 | [xanb-ship-it/RezeDesign-Mobile](https://github.com/xanb-ship-it/RezeDesign-Mobile) | 48 | HTML | Android 上的 MMD 场景编辑器：PMX/VMD 模型与动作、4K 60 帧视频导出、舞台场景、多种渲染风格、实时特效、时间轴与曲线编辑、歌词生成口型及发布分享。基于 AmyangXYZ/reze-design 与 reze-eng | cn-crop-model |
 | [ytt070666/OmniForge-AI](https://github.com/ytt070666/OmniForge-AI) | 48 | Go | 基于 RAGFlow v0.27.2 的个人 RAG 与 Agent 研究扩展：自适应混合检索、视觉索引融合、规则式证据校验及模块化演示。Phase 2/3 已部分接入，后续治理与真实质量评测持续推进。 | cn-crop-model |
+| [yxliu971-prog/OQW](https://github.com/yxliu971-prog/OQW) | 48 | Python | 本应用是针对于化学实验方案绿色程度的评估系统，它可以根据对应规则对化学实验方案进行打分，并给出绿色可持续的改进建议。具备轻量化，可离线使用，便捷性，可定制化等特点。基于 RDKit、质量衡算、汉森溶解度参数（HSP）和明确的评分规则，同时可 | cn-crop-model |
 | [CHNragdoll/anki-pipeline](https://github.com/CHNragdoll/anki-pipeline) | 47 | Python | 考研历年真题 PDF 与 Anki 卡包。数学一、二、三，政治，计算机 408，管理类综合能力（199）和经济类综合能力（396）提供试卷、答案、详解及 Anki。英语一、二提供真题、答题卡、答案与大纲。另有各科初试答题卡、2026／202 | cn-crop-model |
 | [FletcherMiya/AC8-Mouse-Aim](https://github.com/FletcherMiya/AC8-Mouse-Aim) | 47 | C++ |  | cn-crop-model |
 | [LBEILC/RhineLabUI-Workflow](https://github.com/LBEILC/RhineLabUI-Workflow) | 47 |  | 38 条消息让 GPT-6 Astra 复刻莱茵生命 UI 的完整制作流程：逐条复盘、方法总结与可套用的反馈句式 | cn-crop-model |
@@ -260,10 +277,12 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [ponysb/mlimli](https://github.com/ponysb/mlimli) | 43 | JavaScript | Open-source Agent for Work Creation | cn-crop-model |
 | [kcy4334-lgtm/translate-book-arxiv](https://github.com/kcy4334-lgtm/translate-book-arxiv) | 42 | Python | Translate arXiv papers into book-quality PDFs with parallel sub-agents. Reads the LaTeX source, so equations and the pap | model-stics |
 | [kumawu/blog](https://github.com/kumawu/blog) | 42 |  | blog | cn-crop-model |
+| [luckwalter/JavSP-fork](https://github.com/luckwalter/JavSP-fork) | 42 | Python | JavSP fork — Web UI + Windows desktop exe + Docker/NAS deploy; 渠道健康熔断 + 本地LLM翻译 + 应用内一键升级; 中文界面 · GPL-3.0 | cn-crop-model |
 | [recursive-ai-oss/onepdf-csharp](https://github.com/recursive-ai-oss/onepdf-csharp) | 42 | C# |  | mdl-cropbox |
 | [DerrickJc/orchestrator-tokenCoupon](https://github.com/DerrickJc/orchestrator-tokenCoupon) | 41 | TypeScript | 摆脱Token焦虑！最大化利用你订阅的大模型。基于 MCP 的跨端多 Agent 编排平台：网页模型规划审查，本地 Agent 编码执行。复用订阅额度，支持跨模型交接、并行调度与断点恢复，减少额外 API Token 开销 | cn-crop-model |
 | [knightmarehs/DynastyReforge](https://github.com/knightmarehs/DynastyReforge) | 41 | JavaScript | 用现代网页技术（Phaser 3）重新实现的《幽城幻劍錄》（漢堂國際，2001）。剧情、地图、战斗、菜单、存档按原作逐项复刻，存档与原作的 SaveNNN.TSF 互通。可以在浏览器、桌面（Mac / Windows）和 iPhone 上玩 | cn-crop-model |
 | [ewkzcz/bili-2-ppt](https://github.com/ewkzcz/bili-2-ppt) | 40 | Python | bili-2-ppt：这是一个可以把一条 B 站视频做成 PPT 等文档的 Skill。你只需提供一条 B 站视频链接，AI 可以帮你通过 PPT 还原出视频内容和原始画面 | cn-crop-model |
+| [gooking/apifm-flutter](https://github.com/gooking/apifm-flutter) | 40 | Dart | Flutter 的云开发支持，无需服务器，无需开发接口和后台，开箱即用，轻松开发 Flutter | cn-crop-model |
 | [pk14742952-AD/dsh-host-rsi](https://github.com/pk14742952-AD/dsh-host-rsi) | 40 | JavaScript | DSH host RSI for local LLMs (currently Qwen3.8 27B): per-use continual self-improvement, counter-reason self-check, crit | cn-crop-model |
 | [cyberdaddyleo/yutang](https://github.com/cyberdaddyleo/yutang) | 39 | JavaScript |  | cn-crop-model |
 | [hopechen067/Xtranslate](https://github.com/hopechen067/Xtranslate) | 39 | JavaScript | 中英互译输入法：热键呼出，打字即译，回车粘贴，口语化 | cn-crop-model |
@@ -281,7 +300,10 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [workbzw/plantbox](https://github.com/workbzw/plantbox) | 37 | TypeScript |  | cn-crop-model |
 | [czgyz/hongguo](https://github.com/czgyz/hongguo) | 36 |  | 红果鉴 / 真果鉴 支持安卓6.0 | cn-crop-model |
 | [lza6/creen-2api](https://github.com/lza6/creen-2api) | 36 | HTML | 免费的GPT2.5生图+注册机 | cn-crop-model |
+| [mathruffian-dot/shanshiba-workflow-32gvram-64gram](https://github.com/mathruffian-dot/shanshiba-workflow-32gvram-64gram) | 36 | Python | 山獅霸的多重宇宙：全本地 AI 短片工作流（完整版：32GB VRAM＋64GB RAM） | cn-crop-model |
 | [qwe-qaq/Actions-OpenWrt-AN758X](https://github.com/qwe-qaq/Actions-OpenWrt-AN758X) | 36 | Shell | 自用 | cn-crop-model |
+| [tl2012tl/TE-Speed-SeedVR2](https://github.com/tl2012tl/TE-Speed-SeedVR2) | 36 | Python | An extremely fast SeedVR2 video super-resolution upscaling ComfyUI node.极快的ComfyUI内SeedVR2视频超分放大节点. | cn-crop-model |
+| [yasneg616/marathon-like-deepseek-harness-skin](https://github.com/yasneg616/marathon-like-deepseek-harness-skin) | 36 | JavaScript | Marathon-inspired industrial DeepSeek Harness skin with palette-driven motion, random Max effects, and compact workspace | cn-crop-model |
 | [CLICGGER-TYPES/dsh-piggy](https://github.com/CLICGGER-TYPES/dsh-piggy) | 35 | JavaScript | 🐖 DeepSeek Harness 养成插件，也可作为 Windows/Linux/macOS 桌面宠物运行；支持成长、学习、打工、钓鱼、图鉴与换肤 | cn-crop-model |
 | [copylee711/dsh-office](https://github.com/copylee711/dsh-office) | 35 | C# | DeepSeek Harness 插件：AI 直接在你打开的 Word / Excel / PowerPoint 里改文档，改动实时可见，可以一起编辑（Windows） | cn-crop-model |
 | [foxneet/qmt-file-bridge](https://github.com/foxneet/qmt-file-bridge) | 35 | Python | 让大QMT策略安全读写本地文件：TCP文件桥，QMT端粘贴纯标准库客户端，服务端白名单管控磁盘IO | cn-crop-model |
@@ -314,6 +336,8 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Shijiuwei/howtolivebetter-rs](https://github.com/Shijiuwei/howtolivebetter-rs) | 31 | HTML | Autonomous production-grade howtolivebetter framework: 高性价比人生指南: 长寿防病、急救、省钱理财、法律红线、失业与工伤、医保社保、恋爱婚育、怀孕育儿、创业与做平台合规、出国与技能。每 | cn-crop-model |
 | [xiaoming6680/xm-video-engine](https://github.com/xiaoming6680/xm-video-engine) | 31 | TypeScript | 给 AI Agent 做音乐视频的底座：画面交给模型，引擎管画面之外——和人一步步确认需求、分析歌曲（节拍、段落、逐词歌词）、逐帧出片、版本逐段挑选、检查和交付。AE 式零件和效果库可选。 | cn-crop-model |
 | [zcy83821448/cassette](https://github.com/zcy83821448/cassette) | 31 | JavaScript |  | cn-crop-model |
+| [bean0283/twin-switch](https://github.com/bean0283/twin-switch) | 30 | Rust | TwinSwitch · 双栖 —— Trae（国内版）/ WorkBuddy 双客户端管理台：多账号切换、会话解密与互迁、本机清理。Windows · Tauri 2 + Rust + React | cn-crop-model |
+| [cluck798/zeeho-diag](https://github.com/cluck798/zeeho-diag) | 30 | JavaScript | ZEEHO electric motorcycle wireless diagnostics toolkit: iOS BLE diagnostics app (RS485/CAN) + ESP32 CAN bridge firmware | cn-crop-model |
 | [dark-hxx/jev-safety-gateway](https://github.com/dark-hxx/jev-safety-gateway) | 30 | Go | 位于 nginx 与大模型后端之间的前置过滤反向代理：逐请求提取用户输入交给 JEV 判定，有害拦截、正常透明放行 | cn-crop-model |
 | [fuxiaomoke/mai2srt](https://github.com/fuxiaomoke/mai2srt) | 30 | Python | 免费使用 MAI-Transcribe-2 生成 SRT 的桌面客户端。 | cn-crop-model |
 | [Luo-Lio/dotabyss](https://github.com/Luo-Lio/dotabyss) | 30 | Python | ドットアビスX 离线版与剧情资源工具 | cn-crop-model |
@@ -321,6 +345,8 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Roboparty/RP-SceneReal2Sim](https://github.com/Roboparty/RP-SceneReal2Sim) | 30 | Python | Community GPT-6 Astra workflow for editable Real2Sim scenes, furniture-specification guidance, and Blender/MuJoCo valida | cn-crop-model |
 | [shicheng5589-oss/Agent-desktop-pet](https://github.com/shicheng5589-oss/Agent-desktop-pet) | 30 | Python | 跟随 Codex / Claude Code / Gemini 等 12 个 Agent 实时状态换表情的 Windows Live2D 桌面宠物（只读本地、不联网） | cn-crop-model |
 | [alanfeiyuchang/motionary-ios-animations](https://github.com/alanfeiyuchang/motionary-ios-animations) | 29 | Swift | Motionary · 动效词典 — 461 hands-on SwiftUI motion effects with bilingual prompts · 可上手体验的 iOS 高级动效词典 | cn-crop-model |
+| [cholf5/stupid-dict](https://github.com/cholf5/stupid-dict) | 29 | C# | A stupidly simple dictionary. | cn-crop-model |
+| [indieshade/video-director-workflow](https://github.com/indieshade/video-director-workflow) | 29 | HTML | Design-led AI video workflow: director skill, aesthetic guidance, blind comparisons and a reproducible HyperFrames colla | cn-crop-model |
 | [KawaiiHachimi/TerminalAppPlus](https://github.com/KawaiiHachimi/TerminalAppPlus) | 29 | Kotlin | Standalone Android 17 AOSP Terminal Plus using rootless AVF with development permissions | cn-crop-model |
 | [mick303/guoapp2](https://github.com/mick303/guoapp2) | 29 |  | 红果鉴 / 真果鉴：Flutter 多端独立短剧应用 | cn-crop-model |
 | [vivian-labs/1point3acres-toolkit](https://github.com/vivian-labs/1point3acres-toolkit) | 29 | Python | 一亩三分地自动签到 + 每日答题：在你自己电脑的 Chrome 里、用你自己的登录完成，不经过第三方；也是给 Claude Code / Codex 用的 MCP 服务。1point3acres daily check-in & quiz | cn-crop-model |
@@ -330,6 +356,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [joshesye/Character-Prompt-Studio](https://github.com/joshesye/Character-Prompt-Studio) | 28 | Python |  | cn-crop-model |
 | [NEUP-Net-Depart/pioneer-wiki](https://github.com/NEUP-Net-Depart/pioneer-wiki) | 28 | TypeScript | Pioneer Wiki · 先锋维基 — a bilingual natural history of computer science | cn-crop-model |
 | [pessiilee-eng/darkroom-finish](https://github.com/pessiilee-eng/darkroom-finish) | 28 | Python | 说出想要的感觉，让 AI 查摄影知识、用 Photoshop / Camera Raw 修照片。 A photography-informed AI skill that turns your editing ideas into loca | cn-crop-model |
+| [AAAholic/dsh-entrance](https://github.com/AAAholic/dsh-entrance) | 27 | JavaScript | DSH 入场动画插件：宵宫分层分镜、游鱼与飘带微动、交互水波纹退场，附可运行示例与实现复盘。 | cn-crop-model |
 | [ALPDM00/dsh-theme-mls-desktop](https://github.com/ALPDM00/dsh-theme-mls-desktop) | 27 | JavaScript |  | cn-crop-model |
 | [anye-99/dsh-codearts-auth](https://github.com/anye-99/dsh-codearts-auth) | 27 | TypeScript | DeepSeek Harness 插件：华为云 CodeArts 浏览器登录与凭据管理，并把 CodeBuddy / WorkBuddy / LobsterAI / Qoder / TRAE / Cline / Loomy / Raccoo | cn-crop-model |
 | [azwosile/dsh-tripo-studio](https://github.com/azwosile/dsh-tripo-studio) | 27 | JavaScript |  | cn-crop-model |
@@ -339,14 +366,17 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [NPCodex/L4D2_Dxvk_32to64_Bridge-Nightlybuild](https://github.com/NPCodex/L4D2_Dxvk_32to64_Bridge-Nightlybuild) | 27 | C++ |  | cn-crop-model |
 | [overflowofedge/ComfyUI-Qwen-Watermark](https://github.com/overflowofedge/ComfyUI-Qwen-Watermark) | 27 | Python | Local ComfyUI workflow for watermark, mosaic and irregular overlay removal with Qwen Image 2.1 and SAM | cn-crop-model |
 | [SheldonJoO/AirCard-iOS-CN](https://github.com/SheldonJoO/AirCard-iOS-CN) | 27 | Swift | AirCard-iOS 中文版 —— 在 iOS 27+ 上定制 Apple 钱包卡面、锁屏密码盘主题与 PosterBoard 壁纸。Mak5er/AirCard-iOS 的简体中文汉化版。 | cn-crop-model |
+| [T8mars/Comfyui-Strata-T8](https://github.com/T8mars/Comfyui-Strata-T8) | 27 | Python | ComfyUI nodes for Strata: text, structured prompts, vision and managed local inference with GPU handoff. Publisher: t8st | cn-crop-model |
 | [thaddeusryland6/seedance-2-0-short-drama-workflow](https://github.com/thaddeusryland6/seedance-2-0-short-drama-workflow) | 27 | Python | Argolink-focused short-drama production pipeline for Seedance 2.0. | cn-crop-model |
 | [yuanyang749/softie-idioms-app](https://github.com/yuanyang749/softie-idioms-app) | 27 | JavaScript |  | cn-crop-model |
 | [AMarvelousJ/gongzhonghao-zhuaqu](https://github.com/AMarvelousJ/gongzhonghao-zhuaqu) | 26 | Python | 把微信公众号某个博主的历史文章批量抓取并导入 Obsidian：图片全本地化、带 YAML frontmatter、自动生成索引 | cn-crop-model |
 | [Bemly/video](https://github.com/Bemly/video) | 26 | HTML | Opus5.5一句话核爆考研408统考、数学 动画MV、游戏编程挑战、代码艺术、框架介绍、程序介绍、文笔鉴赏 源文件 | cn-crop-model |
 | [linner1224/dsh-video-coursemap](https://github.com/linner1224/dsh-video-coursemap) | 26 | JavaScript | 视频课程知识地图 Agent（DeepSeek Harness 插件） | cn-crop-model |
 | [lvzhentao/chatgpt-prism2api](https://github.com/lvzhentao/chatgpt-prism2api) | 26 | Go |  | cn-crop-model |
+| [ONEGAYI/ZCode-Plugins](https://github.com/ONEGAYI/ZCode-Plugins) | 26 | JavaScript | ZCode 插件集：AI 会话自动命名、会话操控 MCP（Stop Hook + 官方远控通道） | cn-crop-model |
 | [SpookyWaste/dsh-bash-native](https://github.com/SpookyWaste/dsh-bash-native) | 26 | JavaScript | Rust 实现的 Windows 原生 POSIX bash 执行器：给 DSH 提供一个真正原生的 bash（不依赖 WSL 或 MSYS兼容层），支持 DSH 的三档权限策略、提供持久化终端工具 | cn-crop-model |
 | [WenchuLiu/Awesome-Few-Shot-Learning](https://github.com/WenchuLiu/Awesome-Few-Shot-Learning) | 26 |  | collection of few-shot papers | mechanistic-crop |
+| [xiwan/scroll-painting-animation](https://github.com/xiwan/scroll-painting-animation) | 26 | Python | 把长卷名画做成横向卷轴等距动画的 Agent Skill：九步流程、scrollkit 可复用库、ComfyUI 素材与 MMAudio 音效流水线。案例：《清明上河图》180s、《紫禁城》 | cn-crop-model |
 | [CXP-2024/pv-character-replacement-skill](https://github.com/CXP-2024/pv-character-replacement-skill) | 25 | Python | Character replacement for hand-drawn PV frame animation: source style, spatial differences, layered compositing and moti | cn-crop-model |
 | [GStaaaaa/ComfyUI-Gaoshang-Pose](https://github.com/GStaaaaa/ComfyUI-Gaoshang-Pose) | 25 | JavaScript | 高尚姿势编辑器：ComfyUI 1–9 人独立摆姿、9 图输入、彩色编号、站位与转身控制，适配 Qwen Image 2.1。 | cn-crop-model |
 | [mansicer/MaaPilot](https://github.com/mansicer/MaaPilot) | 25 | Python | Arknights account orchestration on top of MAA | cn-crop-model |
@@ -358,14 +388,17 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [termcavetw/openlawtw](https://github.com/termcavetw/openlawtw) | 25 | HTML |  | cn-crop-model |
 | [X-RayLuan/awesome-opus-5-5-video-prompts](https://github.com/X-RayLuan/awesome-opus-5-5-video-prompts) | 25 | Python | Curated Claude Opus 5.5 video demos with the creators' verbatim prompts (EN + 中文): code-drawn films, Blender, music vide | cn-crop-model |
 | [yangyiRunning/DataStructureAlgorithmsJava](https://github.com/yangyiRunning/DataStructureAlgorithmsJava) | 25 | JavaScript | 常见数据结构及算法（Java语言描述） | cn-crop-model |
+| [14790897/sleep-secret](https://github.com/14790897/sleep-secret) | 24 | Dart | 整夜录音、端侧识别的睡眠声音分析 App（Flutter + CED-tiny ONNX）。音频不出设备，没有账号也没有服务器。 | cn-crop-model |
 | [Chiyang001/DSHAN](https://github.com/Chiyang001/DSHAN) | 24 | JavaScript | Deepseek Harness for Android Native | cn-crop-model |
 | [Correia-jpv/fucking-public-apis](https://github.com/Correia-jpv/fucking-public-apis) | 24 | Python | A collective list of free APIs. With repository stars⭐ and forks🍴 | soil-carbon-crop |
 | [fywdy/chatgpt-chibi-pets](https://github.com/fywdy/chatgpt-chibi-pets) | 24 | Python | 8 unofficial chibi desktop pets for ChatGPT (Codex v2 sprite packs, 1536x2288): AI-model mascots — white dragon, whale m | cn-crop-model |
+| [gooking/apifm-webapi](https://github.com/gooking/apifm-webapi) | 24 | JavaScript | WEB/H5云开发工具包，借此工具包，你将无需投入服务器、无需接口编程、无需开发后台，将传统开发效率提升百倍 | cn-crop-model |
 | [muyao1987/haoutil](https://github.com/muyao1987/haoutil) | 24 | JavaScript | 常用js静态方法类库 | cn-crop-model |
 | [NeonMedusa/Sawdust](https://github.com/NeonMedusa/Sawdust) | 24 | C | A fast, simple and tiny DAW written in Zig — no runtime required. | cn-crop-model |
 | [wang-jiahao/gulou](https://github.com/wang-jiahao/gulou) | 24 | JavaScript | 南京大学鼓楼校园：步行、骑行、滑翔，在昼夜与晴雨中探索建筑、街道和校园故事。 | cn-crop-model |
 | [xihaian251/ml-research-audit](https://github.com/xihaian251/ml-research-audit) | 24 | Python | End-to-end provenance auditing for machine-learning research: dataset → experiment → result → paper claim. | cn-crop-model |
 | [youjin-a-lihua/wechat-vault](https://github.com/youjin-a-lihua/wechat-vault) | 24 | Python | 微信数据方舟 —— 开源、可 Docker 部署的微信聊天记录归档与查看系统 | cn-crop-model |
+| [yunsjxh/R3ShieldCore](https://github.com/yunsjxh/R3ShieldCore) | 24 | C++ | Windows 用户态行为拦截引擎（HIPS） —— 把 DLL 注入所有进程，hook ntdll / user32 / ws2_32 这些用户态出口，在行为真正发生之前拦下来。 | cn-crop-model |
 | [zhewang448/Stronghold-Protocol](https://github.com/zhewang448/Stronghold-Protocol) | 24 | JavaScript | 《明日方舟》「卫戍协议：盟约」非官方同人复刻的扩展分支：主机控制台、休整期回档、联动自选干员与可选皮肤（基于 sganggs/Stronghold-Protocol） | cn-crop-model |
 | [C3H3-AI/ha-lixiang](https://github.com/C3H3-AI/ha-lixiang) | 23 | Python | 理想汽车 Home Assistant 集成 —— 实时车辆状态 + 远程控制 + Lovelace 卡片 | cn-crop-model |
 | [elegant01/dsh-codearts](https://github.com/elegant01/dsh-codearts) | 23 | TypeScript | dsh-plugin, 在DSH中使用华为codearts的积分，token, | cn-crop-model |
@@ -383,6 +416,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [melonlee/AgentREST](https://github.com/melonlee/AgentREST) | 22 | Java | AgentREST — your REST API, ready for AI agents. An honest Spring Boot 4 + Java 21 starter whose endpoints are also MCP t | cn-crop-model |
 | [Oliver-Ysq/wave-flow](https://github.com/Oliver-Ysq/wave-flow) | 22 | TypeScript | Dynamic workflows for long-running, multi-CLI agent work — you conduct the team, agents raise a hand when they need you, | cn-crop-model |
 | [PatrickStar-cmd/random-signal-agent](https://github.com/PatrickStar-cmd/random-signal-agent) | 22 | Python | UESTC 随机信号课程智能体项目 | cn-crop-model |
+| [PuZhiweizuishuai/community](https://github.com/PuZhiweizuishuai/community) | 22 | Java | 基于spring boot与mybatis搭建的社区 | cn-crop-model |
 | [Snychng/open-active-theory](https://github.com/Snychng/open-active-theory) | 22 | GLSL | Daily Design .Art website with Active Theory Hydra and WebGL motion | cn-crop-model |
 | [yoqu/gonggong-space](https://github.com/yoqu/gonggong-space) | 22 | TypeScript | Self-hosted group chat for AI coding agents: @ a Bot and Claude Code / Codex works on a teammate's machine, preview resu | cn-crop-model |
 | [bangbuilds/code-doc-film](https://github.com/bangbuilds/code-doc-film) | 21 | JavaScript | Claude Code skill：一句话做出一条代码渲染的 3D 纪录短片（three.js + 真实地形 + numpy 配乐） | cn-crop-model |
@@ -392,6 +426,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [RK-BoilingPoint/H3-Visual-Marker-Control](https://github.com/RK-BoilingPoint/H3-Visual-Marker-Control) | 21 |  | Spatial control for video generation using hand-drawn visual markers on reference images + plain-English prompts. MiniMa | cn-crop-model |
 | [staciepomar-spec/RedGuo](https://github.com/staciepomar-spec/RedGuo) | 21 | Java | 红果免费短剧界面工具模块（LSPosed）· 状态栏/组件隐藏/倍速/画质 · 仅供学习交流 | cn-crop-model |
 | [takahiroanno/ai-law-refactoring](https://github.com/takahiroanno/ai-law-refactoring) | 21 | Python | AIで法律をリファクタリングする: 概念ベースで洗い出したアナログ規制の改正候補87件と、法体系のDRY化（共通法モジュール31種） | cn-crop-model |
+| [Aerunox/Archive](https://github.com/Aerunox/Archive) | 20 | Kotlin | Archive — 画廊与档案浏览 Android 客户端（Kotlin + Compose，支持离线归档 / 订阅通知 / 多账号 / OCR 文字识别） | cn-crop-model |
 | [Aolibibi/spinlens](https://github.com/Aolibibi/spinlens) | 20 | JavaScript | spinlens 是一个受「大肥鱼保卫战」启发的互联网话术甄别器 | cn-crop-model |
 | [Cyrene-xl/DSH-Cyrene](https://github.com/Cyrene-xl/DSH-Cyrene) | 20 | JavaScript | DeepSeek Harness 插件：增加「纯文本对话模式」agent 预设——整份替换系统提示词进行纯角色对话，只保留联网搜索与表情包。随包人设文本整理自开源项目 Cyrene-Agent（MIT）。 | cn-crop-model |
 | [defog-ai/factiq-plugin](https://github.com/defog-ai/factiq-plugin) | 20 | Python | Real-time economy+finance database for AI agents | soil-carbon-crop |
@@ -443,14 +478,18 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [githubms68/trime-dahi](https://github.com/githubms68/trime-dahi) | 17 |  | 为人不识大海版，阅尽同文也枉然！Trime, specially optimized and improved by Dahi：基于同文输入法(Trime) v3.3.12 的深度增强版（无联网权限）：剪切板收藏夹搜索/拖动排序/置顶、加密 | cn-crop-model |
 | [harry10086/WeaselTune](https://github.com/harry10086/WeaselTune) | 17 | TypeScript | 小狼毫输入法的图像界面配置工具 | cn-crop-model |
 | [he1ta0/iso-prerender](https://github.com/he1ta0/iso-prerender) | 17 | JavaScript | An offline pre-rendering pipeline and toolchain for 2:1 isometric sprites, plus a real-time lighting engine on top of th | cn-crop-model |
+| [hey345437-boop/futuresearch-gateway](https://github.com/hey345437-boop/futuresearch-gateway) | 17 | Go | 把 FutureSearch 的异步任务 API 反代成 OpenAI 兼容端点 + 管理面板 + 两组 MCP（研究 / 本地文件）。号池、租户额度、本地预览。 | cn-crop-model |
 | [hotpad100c/vector3](https://github.com/hotpad100c/vector3) | 17 | Java | Advanced editor interface and features for Flashback mod | cn-crop-model |
 | [LeapYa/wxsign](https://github.com/LeapYa/wxsign) | 17 | Python | 无需抓包与维护短期 Token 的微信小程序全自动签到方案。 | cn-crop-model |
 | [MisiteQ/QLink2Desktop](https://github.com/MisiteQ/QLink2Desktop) | 17 | Go | 把本机端口、Docker 容器、局域网或公网服务一键放到飞牛 fnOS 桌面 | cn-crop-model |
 | [rwanglq-ctrl/omarchy-xiaomipad9pm](https://github.com/rwanglq-ctrl/omarchy-xiaomipad9pm) | 17 | Shell | One-command Omarchy v4 desktop on Arch Linux ARM in a systemd-nspawn container on Android 16's Linux Terminal | cn-crop-model |
+| [RynOrca/Reed](https://github.com/RynOrca/Reed) | 17 | JavaScript | Reed 一苇 — 一苇以航，轻渡学海。独立 Windows 学习 Agent，支持角色技能、记忆与 Obsidian 笔记库。 | cn-crop-model |
 | [T8mars/comfyui-confucius-r2t2-t8](https://github.com/T8mars/comfyui-confucius-r2t2-t8) | 17 | Python | Confucius4-R2T2 GGUF Q8 speech-to-text nodes for ComfyUI (Windows/CUDA) | cn-crop-model |
 | [yanqiangmiffy/chinese-laya](https://github.com/yanqiangmiffy/chinese-laya) | 17 | HTML | chinese-laya | cn-crop-model |
 | [yuanbaobaoo/zcode-ohos](https://github.com/yuanbaobaoo/zcode-ohos) | 17 | TypeScript | ZCode Desktop 鸿蒙系统（HarmonyOS）适配版本 | cn-crop-model |
 | [YuanDayo/asmr-player](https://github.com/YuanDayo/asmr-player) | 17 | Kotlin | Android ASMR 曲库播放器：自动识别作品与台本、台本随播高亮、首页汇总与收听统计、播放页跟手生长、在线搜索直达下载（DLsite / asmr.one），HyperOS 风格界面，开源免费、本地优先 | cn-crop-model |
+| [2951461586/Doubao2API](https://github.com/2951461586/Doubao2API) | 16 | Go |  | cn-crop-model |
+| [bing-framework/Bing.Offices](https://github.com/bing-framework/Bing.Offices) | 16 | C# | Bing.Offices是Bing应用框架的Office操作类库。 主要用于Excel、Word、Pdf相关功能操作。 | cn-crop-model |
 | [Charmillionaire/xread](https://github.com/Charmillionaire/xread) | 16 | Rust | Next-gen web novel & media reader built with Rust and Vue, featuring Legado source parsing, audio/video streaming, and l | cn-crop-model |
 | [DuanNaiSheQu/telegram-cloud-control](https://github.com/DuanNaiSheQu/telegram-cloud-control) | 16 | Python | Telegram 多账号云控平台：FastAPI API + Worker 租约调度 + React 控制台 | cn-crop-model |
 | [dujeongil-galaxy/shuangxiugou](https://github.com/dujeongil-galaxy/shuangxiugou) | 16 | HTML | 查公司双休评级｜双休购 · 避雷单休大小周 996 血汗工厂 ｜ 浏览器直接在线访问，不懂代码零基础也能用 | cn-crop-model |
@@ -465,6 +504,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [OpenVGLab/awesome-opus5.5-frontend-showcases](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases) | 16 | JavaScript | A curated list of frontend showcases built by Claude Opus 5.5 — SVG games and animation, Lottie, voxel builds, Three.js | cn-crop-model |
 | [OurTaiko/OurTaikoPlay](https://github.com/OurTaiko/OurTaikoPlay) | 16 | C# | TJA Player written with Unity2D C#, Unity Taiko. | cn-crop-model |
 | [SilentFleetKK/qingming-bianjing](https://github.com/SilentFleetKK/qingming-bianjing) | 16 | HTML | 同一份提示词，两座汴京：Claude Opus 5.5 与 GPT 6 Sol 各自从零写出的《清明上河图》实时 3D 网页 · Same prompt, two cities — a real-time 3D Bianjing bench | cn-crop-model |
+| [xuzhang-android/DeviceToolbox](https://github.com/xuzhang-android/DeviceToolbox) | 16 | Java | Android 机型伪装工具箱：系统级属性改写 + Zygisk 逐应用伪装（App + 原生模块） | cn-crop-model |
 | [YoloLogic/ChinesePlusPlus](https://github.com/YoloLogic/ChinesePlusPlus) | 16 | C | 中文编程 / 汉语编程，这就是我所认为的最完美的中文编程 Chinese++，现代最强 Chinese++ VS 史上最强易语言，中文关键字编译器 · 中文报错与中文诊断 —— 用中文关键字写 C++，报错也是中文（7344 条中文诊断正文 | cn-crop-model |
 | [zhubowen-bot/Guncat-Work-for-hmos](https://github.com/zhubowen-bot/Guncat-Work-for-hmos) | 16 | TypeScript | 鸿蒙原生 AI 工作台｜不止电脑，鸿蒙手机也能用：鸿蒙原生 shell 容器（命令是 HarmonyOS .so，不经虚拟机）+ 鸿蒙原生编译 CPython 3.12（numpy/pandas/scipy/matplotlib 全离线）+ | cn-crop-model |
 | [zhuyansen/awesome-humanizer-skills](https://github.com/zhuyansen/awesome-humanizer-skills) | 16 |  | Humanizer and anti-slop skills: make AI-written text, code and UI read like a person made it, and detect AI tells. By ty | cn-crop-model |
@@ -490,6 +530,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Natsummerance/rust-ReadMD](https://github.com/Natsummerance/rust-ReadMD) | 15 | Rust | 100% 纯 Rust 原生全平台 Markdown 阅读器与编辑器：长文档语义分页、显示层非破坏纠错、Office/PDF/网页转 MD、离线 OCR、LaTeX 学术增强与 MCP 接入。官网地址：https://rust.readmd | cn-crop-model |
 | [Nisaka520/JevBystander](https://github.com/Nisaka520/JevBystander) | 15 | Kotlin | 安卓无障碍版微信判读：只读屏、只弹 3 条 Toast（意图 / 情绪 / 着急 / 建议），不生成回复文案、不发送 · 零第三方依赖，APK 861 KB | cn-crop-model |
 | [ryjayne89/sarpanel](https://github.com/ryjayne89/sarpanel) | 15 | Python |  | crop-phenology |
+| [sencloud/alpha-radar](https://github.com/sencloud/alpha-radar) | 15 | Python | 持续采集 TradingView 开源策略，在 A 股/期货上自动回测与证伪 | cn-crop-model |
 | [Shawn100861224/web3d-lab](https://github.com/Shawn100861224/web3d-lab) | 15 | Python | 3DGS 在线重建查看器 + 个人主页（郑州大学双足实验室 3D 方向考核作品） | cn-crop-model |
 | [showjiangnan/zcode-feiyu](https://github.com/showjiangnan/zcode-feiyu) | 15 | TypeScript | 飞鱼同学基于zcode官方仓库的二开zcode版本 | cn-crop-model |
 | [VenLac/kaguya-code](https://github.com/VenLac/kaguya-code) | 15 | TypeScript | Kaguya Code — AI coding workspace (unofficial fork of zai-org/ZCode, Apache-2.0) | cn-crop-model |
@@ -539,6 +580,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Jonnyan404/clip9](https://github.com/Jonnyan404/clip9) | 13 | Rust | Self-hosted cross-device clipboard and file transfer. Rust server, single binary, no database. | cn-crop-model |
 | [JuneYaooo/jev-healthcare-lab](https://github.com/JuneYaooo/jev-healthcare-lab) | 13 | Python | Jev vs DeepSeek 医疗任务对比：12 类场景、96 项测试，效果、耗时与费用一览。 &#124; Jev vs DeepSeek on 96 healthcare tasks across 12 scenarios: quality, | cn-crop-model |
 | [Junt184/DSEmployee](https://github.com/Junt184/DSEmployee) | 13 | TypeScript | DSEmployee: a digital employee platform built on DeepSeek Harness | cn-crop-model |
+| [kevindaze/EndfieldAnimationImporter](https://github.com/kevindaze/EndfieldAnimationImporter) | 13 | C++ |  | cn-crop-model |
 | [Limcrence/llm-armor-tester](https://github.com/Limcrence/llm-armor-tester) | 13 | Python | LLM 破甲测试器：AI 应用自动化渗透测试工具。700+ 载荷库、多轮攻击链、间接注入载体、语境感知判定、PDF 渗透报告、破防过程深度分析。仅限授权测试。LLM armor tester — automated jailbreak & | cn-crop-model |
 | [lol-beluga/honglou-agent](https://github.com/lol-beluga/honglou-agent) | 13 | Python | 《红楼梦》原文考证助手，支持多轮检索、上下文阅读与引用校验。采用 Python Agent + Java Spring Boot 架构，提供异步任务、检查点恢复、MySQL 持久化与 Redis 结果缓存。 | cn-crop-model |
 | [luoyunxiaotian/dsh-codegraph](https://github.com/luoyunxiaotian/dsh-codegraph) | 13 | TypeScript | DeepSeek Harness 代码架构图谱与业务时序流分析插件 (0-Token 本地静态解析 · 宏观架构 · 业务时序流 · 模块下钻) | cn-crop-model |
@@ -594,12 +636,14 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [ringozzt/howtolivebetter-research](https://github.com/ringozzt/howtolivebetter-research) | 12 | HTML | eternity4719/HowToLiveBetter 开源项目调研报告与思维导图（612 条循证生活指南） | cn-crop-model |
 | [topgptus/WechatVideoDL](https://github.com/topgptus/WechatVideoDL) | 12 | Python | 微信视频下载 | cn-crop-model |
 | [wyrt000/mi-song-gpt](https://github.com/wyrt000/mi-song-gpt) | 12 | TypeScript | 基于 songloft-plugin-miot 的定制版。执行流程：固定口令 → 语音记忆 → 搜索口令 → AI 语义判定 → 问答接管。新增问答接管（小爱答不上来时由大模型接管，可联网搜索/带上下文/分段播报）、AI 播放意图语义判定、 | cn-crop-model |
+| [ycwycw2020/GPT_Dragon_girl_transformation](https://github.com/ycwycw2020/GPT_Dragon_girl_transformation) | 12 | JavaScript | 一个中文版的live2d codex GPT6龙娘形象工作站助手 | cn-crop-model |
 | [zhangheqing11/PsyHOT](https://github.com/zhangheqing11/PsyHOT) | 12 | TypeScript | 每天读完心理学和精神医学的新研究，挑出值得看的几条。期刊、预印本、学会和媒体 94 个信源，模型精选与中文日报。基于 AIHOT 开源框架。 | cn-crop-model |
 | [Zhangyi20020929/technical-roadmap-skill](https://github.com/Zhangyi20020929/technical-roadmap-skill) | 12 | Python | 技术路线skill：论文与国自然科研申请技术路线图，多配色、可编辑SVG与拆分检查。 | cn-crop-model |
 | [ajietudou007/TraceDot](https://github.com/ajietudou007/TraceDot) | 11 | HTML | 迹点点 TraceDot · 集成式旅行纪念票根工作室：十种票面一站式制作收藏，行程自动绘制成中国地图，串成旅行编年史与年度报告。纯前端单文件，浏览器 / Windows / macOS 全平台 | cn-crop-model |
 | [bayuewind/Muse-desktop-pet](https://github.com/bayuewind/Muse-desktop-pet) | 11 | JavaScript | Muse桌面宠物：macOS 原生状态监控、文字与语音输入、多格式回复接收 | cn-crop-model |
 | [chai2shi-spec/BiliMusic](https://github.com/chai2shi-spec/BiliMusic) | 11 | TypeScript | BiliMusic，免登录的bilibili音乐播放器。 | cn-crop-model |
 | [ChariskQAQ/PixelRigStudio](https://github.com/ChariskQAQ/PixelRigStudio) | 11 |  | Pixel Rig Studio 是一款面向像素美术创作者与独立游戏开发者的 Windows 离线创作工具，将像素绘制、二维骨骼动画和三维模型转精灵整合在同一工作区。支持图层绘制、骨骼绑定、IK 姿势调整与时间轴编辑，可将骨骼动画烘焙为像素 | cn-crop-model |
+| [cyberdaddyleo/deepseek-meihuaqi](https://github.com/cyberdaddyleo/deepseek-meihuaqi) | 11 | JavaScript | 赛博老爸的 Harness 换装器：原生 DeepSeek Harness 启动动画、界面皮肤与独立桌宠，内置完整素材和 AI 部署提示词。macOS Apple Silicon，已适配 Harness 0.2.0-rc.2 / 0.2.1 | cn-crop-model |
 | [Cyr1s-dev/Lynceus](https://github.com/Cyr1s-dev/Lynceus) | 11 | Rust | Evidence-chain security audit platform: Rust/Axum control plane, mission-driven branch exploration, and external worker | cn-crop-model |
 | [daguaid341-cpu/write-30-second-storyboards](https://github.com/daguaid341-cpu/write-30-second-storyboards) | 11 | JavaScript | Rui-Skills：漫剧与真人剧独立制作，默认30秒分镜；支持小说改编、大纲、人物与场景道具设定、剧本、角色资产管理，以及ANERNEQ（北极之息）真人剧光影参考与原创提示词模板。 | cn-crop-model |
 | [E1Byte/wechat-jev-android](https://github.com/E1Byte/wechat-jev-android) | 11 | Kotlin | 安卓版微信一对一聊天实时分析助手 · LSPosed 模块，调 TypeSafe Jev 决策模型分析情绪/意图/潜台词，气泡下方本地卡片显示（只读不发） | cn-crop-model |
@@ -647,6 +691,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Liliths-Legacy/DOL-FertilityExpansion-MOD](https://github.com/Liliths-Legacy/DOL-FertilityExpansion-MOD) | 10 | JavaScript | DOL生育玩法扩展 | cn-crop-model |
 | [liu-657667/macsoul](https://github.com/liu-657667/macsoul) | 10 | Swift | A native macOS developer companion for system monitoring, developer tools, network insights, and AI coding quotas. Built | cn-crop-model |
 | [liveinaus/BembyPro](https://github.com/liveinaus/BembyPro) | 10 |  |  | cn-crop-model |
+| [lixiang1994/VideoPlayer](https://github.com/lixiang1994/VideoPlayer) | 10 | Swift |  | cn-crop-model |
 | [lokkl-LZY/oppowatch2-root](https://github.com/lokkl-LZY/oppowatch2-root) | 10 | Shell | OPPO Watch 2 (OW20W1) permanent root toolkit - PC-driven fastrpc exploit + v7 boot + TWRP recovery (A.89 / A.92) | cn-crop-model |
 | [Mattcryptohk/shared-project-memory](https://github.com/Mattcryptohk/shared-project-memory) | 10 | Python | Claude Code 與 Codex 的共用專案記憶、checkpoint 及交接機制；可移植 Skill 與 Python runtime。 | cn-crop-model |
 | [mingyangbest/r1-frontscreen](https://github.com/mingyangbest/r1-frontscreen) | 10 | Go | 海康 R1/R1X 前置触摸屏管理工具：Material You 三页信息面板、Web 控制、智能风扇调速、天气展示，CPU 占用优化到单核 2.1% | cn-crop-model |
@@ -654,6 +699,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [OMSociety/dsh-ssh-tunnel](https://github.com/OMSociety/dsh-ssh-tunnel) | 10 | JavaScript | DSH 插件：多机 SSH 工作台，侧栏终端与双栏 SFTP，模型经 SSHManager 执行命令、传文件。 | cn-crop-model |
 | [OrdoEden/Galchat](https://github.com/OrdoEden/Galchat) | 10 | Swift |  | cn-crop-model |
 | [qi-1021/M9A-Meow](https://github.com/qi-1021/M9A-Meow) | 10 | Kotlin | 《重返未来：1999》小助手 Android 版，全日常一键长草！&#124; Assistant For Reverse: 1999 on Android | cn-crop-model |
+| [RT-Thread-packages/infrared_framework](https://github.com/RT-Thread-packages/infrared_framework) | 10 | C | Infrared framework based on RT-Thread's pin,pwm and hwtimer driver. | cn-crop-model |
 | [Snychng/ocean-below-the-surface](https://github.com/Snychng/ocean-below-the-surface) | 10 | JavaScript | Interactive ocean descent built with React, Three.js, WebGL2, GPU FFT waves and custom GLSL optics. | cn-crop-model |
 | [SymonChu/coolapk-windows](https://github.com/SymonChu/coolapk-windows) | 10 | Vue | 酷安 Windows 单文件版 · 非官方 · Tauri 2 + Vue 3 + Rust | cn-crop-model |
 | [THUboran/china-law-mcp](https://github.com/THUboran/china-law-mcp) | 10 | Python | ⚖️ 中国法律条文 MCP 服务器 &#124; 378 部法律 · 23,995 条现行法条检索 + 引用核验（防幻觉）&#124; 免费、免注册、免 API key、本地运行 &#124; Chinese statute retrieval + citation v | cn-crop-model |
@@ -662,6 +708,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [virgoone/pixi-gomoku](https://github.com/virgoone/pixi-gomoku) | 10 | TypeScript | 用 Claude Code + Opus 打造的开源 PixiJS 五子棋：三档 AI、WebRTC 好友对战、宝箱动画、排行榜与跨设备存档。 | cn-crop-model |
 | [wwppp/spektra-darkroom](https://github.com/wwppp/spektra-darkroom) | 10 | Python |  | cn-crop-model |
 | [xiaoyeuzixi/KAKA-PRO](https://github.com/xiaoyeuzixi/KAKA-PRO) | 10 | C | PUBG DMA 辅助 KAKA-PRO（kaka 二改）· 源码 + 编译产物 + 配置示例 &#124; QQ 交流群 835775657 | cn-crop-model |
+| [Xu060113/SekiroCraft-Passthrough](https://github.com/Xu060113/SekiroCraft-Passthrough) | 10 | Java | Experimental Minecraft 1.20.1 Fabric / Sekiro bridge with shared-memory transport and D3D11 compositing. Windows x64. | cn-crop-model |
 | [YouLan5418/Perspectra](https://github.com/YouLan5418/Perspectra) | 10 | TypeScript | An AI-native, semi-open game platform blending Visual Novels, RPGs, and Life Simulation, featuring autonomous AI charact | cn-crop-model |
 | [ywt-helloworld/RAGStudy](https://github.com/ywt-helloworld/RAGStudy) | 10 | C++ |  | cn-crop-model |
 | [zmom0/momo-color-picker](https://github.com/zmom0/momo-color-picker) | 10 | Python | Momo Color Picker — an HSV-style Oklab/Oklch color picker for Krita 5.3.x (64-bit Windows): hue ring + S/V square with O | cn-crop-model |
@@ -679,6 +726,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [EVOL233awa/nxopen-journal](https://github.com/EVOL233awa/nxopen-journal) | 9 | Python | 面向 Siemens NX 12 的 agent 技能：NXOpen Python journal 覆盖建模/装配/工程图/有限元/运动仿真/逆向重建，51 个带判定的回归用例 + 静态检查规则库，支持无界面批处理回放。 | cn-crop-model |
 | [FluxMind-O/Hupu_Luna](https://github.com/FluxMind-O/Hupu_Luna) | 9 | TypeScript | 纯净轻快的 HarmonyOS  第三方虎扑客户端 | cn-crop-model |
 | [Huajijiangqwq/CONTROL-Resonant-Bilibili-Livestream-Theme](https://github.com/Huajijiangqwq/CONTROL-Resonant-Bilibili-Livestream-Theme) | 9 | JavaScript |  | cn-crop-model |
+| [Hugsy19/nol-wam](https://github.com/Hugsy19/nol-wam) | 9 | JavaScript | Whack-a-mole for NOL World | cn-crop-model |
 | [hyydmmhy/DocToPdfTool](https://github.com/hyydmmhy/DocToPdfTool) | 9 | C# | 多功能文档格式转换工具，支持 文档转 PDF、Word 转 PDF、Excel 转 PDF、Excel 转图片、PPT 转 PDF、PPT 转 Word、PPT 转图片、Word 转图片、图片转 PDF、PDF 加密、PDF 转 Word、 | mdl-cropbox |
 | [jnchen/QSkin](https://github.com/jnchen/QSkin) | 9 | QML | A framework-level design system for Qt Quick. One style contract, four design languages (TDesign, Ant Design, Arco Desig | cn-crop-model |
 | [justhalfbit/dsh-plugin-jev-effort-selector](https://github.com/justhalfbit/dsh-plugin-jev-effort-selector) | 9 | JavaScript | DeepSeek Harness (DSH) 推理等级自动选择插件：由 Jev System One 模型判断每条消息值多少思考量，按模型声明的等级自动推导档位，上下文信封让「继续」这类追问继承话题深度，低置信度向上取，任何失败都静默沿用原 | cn-crop-model |
@@ -709,6 +757,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [XRC111/dsh-desktop](https://github.com/XRC111/dsh-desktop) | 9 | Python | DSH Desktop Unofficial— DeepSeek Harness 的 Windows 桌面壳（Electron）：热更新体系 / stable-beta-dev 多通道发版 / Win7 支持 非官方！ | cn-crop-model |
 | [yexiaoqq/conglai-tiquan](https://github.com/yexiaoqq/conglai-tiquan) | 9 | Java | 聪来提权 — 基于 DFRoot (DirtyFrag) 的 Android 触发式提权应用适配版，针对 Samsung Galaxy S23 (SM-S9110) / KernelSU v3.2.5 late-load | cn-crop-model |
 | [YU123-ZZZ/zcodeknight-YU](https://github.com/YU123-ZZZ/zcodeknight-YU) | 9 | TypeScript |  | cn-crop-model |
+| [yzfly/dianmo](https://github.com/yzfly/dianmo) | 9 | Rust | 点墨 Dianmo · 为 Surface 等 Windows 触屏设备打造的手机式中文输入法（全拼/小鹤/九宫格、语音、剪贴板、电脑键盘模式）· 指尖一点，落字成墨 | cn-crop-model |
 | [zhuzhe1983/C1Max-Apps](https://github.com/zhuzhe1983/C1Max-Apps) | 9 | C++ |  | cn-crop-model |
 | [zjdcliyongjian/ai-research-copilot-workbench](https://github.com/zjdcliyongjian/ai-research-copilot-workbench) | 9 | JavaScript | 开源 AI 科研工作台：证据核验、文献调研、论文写作与人工审阅闭环 | cn-crop-model |
 | [ZZPBY/tickcount](https://github.com/ZZPBY/tickcount) | 9 | Kotlin | &#91;CN&#93;极简、纯离线的安卓倒数日 / 倒计时日历。纪念日、生日、考试的天数倒数，支持桌面小组件、精确到分钟、标签、置顶、搜索排序与自定义主题色。不要任何权限、不联网、无广告、开源。 &#91;EN&#93;A minimal, fully offline | cn-crop-model |
@@ -725,6 +774,8 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [cmeng-CM/Gourd](https://github.com/cmeng-CM/Gourd) | 8 | Swift | 壶中天（壶中天地）——一个小容器里装下一整个天地；屏幕顶部那个小口展开，就是你的整块工作台。 | cn-crop-model |
 | [cooperchx/50-animation-style-prompts](https://github.com/cooperchx/50-animation-style-prompts) | 8 |  | 50 种 AI 动画美学 Skill：风格名称、画面参考与中英文提示词，支持按风格调用和按需求推荐。来源：网络。 | cn-crop-model |
 | [CroissanTTs/dsh-harness-jarvis](https://github.com/CroissanTTs/dsh-harness-jarvis) | 8 | TypeScript | 贾维斯 · 常驻桌面的悬浮窗桌面助手 / 桌面宠物 —— DSH Desktop 的粒子光球：快速审批权限、⌃⌥J 快速对话。A floating-window desktop assistant & desktop pet for DSH | cn-crop-model |
+| [cslaochai/cslkhis](https://github.com/cslaochai/cslkhis) | 8 | Java | 基于 Spring Boot 3 + Vue 3 的一体化医院信息系统（HIS），覆盖门诊挂号、医生站、收费结算、住院管理、医技检查检验、药房药库、病案统计与医保（DRG/结算清单）全流程，内置 AI 辅助模块：知识库 RAG 问答、影像/ | cn-crop-model |
+| [csr0403p-bit/taobao-shopping-mcp](https://github.com/csr0403p-bit/taobao-shopping-mcp) | 8 | JavaScript | AI 伴侣的淘宝逛街 MCP：心愿单状态机 + 家规预算硬约束 + 人工支付闭环 + 登录过期自动回二维码 &#124; AI-companion Taobao shopping MCP with wishlist, budget policy & | cn-crop-model |
 | [cz413/Dock](https://github.com/cz413/Dock) | 8 | TypeScript | 本地优先的 Windows 实验室服务器工作台：集中管理多台服务器 SSH 会话、NVIDIA GPU 监控、SFTP 和 VS Code Remote-SSH，无需部署服务端。 | cn-crop-model |
 | [deric-yang/OpenAIGames-EledenRing-BossFight](https://github.com/deric-yang/OpenAIGames-EledenRing-BossFight) | 8 | GDScript | 全 AI 引擎创作的 3A 游戏垂直切片：艾尔登法环boss战 | cn-crop-model |
 | [FCL2025/aniimo-dungeon-map](https://github.com/FCL2025/aniimo-dungeon-map) | 8 | JavaScript |  | cn-crop-model |
@@ -738,6 +789,8 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [hongweifei/dsh-memory](https://github.com/hongweifei/dsh-memory) | 8 | JavaScript |  | cn-crop-model |
 | [hoobnn/hoobnn-agent-mods](https://github.com/hoobnn/hoobnn-agent-mods) | 8 | TypeScript | Claude Code 插件合集（mods）：状态栏 HUD、任务进度条、回合回执、运行动画与宠物、Tailscale 节点状态、agent-relay 进度 · Free open-source Claude Code plugins: | cn-crop-model |
 | [hwsyyds666/Aicode-Glass](https://github.com/hwsyyds666/Aicode-Glass) | 8 | Kotlin | 一个运行在安卓上的AI程序，带有快照回退，GIT仓库，终端，skill等任何你可以想到的功能 | cn-crop-model |
+| [imRoxy2222/lsp_AutoSceenOff](https://github.com/imRoxy2222/lsp_AutoSceenOff) | 8 | Kotlin | lsposed模块, 无操作自动息屏, 防止短视频等app播放一整夜 | cn-crop-model |
+| [is-hp-is-mad/chat2work](https://github.com/is-hp-is-mad/chat2work) | 8 | JavaScript | Windows 本机原生 Claude Cowork 集成工作站：零付费门槛、100% 宿主机原生运行、免虚拟机沙盒、48 个官方对齐生产力工具 | cn-crop-model |
 | [jiangrun0213/strata-v100-notes](https://github.com/jiangrun0213/strata-v100-notes) | 8 | Python | 双 V100 (SXM2/NVLink) 运行 Strata 引擎：Flash-Next 125B MoE SM70 实验通道编译移植、peer-tier 双卡部署实录与深度基准（解码 59~63 tok/s / Prefill 765 t | cn-crop-model |
 | [koogg/story-to-handdraw-comic](https://github.com/koogg/story-to-handdraw-comic) | 8 | HTML |  | cn-crop-model |
 | [liushuai0922/health-companion](https://github.com/liushuai0922/health-companion) | 8 | Python |  | cn-crop-model |
@@ -748,6 +801,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Mzy123l/dsh-plugin-remote-access](https://github.com/Mzy123l/dsh-plugin-remote-access) | 8 | JavaScript | 为 DeepSeek Harness 桌面版提供「限网段 + 可选数字密码」的远程访问入口 | cn-crop-model |
 | [nimeng1299/libertas](https://github.com/nimeng1299/libertas) | 8 | Java | libertas | cn-crop-model |
 | [ns2250225/ask-book](https://github.com/ns2250225/ask-book) | 8 | Python | 将书本知识转化为技能然后提问学习的软件 | cn-crop-model |
+| [paicat1/Bonsai-27B-NInfer-kvmem](https://github.com/paicat1/Bonsai-27B-NInfer-kvmem) | 8 | Python |  | cn-crop-model |
 | [Panda-995/DP104-Studio](https://github.com/Panda-995/DP104-Studio) | 8 | Python | TICKTYPE DP-104 键盘的 Windows 托盘控制台：像素工坊 / 文本槽 / 灯光 / 打字里程碑 / AI 动画生成 | cn-crop-model |
 | [Plus2z/H2Launcher](https://github.com/Plus2z/H2Launcher) | 8 | Smali | 重温一加氢 OS（H2OS）核心设计哲学：33% 自由视窗、沉浸调色盘与呼吸感卡片流 | cn-crop-model |
 | [ptkdLLL/comicshelf-android](https://github.com/ptkdLLL/comicshelf-android) | 8 | Kotlin | 安卓漫画阅读器（SMB/NAS 大书库）+ 局域网 OCR/翻译后端（检测+OCR+LLM 整本后台机翻） | cn-crop-model |
@@ -775,7 +829,9 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [woson-L/dsh-em-agent](https://github.com/woson-L/dsh-em-agent) | 8 | HTML | DSH EM Agent · Antenna Design Console — driven by CST Studio Suite MCP | cn-crop-model |
 | [wsf73/short-drama-factory](https://github.com/wsf73/short-drama-factory) | 8 | Python | 抖音/红果爆款短剧工业化编剧系统 v4.4 — 纯剧本引擎（40赛道+六母型钩子+九类反转+广电16号令合规，自带 E1~E24 / S1~S8 机检脚本） | cn-crop-model |
 | [XDflight/NeteaseMusicDownloader](https://github.com/XDflight/NeteaseMusicDownloader) | 8 | Rust | 云音下载姬 · 跨平台的网易云音乐批量下载器 | cn-crop-model |
+| [xm2284/bili-ai-favorites-organizer](https://github.com/xm2284/bili-ai-favorites-organizer) | 8 | Svelte | B站 收藏夹 分类 整理 智能整理器 &#124; 「小明」AI B站收藏夹智能整理器 · 基于 DeepSeek 的油猴脚本。关键词：B站收藏夹 收藏夹分类 收藏夹整理 收藏夹管理 收藏夹 分类 整理 B站 油猴脚本 脚本 AI分类。AI/本地双模 | cn-crop-model |
 | [xm2284/jsnu-laundry-radar](https://github.com/xm2284/jsnu-laundry-radar) | 8 | Kotlin | 洗衣房 雷达 &#124; 校园洗衣机 实时状态 &#124; 江苏师大 (Haile Life) 洗衣房空位雷达。关键词：洗衣房雷达 校园洗衣 洗衣机状态 空位 洗衣提醒 排队 Android 小组件。Kotlin + Jetpack Compose。 | cn-crop-model |
+| [yihuandeps/aigc-agent](https://github.com/yihuandeps/aigc-agent) | 8 | Python | 从零手搓的 AIGC 内容生产 Agent：在终端里对话，把一句创意做成短剧成片、抖音短视频、广告片和海报。自研 harness：人审挂起、资产血缘、整批报价、质检门、预算护栏 | cn-crop-model |
 | [YuniCaI2/CcinoGPU](https://github.com/YuniCaI2/CcinoGPU) | 8 | C++ | A High Performance GPU Lib Based on Vulkan. | cn-crop-model |
 | [1430038895/STM32F407-Modbus-RTU-TCP-gateway-FreeRTOS-LwIP-](https://github.com/1430038895/STM32F407-Modbus-RTU-TCP-gateway-FreeRTOS-LwIP-) | 7 | C | STM32F407 Modbus RTU/TCP gateway (FreeRTOS + LwIP) | cn-crop-model |
 | [1nuoiscute/SRTP-K230-Fire-Guardian](https://github.com/1nuoiscute/SRTP-K230-Fire-Guardian) | 7 | Python | 基于 K230 与 RT-Thread Smart 的厨房火焰检测、多传感器融合与自适应联动研究原型；公开源码、复现记录、模型评测和参考资料。 | cn-crop-model |
@@ -790,12 +846,14 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [C2006L/dafeiyu](https://github.com/C2006L/dafeiyu) | 7 | TypeScript |  | cn-crop-model |
 | [caijimiao345/study-abroad-planner](https://github.com/caijimiao345/study-abroad-planner) | 7 | JavaScript | AI-agent skill that exhaustively searches worldwide degree programmes, verifies every figure against official university | cn-crop-model |
 | [CangShui/lghub-api](https://github.com/CangShui/lghub-api) | 7 | Python | 罗技 G HUB 驱动级键鼠控制 API —— 常驻服务(管道/TCP) + 静态链接 C ABI DLL。含 15 个 IOCTL 完整逆向、运行时设备发现、驱动更新自适应。 | cn-crop-model |
+| [Catfish872/NationalSpire](https://github.com/Catfish872/NationalSpire) | 7 | C# | 国运尖塔：《杀戮尖塔 2》生涯与社区模组。源码公开，禁止商用（PolyForm Noncommercial 1.0.0）。 | cn-crop-model |
 | [cheig/LayerAnalyzer](https://github.com/cheig/LayerAnalyzer) | 7 | Kotlin |  | cn-crop-model |
 | [chengzhipcx/wuye](https://github.com/chengzhipcx/wuye) | 7 | CSS | 小区物业管理系统 &#124; Spring Boot 2.7 + Spring Data JPA + EasyUI/Bootstrap，由 SSH 架构整体迁移，前后端契约兼容 | cn-crop-model |
 | [chenshi221/ark_novel](https://github.com/chenshi221/ark_novel) | 7 | Dart | 使用flutter构建的第三方轻小说文库客户端 | cn-crop-model |
 | [chenzhuanxin/china-futures-data-terminal](https://github.com/chenzhuanxin/china-futures-data-terminal) | 7 | HTML | 国内期货全量数据终端：6大交易所全合约实时行情 · 9周期全量K线 · 品种加权自算 · 持仓龙虎榜 · 一键exe启动 · 纯静态零依赖 | cn-crop-model |
 | [Cy0109cY/Confocal-Viewer-for-Mac](https://github.com/Cy0109cY/Confocal-Viewer-for-Mac) | 7 |  | Confocal Viewer for Mac — 面向 macOS 的共聚焦 / 荧光图像查看工具（CZI / ND2 / LIF / TIFF）。免费版 + 完整版（10 元终身） | cn-crop-model |
 | [daxingxing-six66/gori-agent](https://github.com/daxingxing-six66/gori-agent) | 7 | TypeScript |  | cn-crop-model |
+| [DCDYSMRZ/OMP-Desktop](https://github.com/DCDYSMRZ/OMP-Desktop) | 7 | HTML |  | cn-crop-model |
 | [deepseekv41flash/dsh-context-truth](https://github.com/deepseekv41flash/dsh-context-truth) | 7 | JavaScript | 给 DSH 模型每轮回填宿主实测的上下文占用，并阻止"上下文快用尽"的错判被压缩摘要继承。 | cn-crop-model |
 | [dhy0302/AutoLyrics](https://github.com/dhy0302/AutoLyrics) | 7 | Kotlin | Automatic lyrics generation and matching tool | cn-crop-model |
 | [DOIT-Ben/DeepSeek-Reflex](https://github.com/DOIT-Ben/DeepSeek-Reflex) | 7 | C# | DeepSeek 随叫随到：Windows 置顶聊天小窗、全局快捷键、草稿安全取词与顺滑圆角。MIT 开源。 | cn-crop-model |
@@ -820,6 +878,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [langbyyi/wxtap](https://github.com/langbyyi/wxtap) | 7 | Go | 微信小程序安全调试工作台：集成运行时调试、接口与云函数捕获、源码还原及资产整理，支持桌面 GUI 与 MCP 智能体接入。 | cn-crop-model |
 | [LanMeiJun/guoapp](https://github.com/LanMeiJun/guoapp) | 7 | Dart | 红果鉴/真果鉴 - 简助手蓝白卡片风 UI | cn-crop-model |
 | [LaohuAD/laohu-creative-skills](https://github.com/LaohuAD/laohu-creative-skills) | 7 | JavaScript | 老胡为AI造梦师准备的造梦师技能，涵盖了音乐、封面、视频、标题等多个内容创作以及发布领域，由造梦师根据自身审美水平合理搭配完成AI创作和发布，让我们一起给这个世界画个梦！ | cn-crop-model |
+| [laozhong86/ugc-character-designer](https://github.com/laozhong86/ugc-character-designer) | 7 | Python |  | cn-crop-model |
 | [lianzhimanye/dsh-bard-0.10](https://github.com/lianzhimanye/dsh-bard-0.10) | 7 | JavaScript |  | cn-crop-model |
 | [liceses/dsh-cosplay](https://github.com/liceses/dsh-cosplay) | 7 | TypeScript | DSH 角色扮演插件：角色卡（系统提示词注入 + 用户提示词改写）、可分享的单文件卡包、复刻原版 UI 的角色页签与首轮选角 chip | cn-crop-model |
 | [Lucifer-St/lucifer-novelai-fx](https://github.com/Lucifer-St/lucifer-novelai-fx) | 7 | JavaScript | Lucifer NovelAI FX — Windows / Android 创作工作台、分享版源码、下载与使用说明 | cn-crop-model |
@@ -877,6 +936,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [annkun/dsh-memory](https://github.com/annkun/dsh-memory) | 6 | TypeScript | Deepseek harness memory | cn-crop-model |
 | [aritosi/weread-guizang](https://github.com/aritosi/weread-guizang) | 6 | Python | 把微信读书 skills 还原成开箱即用的工具 —— 取书、搜索、笔记回顾、Anki 导出、MCP 接入 | cn-crop-model |
 | [Asaceoo/bili-note-skills](https://github.com/Asaceoo/bili-note-skills) | 6 | Python | 把一份 B 站转录稿 / 学习 markdown，自动生成 6 类学习物料的学习包：智能摘要、术语表、知识导图、动画 HTML、补充知识、深度理解文档。全部由当前 AI 模型直接执行，零外部 API 依赖，带质量门禁校验。 | cn-crop-model |
+| [ashllll/p4-7b-fnos-monitor](https://github.com/ashllll/p4-7b-fnos-monitor) | 6 | C | ESP32-P4 7 英寸触摸屏的飞牛 fnOS 监控面板 + NAS 只读采集端 + 飞牛应用包（逐路温度/设备名，可配对） | cn-crop-model |
 | [asuhu/lnamp](https://github.com/asuhu/lnamp) | 6 | Shell | 一键源码编译安装LNMP LAMP Tomcat | cn-crop-model |
 | [ayst-z/music-code-mv](https://github.com/ayst-z/music-code-mv) | 6 | JavaScript | DSH plugin: render code-driven music videos (music-code-mv) — deterministic Canvas2D/Three.js shots, headless-Chrome or | cn-crop-model |
 | [Azzle05/Deepseek-Whale-Pet](https://github.com/Azzle05/Deepseek-Whale-Pet) | 6 | JavaScript | Windows 桌面 DeepSeek 余额与系统内存监控小鲸鱼，支持透明气泡、桌面横条、音效、托盘和便携版 EXE。 | cn-crop-model |
@@ -885,12 +945,14 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [beizheguangdexiangrikui/kuihua](https://github.com/beizheguangdexiangrikui/kuihua) | 6 | HTML | Lumen · 多模型 AI 桌面工作站 —— 一个界面接入 27 家大模型服务商，自定义系统提示一键注入、流式对话、文件附件、插件与本地工具，附桌面壁纸引擎。绿色免安装，Windows 10/11 x64。 | cn-crop-model |
 | [boringstudent/codebuddy-switch](https://github.com/boringstudent/codebuddy-switch) | 6 | Rust | WorkBuddy / CodeBuddy 多账号切换、积分监控与本地 API 代理中转桌面 App（Tauri）。整合 changexbc/workbuddy-switch 与 hailinzhao/antigravity-tools。 | cn-crop-model |
 | [BoteXu/BioResearchWorkbench](https://github.com/BoteXu/BioResearchWorkbench) | 6 | Python | Biomni-founded biomedical workbench for multi-omics, CADD, virtual perturbation, QC-gated server workflows, evidence rev | cn-crop-model |
+| [BUGJI/IzukiJS](https://github.com/BUGJI/IzukiJS) | 6 | Kotlin | Android 自动化脚本运行时 · 用 QuickJS 写脚本，无障碍 / Shizuku / Root / 蓝牙 HID 多后端驱动设备，内置找图找色、OCR 与 AI Agent 脱困 | cn-crop-model |
 | [bzsanti/oxidize-python](https://github.com/bzsanti/oxidize-python) | 6 | Python | Python bindings for oxidize-pdf — generate, parse, split, merge & manipulate PDFs with native Rust performance. No C dep | mdl-cropbox |
 | [callme707/task_vault](https://github.com/callme707/task_vault) | 6 | Rust |  | cn-crop-model |
 | [chen813913-hash/AI-Card-Catcher](https://github.com/chen813913-hash/AI-Card-Catcher) | 6 | Python | 把 AI 角色聊天网站的人物卡/世界书/破甲提示词完整抓下来的本地中间人工具，支持一键导入 ai-character-chat | cn-crop-model |
 | [chenyuxiaojin/opus55-video-style-prompts](https://github.com/chenyuxiaojin/opus55-video-style-prompts) | 6 | HTML | 15 种视频风格的「与内容无关」提示词图鉴:截图 + 中英文提示词,一键复制给 Claude Code | cn-crop-model |
 | [cnlarry/EOS](https://github.com/cnlarry/EOS) | 6 | TSQL | Enterprise OS，企业操作系统，AI时代企业级管理系统的正确形态。本项目是2008年成型的闭源项目，巅峰期数百家客户同时使用，是最早一批B\S架构的企业级管理系统。由于旧系统基于IE浏览器开发，兼容性极差，因此我将它彻底重构并开源 | cn-crop-model |
 | [cocolight/fluxdown-plugin-m3u8](https://github.com/cocolight/fluxdown-plugin-m3u8) | 6 | JavaScript |  | cn-crop-model |
+| [Deng2010/vr-oi-simulator](https://github.com/Deng2010/vr-oi-simulator) | 6 | JavaScript | VR OI 参赛模拟器 | cn-crop-model |
 | [dengjp905/EmberTCAD](https://github.com/dengjp905/EmberTCAD) | 6 | Python | Open-source AI Assistant for Sentaurus TCAD and Sentaurus Workbench | cn-crop-model |
 | [doublequiet-on/taki-ournotes-bot](https://github.com/doublequiet-on/taki-ournotes-bot) | 6 | Python | Taki：基于 NeriWST/ournotes-qq-bot 的 Our Notes 日服 QQ 查询机器人（非官方） | cn-crop-model |
 | [Elevenoven/Trellora](https://github.com/Elevenoven/Trellora) | 6 | TypeScript | Trellora 面向需要持续阅读、写作和整理资料的开发者、学生及知识工作者。你可以用普通 Markdown 文件记录想法，导入项目文档，通过检索和 AI 找到依据，再把回答保存成笔记、章节知识或可追溯的记忆。 | cn-crop-model |
@@ -920,6 +982,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [lawchat-oss/taiwan-legal-deid](https://github.com/lawchat-oss/taiwan-legal-deid) | 6 | Python | De-identification for Taiwanese legal documents: realistic pseudonyms with a reversible mapping, on CPU | cn-crop-model |
 | [LCTechGroup/Image_Viewer](https://github.com/LCTechGroup/Image_Viewer) | 6 | HTML | A universal local resource browser | cn-crop-model |
 | [lifujie1992-wq/qianniu-standalone-bridge](https://github.com/lifujie1992-wq/qianniu-standalone-bridge) | 6 | Python | 独立千牛消息桥：复用官方千牛登录会话，页内 IMSDK 事件订阅 + Frida/AppBiz 原生发送，不依赖第三方注入 DLL | cn-crop-model |
+| [lkhfrgc/scholar-llm-wiki](https://github.com/lkhfrgc/scholar-llm-wiki) | 6 | Python | A knowledge base toolkit for research and literature review. AI agents compile papers, books and notes into a structured | cn-crop-model |
 | [Longxiangjunlin/dsh-endfield-theme](https://github.com/Longxiangjunlin/dsh-endfield-theme) | 6 | JavaScript | Arknights: Endfield theme for the DeepSeek Harness Web GUI — charcoal + hazard-yellow industrial HUD, first-paint boot s | cn-crop-model |
 | [lyh355016875-ui/Robot-Arm-Simulator](https://github.com/lyh355016875-ui/Robot-Arm-Simulator) | 6 | JavaScript | 基于 Three.js 的六轴机械臂 3D 仿真器，支持正逆运动学、关节控制、自动抓取与末端位姿反馈。 | cn-crop-model |
 | [LynShen-Team/Aogiri-Desktop](https://github.com/LynShen-Team/Aogiri-Desktop) | 6 | TypeScript | LynShen Desktop - coding agent workbench with Monoize gateway integration | cn-crop-model |
@@ -929,6 +992,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [MetalRiver/cabinet-drawer](https://github.com/MetalRiver/cabinet-drawer) | 6 | Rust | A local-first Windows drawer for apps, files, URLs, snippets and passwords. No account, no telemetry. | cn-crop-model |
 | [Ming-QWQ520/JMComic-Flutter](https://github.com/Ming-QWQ520/JMComic-Flutter) | 6 | Dart | 基于 JMcomic-API 协议的跨平台漫画阅读客户端（Android / Windows · Flutter 3.47.5），仅供学习研究 | cn-crop-model |
 | [mmdnaihuangbao/CodexDowngradedMonitor](https://github.com/mmdnaihuangbao/CodexDowngradedMonitor) | 6 | Rust | Codex降智雷达 | cn-crop-model |
+| [Mono-Ling/SpaceZ-2D](https://github.com/Mono-Ling/SpaceZ-2D) | 6 | C++ | 2D physics engine for Unity. C++20 native core (BVH, GJK/EPA, Sequential Impulse) + C# managed layer. Discrete & Continu | cn-crop-model |
 | [Moolmool114/KingdomTwoCrowns-Trainer](https://github.com/Moolmool114/KingdomTwoCrowns-Trainer) | 6 |  | Standalone Windows trainer and pixel HUD for Kingdom Two Crowns. Compiled releases and documentation only. | cn-crop-model |
 | [mufeng05/ha-york-smart-home](https://github.com/mufeng05/ha-york-smart-home) | 6 | Python | Home Assistant integration for York air conditioners via the 约克智慧家 (York Smart Home) cloud | cn-crop-model |
 | [NekoCitrus/Neko-VRC](https://github.com/NekoCitrus/Neko-VRC) | 6 | Python | VRChat OSC SPS/OGB depth controller for DG-LAB Coyote and Opossum devices. | cn-crop-model |
@@ -940,71 +1004,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [pan-nie/wechat-article](https://github.com/pan-nie/wechat-article) | 6 | Python |  | cn-crop-model |
 | [ppxxforever/fuck-educoder](https://github.com/ppxxforever/fuck-educoder) | 6 | Python |  | cn-crop-model |
 | [Qiyao404/CORAL](https://github.com/Qiyao404/CORAL) | 6 | TypeScript |  | cn-crop-model |
+| [qmy1990/MediaVision](https://github.com/qmy1990/MediaVision) | 6 | C | Cross-platform C++ SDK for real-time portrait effects: beauty filters, face reshaping, makeup, background blur and repla | cn-crop-model |
 | [QYG-EC/H7_Framework](https://github.com/QYG-EC/H7_Framework) | 6 | C |  | cn-crop-model |
-| [QZzwj/kith-skill](https://github.com/QZzwj/kith-skill) | 6 | Python | 一个聊天人格Skill包生成工具，将QQ等来源的聊天记录蒸馏为轻量、便于上传和迁移的SKILL.md、关系记忆文件及.zip技能包。生成结果可用于支持Skill格式或类似技能包机制的工具，当前主要适配QZdesk。 | cn-crop-model |
-| [Realfie57/workbuddy-pointpal](https://github.com/Realfie57/workbuddy-pointpal) | 6 | C# | WorkBuddy 积分余额桌宠 | cn-crop-model |
-| [RoversCode/NearMate](https://github.com/RoversCode/NearMate) | 6 | Python | NearMate — 免费开源的 Windows 桌面 AI 工作搭子，支持实时语音、屏幕理解与任务操作。Apache-2.0。 | cn-crop-model |
-| [Sakurashiyo/yumesute-server](https://github.com/Sakurashiyo/yumesute-server) | 6 | C# | 一个基于c#开发的wds本地服务端(wip) | cn-crop-model |
-| [Sakuta014/xiaoshua](https://github.com/Sakuta014/xiaoshua) | 6 | Kotlin | xiaoshua app | cn-crop-model |
-| [shinku-xuan/dsh-luna-theme](https://github.com/shinku-xuan/dsh-luna-theme) | 6 | JavaScript | 借鉴 Luna-Chat 视觉语言的 **DeepSeek Harness（DSH）换肤插件**，桌面端与 Web 端通用。 | cn-crop-model |
-| [shj4588/AlphaPi-STEM-XIAOZHI](https://github.com/shj4588/AlphaPi-STEM-XIAOZHI) | 6 | HTML |  | cn-crop-model |
-| [SmartArduino/pxa-apps](https://github.com/SmartArduino/pxa-apps) | 6 | C |  | cn-crop-model |
-| [Sonnet0524/wechat-corpus-toolkit](https://github.com/Sonnet0524/wechat-corpus-toolkit) | 6 | Python | 微信语料本地分析工具链 — wechat-decrypt 完整下游扩展：提key/解密/导出/建库/27个分析脚本。语料数据全程不出本机，LLM判读层可选云端API或本地模型（可完全离线）。MIT双署名。 | cn-crop-model |
-| [starsinking07/alp-toolbox](https://github.com/starsinking07/alp-toolbox) | 6 | Python | 黑鲨风神 BRB02／BRB03 的 Windows 散热器工具箱，支持 USB 和蓝牙 BLE。 | cn-crop-model |
-| [Sunshinin11/GTA-2-N64-Recomp](https://github.com/Sunshinin11/GTA-2-N64-Recomp) | 6 | C++ | &#91;Finished&#93; GTA 2 port for Nintendo 64 (libdragon + gta2_re decomp). Source code only - bring your own game data. No furt | model-stics |
-| [SuQiandYing/ExeRepair](https://github.com/SuQiandYing/ExeRepair) | 6 | Python | ExeRepair 是用于本地 EXE 容器检查、内容提取和特定构建修复的工具 | cn-crop-model |
-| [syiism/loomproxy](https://github.com/syiism/loomproxy) | 6 | Go |  | cn-crop-model |
-| [sywdn-001/AutoOps](https://github.com/sywdn-001/AutoOps) | 6 | Python | 开源运维堡垒机：身份与权限审计 + 命令策略管控 + SSH 网关 + 网页终端（Linux / WinRM）+ WebRDP + SFTP + AI 运维助手 + 防篡改审计 | cn-crop-model |
-| [TheM14/foo_input_joc](https://github.com/TheM14/foo_input_joc) | 6 | C++ | 基于JustOneCacophony C++内核版本修改而来的E-AC-3 JOC的Foobar播放组件 | cn-crop-model |
-| [vow132/wisdom-tree](https://github.com/vow132/wisdom-tree) | 6 | TypeScript | 植物大战僵尸智慧树，小心别被吃掉脑子 | cn-crop-model |
-| [wenbyin/YTraderHarness](https://github.com/wenbyin/YTraderHarness) | 6 | Python |  | cn-crop-model |
-| [wfsg00098/YogaITS](https://github.com/wfsg00098/YogaITS) | 6 | C# |  | cn-crop-model |
-| [WLChara/RAReplayPlugin](https://github.com/WLChara/RAReplayPlugin) | 6 | C++ | open source replay plugin for Red Alert 2 Yuri's Revenge . | cn-crop-model |
-| [woaphone/mtk-mod-tee-nogz](https://github.com/woaphone/mtk-mod-tee-nogz) | 6 | Python | on mtk devices patch tee to disable geniezone | cn-crop-model |
-| [wuhutakeoffyoo/booth-cli](https://github.com/wuhutakeoffyoo/booth-cli) | 6 | Python | Booth.pm (VRChat/同人市场) 搜索 CLI，为 AI agent 设计，零依赖 Python | cn-crop-model |
-| [WuYiLingOps/dockpilot](https://github.com/WuYiLingOps/dockpilot) | 6 | TypeScript | 面向 Linux 与 Windows 的轻量级开源 Docker 桌面管理应用。 | cn-crop-model |
-| [xccado/Xu](https://github.com/xccado/Xu) | 6 | Java | Xse - 支付宝芝麻粒免root自动化模块（Sesame魔改版，极夜霓虹UI + Web远程面板 + 桌面小部件） | cn-crop-model |
-| [xiantuhenlan/ComfyUI-Xiantu-QwenImage21-Workbench](https://github.com/xiantuhenlan/ComfyUI-Xiantu-QwenImage21-Workbench) | 6 | JavaScript | 闲兔 Qwen Image 2.1 素材、参考图、提示词与批量图片管理工作台节点 | cn-crop-model |
-| [XiaochunLilyWang/pulse-practice](https://github.com/XiaochunLilyWang/pulse-practice) | 6 | HTML | PULSE 四键节奏练习器：自定义 BPM、节奏与键型，支持手机竖屏和小红书小工具离线包。 | cn-crop-model |
-| [XiaoHang9527/orcad-capture-quick-tools](https://github.com/XiaoHang9527/orcad-capture-quick-tools) | 6 | Tcl | Cadence OrCAD Capture 16.6 快捷工具：NC 标记、位号重排、页码重置、标题栏同步及引脚网络表导出 | cn-crop-model |
-| [XiaoQAQ10086/PMCA-Installer](https://github.com/XiaoQAQ10086/PMCA-Installer) | 6 | Rust | 在 Windows 上给索尼相机安装 Android 应用的图形工具（中文界面） | cn-crop-model |
-| [xiaoxi-li/ai-interview-assistant](https://github.com/xiaoxi-li/ai-interview-assistant) | 6 | Rust |  | cn-crop-model |
-| [xinyuzjj/junlive](https://github.com/xinyuzjj/junlive) | 6 | Rust | JunLive —— 多平台直播聚合桌面客户端（斗鱼/虎牙/B站/抖音/YouTube/SOOP/Twitch）。Tauri 2 + Vue 3。 | cn-crop-model |
-| [XueRenYi0/InkTeach](https://github.com/XueRenYi0/InkTeach) | 6 | C# | Windows 课堂批注覆盖层：在 PPT / WPS / 任意软件上直接写板书。低延迟压感书写、22 种图形、白板与 PPT 联动、计时器与随机点名。A transparent classroom annotation overlay f | cn-crop-model |
-| [xw1998/mdk_agent_mcp](https://github.com/xw1998/mdk_agent_mcp) | 6 | C | 现在mdk可以直接接进AI调试了哦，多出去走走看看大好风景吧。keil uvision mcp stm32 cortex-m embedded debugger uvsock reverse-engineering | cn-crop-model |
-| [xzk49/Stray-iOS](https://github.com/xzk49/Stray-iOS) | 6 | Objective-C | Experimental Stray 1.6 ARM64 macOS-to-iOS adaptation: native UIKit/Metal/audio bridges, Xbox touch controls, and local b | cn-crop-model |
-| [yehuzi2026/workbuddy-skills-hub](https://github.com/yehuzi2026/workbuddy-skills-hub) | 6 | Python | 75 个开箱即用的 WorkBuddy / CodeBuddy AI Agent 技能，覆盖投标标书、自媒体运营、合同法务、工程造价、本地大模型、Windows 运维等 10 大场景。中文实战库，即拷即用。 | cn-crop-model |
-| [YellFunGit/IndoorunSDKIosDemo](https://github.com/YellFunGit/IndoorunSDKIosDemo) | 6 | Objective-C | IndoorunSDK IOS端demo | cn-crop-model |
-| [yembors64632/dsh-workbuddy-connect](https://github.com/yembors64632/dsh-workbuddy-connect) | 6 | JavaScript | 把 WorkBuddy / WorkBuddy AI 桌面 App 的订阅模型接入 DeepSeek Harness（个人自用方案） | cn-crop-model |
-| [YiIimini/dsh-manju-studio](https://github.com/YiIimini/dsh-manju-studio) | 6 | JavaScript | 【停止维护更新】漫剧工作台 DSH 插件：小说→分镜→本地 H3 渲染→成片 | cn-crop-model |
-| [yizhishudaixiong/dabao](https://github.com/yizhishudaixiong/dabao) | 6 | Go | 特别适用于Python新手的一键打包工具-好看的Python转EXE工具 | cn-crop-model |
-| [Yoahoug/BeaconTower](https://github.com/Yoahoug/BeaconTower) | 6 | Go | 自托管服务器监控面板：SSH 无 Agent 采集 · RAPL 功耗计量 · 一键 WireGuard 组网 · NATFRP/ChmlFrp/Cloudflare 内网穿透托管 · v2.8 双主题前端（Toy/Classic 一键互切 | cn-crop-model |
-| [yogurt7771/ComfyUI-YogurtNodes-MinimaxH3Director](https://github.com/yogurt7771/ComfyUI-YogurtNodes-MinimaxH3Director) | 6 | Python |  | cn-crop-model |
-| [Yunmoan/thmr-app](https://github.com/Yunmoan/thmr-app) | 6 | Dart |  | cn-crop-model |
-| [yuufey/eu4-llm-diplomacy](https://github.com/yuufey/eu4-llm-diplomacy) | 6 | Python | 在EU4中，由LLM操控对手国家的外交！仍处于开发阶段，欢迎加入。 | cn-crop-model |
-| [zakozako2233/RTLPlayground-FG4GT2SX](https://github.com/zakozako2233/RTLPlayground-FG4GT2SX) | 6 |  | 睿颖 FG-4GT-2SX 2.5G 交换机定制管理固件（基于 RTLPlayground 二次开发） | cn-crop-model |
-| [zhangshichun/oauth-pkce](https://github.com/zhangshichun/oauth-pkce) | 6 | TypeScript | OAuth + PKCE授权的经典实现，可直接本地支持WorkBuddy、Claude Code、Trae Work、Codex 各种主流Herness客户端，直接拿去抄和改！ | cn-crop-model |
-| [zhc9968/ZufyUI](https://github.com/zhc9968/ZufyUI) | 6 | C++ | A native Win32 UI framework for C++, rendered with Direct2D. Includes a layout system, widgets, signals/slots, high-DPI | cn-crop-model |
-| [zhouwei713/wechat-skills](https://github.com/zhouwei713/wechat-skills) | 6 | Python | 两个 WorkBuddy Skill：把微信群聊天记录变成日报长图，把公众号文章拆成可检测撞题的选题库 | cn-crop-model |
-| [zieang88888/free-programming-books-zh](https://github.com/zieang88888/free-programming-books-zh) | 6 |  | 中文免费编程学习资源导航：350 个精选免费资源、22 个分类，改编自 39.8 万星 free-programming-books | cn-crop-model |
-| [ZMofficial114514/smart-crawler](https://github.com/ZMofficial114514/smart-crawler) | 6 | Python | AI-assisted web scraping framework (Playwright) with a built-in web console and plugin system | cn-crop-model |
-| [zty828/OPUS5.5-COD](https://github.com/zty828/OPUS5.5-COD) | 6 | JavaScript |  | cn-crop-model |
-| [zzt718/fzs1-decloud](https://github.com/zzt718/fzs1-decloud) | 6 | Shell | 蜂助手 S1 (MIBOX-668M2) 去云控改造 + 工具箱（IMEI改串/锁频段/锁频点/锁小区/数据面板）。含 ASR 平台（ASR1802/ASR1803）LTE 模组 AT 命令实测文档：AT*BAND band lock / | cn-crop-model |
-| [0sha0/ADOFAI-PERFECT](https://github.com/0sha0/ADOFAI-PERFECT) | 5 | C++ |  | cn-crop-model |
-| [11QYS/lingxi](https://github.com/11QYS/lingxi) | 5 | C# | 桌面助手 | cn-crop-model |
-| [1471155912/CISTrack](https://github.com/1471155912/CISTrack) | 5 | HTML | 星网与千帆低轨星座在轨追踪：纯前端、无服务端；可在线用，也可下载 ZIP 本地部署并定时自动更新，单文件可离线打开 &#124; Live tracker for China's CSCN & Qianfan LEO constellations: | cn-crop-model |
-| [1579486875/SiNiSistar2-AllAbnormalMod](https://github.com/1579486875/SiNiSistar2-AllAbnormalMod) | 5 | C# | SiNiSistar 2 运行时 Mod：把游戏全部异常状态（70 项）做成可自由开关、自由调等级的悬浮面板。不修改游戏任何文件，纯运行时接口调用，附自动安装器与完整说明。 | cn-crop-model |
-| [2214331539/Yita](https://github.com/2214331539/Yita) | 5 | C# | Translate everywhere | cn-crop-model |
-| [2439810550/buddy-deck](https://github.com/2439810550/buddy-deck) | 5 | C# | 把 WorkBuddy 桌面 App 的账号变成本地 AI 网关 —— 多账号、自动签到、滑动窗口续期、四种协议，Claude Code / Codex / pi / DSH 都能接 | cn-crop-model |
-| [27painter/ShakeGuard](https://github.com/27painter/ShakeGuard) | 5 | Kotlin | 免 root 去除 ColorOS 摇一摇广告 / 开屏广告 / OAID 追踪 / 广告域名（无障碍 + 本地 DNS 拦截）｜No-root ad blocker for ColorOS | cn-crop-model |
-| [363540372liu-png/FPGA-image-edge-detection-system-based-on-Ti60F225](https://github.com/363540372liu-png/FPGA-image-edge-detection-system-based-on-Ti60F225) | 5 | SystemVerilog |  | cn-crop-model |
-| [3acloud/openair](https://github.com/3acloud/openair) | 5 | Python | Turn Skills into apps, making AI capabilities easier to use and manage. | cn-crop-model |
-| [54Lynnn/graphify-jev](https://github.com/54Lynnn/graphify-jev) | 5 | Python | Next-gen Codebase Knowledge Graph with TypeSafe JEV Semantic Navigation & Zero Vector DB. Accurate to the code line, 90% | cn-crop-model |
-| [a15242408085-bot/pm-prd-skills](https://github.com/a15242408085-bot/pm-prd-skills) | 5 | Python | 面向中文产品经理的 11 个 PRD Skills：用户反馈、需求撰写、自检、指标、风险、AI 评测与上线建议。MIT 开源。 | cn-crop-model |
-| [a756598009-cmyk/Qwen-Image-2.1---AMD-GPU-](https://github.com/a756598009-cmyk/Qwen-Image-2.1---AMD-GPU-) | 5 |  | Qwen-Image-2.1-无审查版-AMD-GPU部署方案 | cn-crop-model |
-| [a961282799-crypto/dsh-timeband](https://github.com/a961282799-crypto/dsh-timeband) | 5 | TypeScript | DeepSeek Harness 头像旁的峰谷时段、倒计时与 24 小时时间轴插件 | cn-crop-model |
-| [aaabrli/dsh-thu-automad](https://github.com/aaabrli/dsh-thu-automad) | 5 | TypeScript |  | cn-crop-model |
-| [abaabaaba234/shield-vehicle-resupply](https://github.com/abaabaaba234/shield-vehicle-resupply) | 5 | Lua | Helldivers 2 Lua mod: vehicles inside an FX-12 shield generator bubble are continuously repaired and resupplied. | cn-crop-model |
-| [adandd-byte/EvoHarnessAlert](https://github.com/adandd-byte/EvoHarnessAlert) | 5 | Python |  | cn-crop-model |
 
-The 40863 remaining candidates, with fewer stars, are in `catalog/repositories.json`.
+The 42418 remaining candidates, with fewer stars, are in `catalog/repositories.json`.
