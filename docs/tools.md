@@ -1440,7 +1440,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 - [DSSAT/pythia](https://github.com/DSSAT/pythia) - Another Gridded Modeling Framework. `★ 28` `no licence`
 - [davidstackio/apsimRegions](https://github.com/davidstackio/apsimRegions) - ApsimRegions is a one-way nested climate-crop modeling framework that links gridded weather data (rain, temperature, radiation, etc.) with the point-specific APSIM crop model. `★ 27` `MIT`
 - [Paloschi/AquaGrid](https://github.com/Paloschi/AquaGrid) - AquaCrop on rasters: zarr in/out, Numba CPU/GPU. `★ 25` `custom licence`
-- [ajwdewit/pyCGMS](https://github.com/ajwdewit/pyCGMS) - Python implementation of Crop Growth Monitoring System as implemented by the EU MARS project. `★ 14` `no licence`
+- [ajwdewit/pyCGMS](https://github.com/ajwdewit/pyCGMS) - Python implementation of Crop Growth Monitoring System as implemented by the EU MARS project. `★ 13` `no licence`
 - [KUL-RSDA/RegionalAC_Py](https://github.com/KUL-RSDA/RegionalAC_Py) - Regional AquaCrop Python wrapper. `★ 12` `no licence`
 - [celray/CoSWAT-Framework](https://github.com/celray/CoSWAT-Framework) - This is the code for setting up the Community SWAT+ Model. It is made to work with Docker so that if software get's updated, it still works. `★ 11` `MIT`
 - [smarsGroup/geo_epic_win](https://github.com/smarsGroup/geo_epic_win) - This package scales EPIC crop simulations across large regions using remote sensing and geospatial data, with a built-in calibration module for local parameter tuning. `★ 8` `BSD-3-Clause`
