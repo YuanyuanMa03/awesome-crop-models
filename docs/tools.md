@@ -164,7 +164,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 
 #### C++
 
-- [openalea/lpy](https://github.com/openalea/lpy) - An open source python version of the Lindenmayer Systems. `★ 102` `custom licence`
+- [openalea/lpy](https://github.com/openalea/lpy) - An open source python version of the Lindenmayer Systems. `★ 103` `custom licence`
 - [openalea/plantgl](https://github.com/openalea/plantgl) - Geometry tools for building and analyzing virtual plant representations. `★ 81` `custom licence`
 - [ARPA-SIMC/agrolib](https://github.com/ARPA-SIMC/agrolib) - Agrolib are a set of libraries for agrometeorological modeling and climate analysis. They include a numerical solution for three-dimensional water and heat flow in the soil, water balance… `★ 12` `LGPL-3.0`
 - [openalea/StructureAnalysis](https://github.com/openalea/StructureAnalysis) - Plant structure analysis. `★ 5` `no licence`
@@ -1356,7 +1356,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 
 #### R
 
-- [PecanProject/pecan](https://github.com/PecanProject/pecan) - The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox. `★ 248` `custom licence`
+- [PecanProject/pecan](https://github.com/PecanProject/pecan) - The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox. `★ 256` `custom licence`
 - [mnqoliveira/data-assimilation-tomato-models](https://github.com/mnqoliveira/data-assimilation-tomato-models) - Code used in the project "Leveraging data assimilation and monitoring data for improvement of crop growth estimates in protected environments". It includes tomato models implementations, and scripts… `★ 16` `MIT`
 - [SandroGroth/phenoRS](https://github.com/SandroGroth/phenoRS) - R package for automated phenology metrics extraction from remotely sensed data. `★ 5` `GPL-3.0`
 - [cran/WCM](https://github.com/cran/WCM) - :exclamation: This is a read-only mirror of the CRAN R package repository. WCM — Water Cloud Model (WCM) for the Simulation of Leaf Area Index (LAI) and Soil Moisture (SM) from Microwave… `★ 4` `no licence`

@@ -1158,7 +1158,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 #### Python
 
 - [mishagrol/pyRothC](https://github.com/mishagrol/pyRothC) - python version of RothC 26.3 Soil Carbon Model. `★ 24` `CC0-1.0`
-- [Rothamsted-Models/RothC_Py](https://github.com/Rothamsted-Models/RothC_Py) - RothC code in Python language. `★ 18` `Apache-2.0`
+- [Rothamsted-Models/RothC_Py](https://github.com/Rothamsted-Models/RothC_Py) - RothC code in Python language. `★ 19` `Apache-2.0`
 - [DEMENT-Model/DEMENTpy](https://github.com/DEMENT-Model/DEMENTpy) - A spatially explicit trait- and individual-based microbial systems modelling framework. `★ 16` `MIT`
 - [MatteoBertagni/SMEW](https://github.com/MatteoBertagni/SMEW) - Soil Model for Enhanced Weathering (SMEW): a dynamic, depth-averaged ecohydrological and biogeochemical model for enhanced weathering dynamics in the upper soil layers. `★ 8` `AGPL-3.0`
 - [bsulman/CORPSE-N](https://github.com/bsulman/CORPSE-N) - Code for microbe/mineral/rhizosphere model of plant-mycorrhizal-soil interactions. `★ 5` `no licence`
@@ -1207,7 +1207,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 
 #### R
 
-- [MPIBGC-TEE/SoilR](https://github.com/MPIBGC-TEE/SoilR) - Development version of the SoilR package. `★ 34` `no licence`
+- [MPIBGC-TEE/SoilR](https://github.com/MPIBGC-TEE/SoilR) - Development version of the SoilR package. `★ 35` `no licence`
 - [LukeEcomod/SoilCarbon](https://github.com/LukeEcomod/SoilCarbon) - Soil Carbon models. `★ 13` `no licence`
 - [climatefarmers/soil-modelling](https://github.com/climatefarmers/soil-modelling) - Modelling of Carbon in Soil. `★ 10` `no licence`
 - [Rothamsted-Models/RothC_R](https://github.com/Rothamsted-Models/RothC_R) - RothC code in R language. `★ 6` `Apache-2.0`
@@ -1539,7 +1539,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 - [altmenorg/HAsmartirrigation](https://github.com/altmenorg/HAsmartirrigation) - Smart Irrigation custom component for Home Assistant. `★ 570` `MIT`
 - [woodcrafty/PyETo](https://github.com/woodcrafty/PyETo) - Reference and potential evapotranspiration calculation routines. `★ 179` `BSD-3-Clause`
 - [hectornieto/pyTSEB](https://github.com/hectornieto/pyTSEB) - Two-source energy balance calculations for vegetation evapotranspiration. `★ 172` `GPL-3.0`
-- [pyet-org/pyet](https://github.com/pyet-org/pyet) - Reference and potential evaporation estimation methods in Python. `★ 166` `MIT`
+- [pyet-org/pyet](https://github.com/pyet-org/pyet) - Reference and potential evaporation estimation methods in Python. `★ 167` `MIT`
 - [kthorp/pyfao56](https://github.com/kthorp/pyfao56) - FAO-56 crop water use and irrigation calculations using dual coefficients. `★ 101` `custom licence`
 - [kaust-halo/geeet](https://github.com/kaust-halo/geeet) - Evapotranspiration (ET) models for use in python and with integration into Google Earth Engine. `★ 69` `MIT`
 - [Open-ET/openet-ssebop](https://github.com/Open-ET/openet-ssebop) - Earth Engine SSEBop ET Model. `★ 58` `Apache-2.0`
@@ -1905,7 +1905,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 
 - [KingGloose/fao-penman-monteith-js](https://github.com/KingGloose/fao-penman-monteith-js) - This is a repository for calculating the FAO-Penman-Monteith equation using JavaScript. `★ 11` `MIT`
 - [alejandroechev/cropet](https://github.com/alejandroechev/cropet) - cropet. `no licence`
-- [alviandf/furrow](https://github.com/alviandf/furrow) - Irrigation planner for farm managers: Expo (React Native) app, Hono API on Postgres, and an explainable FAO-56 model. `no licence`
+- [alviandf/furrow](https://github.com/alviandf/furrow) - Irrigation planner for farm managers: Expo (React Native) app, Hono API on Postgres, and an explainable FAO-56 model. `no licence` `not found or inaccessible`
 - [giftdayo54/CWR-Intelligent-Irrigation-Scheduler](https://github.com/giftdayo54/CWR-Intelligent-Irrigation-Scheduler) - No description provided. `no licence`
 - [leif-Simplified/Simplified-Irrigation-Calculator](https://github.com/leif-Simplified/Simplified-Irrigation-Calculator) - A smart irrigation calculator that uses ET, soil type, nozzle selection, sun exposure, slope, and pressure to generate accurate watering schedules. `no licence`
 - [MohammedBelfellah/OleaSat](https://github.com/MohammedBelfellah/OleaSat) - OleaSat is a smart irrigation advisory platform for olive farms. It combines satellite indices, weather-based FAO-56 irrigation logic, and a dashboard workflow to help farmers decide when and how… `no licence`
@@ -2369,7 +2369,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 
 #### Fortran
 
-- [swat-model/swatplus](https://github.com/swat-model/swatplus) - Watershed soil, water, and agricultural management process simulations. `★ 91` `LGPL-2.1`
+- [swat-model/swatplus](https://github.com/swat-model/swatplus) - Watershed soil, water, and agricultural management process simulations. `★ 92` `LGPL-2.1`
 - [crazyzlj/SWAT](https://github.com/crazyzlj/SWAT) - An unofficial SWAT (Soil & Water Assessment Tool) code collection from official historical releases and the scientific community. `★ 80` `no licence`
 - [smwesten-usgs/swb](https://github.com/smwesten-usgs/swb) - Soil-Water-Balance: A Modified Thornthwaite-Mather Soil-Water-Balance Code for Estimating Groundwater Recharge. `★ 42` `custom licence`
 - [smwesten-usgs/swb2](https://github.com/smwesten-usgs/swb2) - SWB 2.0: a refactored version of the Soil-Water-Balance code. `★ 25` `custom licence`
@@ -2381,8 +2381,8 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 - [ryanpmcg/WEPP-WQ](https://github.com/ryanpmcg/WEPP-WQ) - Water Erosion Prediction Project Water Quality (WEPP-WQ) Model Code. `★ 5` `AGPL-3.0`
 - [ShengLanLuKPHDK/SWATAU](https://github.com/ShengLanLuKPHDK/SWATAU) - New modules developed for Soil and Water Assessment Tool (SWAT) revision 664. `★ 5` `no licence`
 - [spark-hydro/SWAT-MODFLOW3](https://github.com/spark-hydro/SWAT-MODFLOW3) - SWAT-MODFLOW3 model. `★ 5` `LGPL-2.1`
+- [swat-model/swat2012](https://github.com/swat-model/swat2012) - SWAT development migrated from Bitbucket. `★ 4` `no licence`
 - [JiangCong1990/AHMS-IRRIG](https://github.com/JiangCong1990/AHMS-IRRIG) - Atmospheric and Hydrological Modelling System integrated IRRigation module (AHMS-IRRIG) (Jiang et al., 2022). `★ 3` `no licence`
-- [swat-model/swat2012](https://github.com/swat-model/swat2012) - SWAT development migrated from Bitbucket. `★ 3` `no licence`
 - [Arcenic4444/swatplus-SFS](https://github.com/Arcenic4444/swatplus-SFS) - An extended SWAT+ model (SWAT+SFS) for simulating temporally heterogeneous and rainfall-responsive fertilization in smallholder farming systems. `★ 2` `no licence`
 - [junyuqi1984/SWAT-FT](https://github.com/junyuqi1984/SWAT-FT) - An enhanced SWAT model with a physically-based soil temperature module. `★ 2` `no licence`
 - [XYang-EcoHydroWQ/mHM-Nitrate_v2.0](https://github.com/XYang-EcoHydroWQ/mHM-Nitrate_v2.0) - A fully distributed, process-based catchment nitrate model. `★ 2` `custom licence`
