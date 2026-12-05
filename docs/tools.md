@@ -746,9 +746,9 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 - [BramDr/VIC_support](https://github.com/BramDr/VIC_support) - Supporting documentation and scripts for VIC. `★ 7` `GPL-3.0`
 - [rsachse/luess](https://github.com/rsachse/luess) - A R package for estimation of ecosystem services based on LPJmL model output. `★ 7` `GPL-2.0`
 - [SticsRPacks/SticsOnR](https://github.com/SticsRPacks/SticsOnR) - A Package to control STICS from R. `★ 7` `LGPL-3.0`
+- [SticsRPacks/SticsRFiles](https://github.com/SticsRPacks/SticsRFiles) - Read and modify STICS input/output files:. `★ 7` `LGPL-3.0`
 - [devalc/Pi-VAT](https://github.com/devalc/Pi-VAT) - A post-processing, interactive visualization, and analysis tool to synthesize multi-scenario, multi-watershed outputs from process-based geospatial models WEPP and SWAT. `★ 6` `MIT`
 - [Risk-Team/AquaCropPlotter](https://github.com/Risk-Team/AquaCropPlotter) - AquaCropPlotter is an R Shiny app for processing and visualizing FAO AquaCrop model output files. `★ 6` `no licence`
-- [SticsRPacks/SticsRFiles](https://github.com/SticsRPacks/SticsRFiles) - Read and modify STICS input/output files:. `★ 6` `LGPL-3.0`
 - [jknappe/hydrus2r](https://github.com/jknappe/hydrus2r) - R package to import HYDRUS 2D/3D simulation results into R. `★ 5` `MIT`
 - [joergsteinkamp/RLPJGUESS](https://github.com/joergsteinkamp/RLPJGUESS) - No description provided. `★ 5` `GPL-3.0` `archived`
 - [tdeswaef/aquacroponr](https://github.com/tdeswaef/aquacroponr) - R package with wrapper functions for AquaCrop. `★ 5` `MIT`
@@ -1843,7 +1843,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 
 - [ropensci/nasapower](https://github.com/ropensci/nasapower) - API Client for NASA POWER Global Meteorology, Surface Solar Energy and Climatology in R. `★ 108` `custom licence`
 - [nasa/NASAaccess](https://github.com/nasa/NASAaccess) - NASAaccess is R package that can generate gridded ascii tables of climate (CIMP5) and weather data (GPM, TRMM, GLDAS) needed to drive various hydrological models (e.g., SWAT, VIC, RHESSys, ..etc). `★ 95` `custom licence`
-- [ropensci/weatherOz](https://github.com/ropensci/weatherOz) - An API Client for Australian Weather and Climate Data Resources. `★ 40` `GPL-3.0`
+- [ropensci/weatherOz](https://github.com/ropensci/weatherOz) - An API Client for Australian Weather and Climate Data Resources. `★ 42` `GPL-3.0`
 - [ropensci/chirps](https://github.com/ropensci/chirps) - API Client for CHIRPS. `★ 39` `custom licence`
 - [FilgueirasR/BrazilMet](https://github.com/FilgueirasR/BrazilMet) - BrazilMet is an R package designed to facilitate the acquisition and processing of meteorological data from INMET stations. It includes functions for downloading, calculating atmospheric parameters… `★ 26` `no licence`
 - [SoilBGC-Datashare/sidb](https://github.com/SoilBGC-Datashare/sidb) - Soil Incubation Database sidb. `★ 19` `MIT`
