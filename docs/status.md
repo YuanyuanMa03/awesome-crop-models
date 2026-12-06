@@ -5,30 +5,30 @@ Machine-generated operational evidence; this is not a scientific review.
 ```json
 {
   "all_github_coverage_verified": false,
-  "attempted_at": "2026-12-05T11:54:32Z",
+  "attempted_at": "2026-12-06T11:51:17Z",
   "coverage_gaps": {
     "historical": 338,
-    "recent": 71
+    "recent": 72
   },
-  "finished_at": "2026-12-05T11:59:23Z",
-  "last_healthy_at": "2026-12-05T11:54:32Z",
+  "finished_at": "2026-12-06T11:56:36Z",
+  "last_healthy_at": "2026-12-06T11:51:17Z",
   "last_historical_pass_at": null,
   "maintainer_accounts": {
     "cycle": 13,
-    "new_repositories": 125,
-    "observed_at": "2026-12-05T11:54:32Z",
-    "pages": 10,
-    "remaining_accounts_or_pages": 5
+    "new_repositories": 23,
+    "observed_at": "2026-12-06T11:51:17Z",
+    "pages": 5,
+    "remaining_accounts_or_pages": 0
   },
-  "new_repository_identities": 5803,
+  "new_repository_identities": 6089,
   "owner_listing_gaps": 0,
   "pending_search_jobs": {
-    "historical": 8,
-    "recent": 4
+    "historical": 9,
+    "recent": 5
   },
-  "previous_healthy_at": "2026-12-04T04:13:57Z",
+  "previous_healthy_at": "2026-12-05T11:54:32Z",
   "recent_search": {
-    "completed_windows": 579,
+    "completed_windows": 581,
     "coverage_gaps": [
       {
         "cycle": 2,
@@ -709,6 +709,16 @@ Machine-generated operational evidence; this is not a scientific review.
         "query_id": "cn-crop-model",
         "reason": "duplicate_items_across_pages",
         "start": "2026-10-08T04:01:41Z"
+      },
+      {
+        "cycle": 2,
+        "end": "2026-10-09T08:09:10Z",
+        "page": 2,
+        "previous_total": 842,
+        "query_id": "cn-crop-model",
+        "reason": "result_count_changed",
+        "reported_total": 841,
+        "start": "2026-10-09T02:31:41Z"
       }
     ],
     "coverage_note": "Completion means this query plan was traversed. GitHub search is mutable, may omit repositories, and does not prove coverage of all GitHub.",
@@ -716,24 +726,24 @@ Machine-generated operational evidence; this is not a scientific review.
     "cycle_end": "2026-10-22T11:09:10Z",
     "cycle_start": "2026-09-22T11:09:10Z",
     "cycle_started_at": "2026-10-22T11:09:10Z",
-    "discovered_repositories": 1489,
-    "observed_at": "2026-12-05T11:54:32Z",
+    "discovered_repositories": 1652,
+    "observed_at": "2026-12-06T11:51:17Z",
     "plan_completed": false,
-    "remaining_jobs": 4,
+    "remaining_jobs": 5,
     "requests": 20,
     "status": "partial",
-    "unresolved_gap_count": 71
+    "unresolved_gap_count": 72
   },
   "refresh": {
     "checked_repositories": 40,
-    "known_identities": 66879,
+    "known_identities": 72682,
     "new_repositories": 0,
-    "observed_at": "2026-12-05T11:54:32Z",
+    "observed_at": "2026-12-06T11:51:17Z",
     "seed_count": 15291
   },
   "requests": 160,
   "status": "partial_budget",
-  "tracked_repositories": 72682
+  "tracked_repositories": 78771
 }
 ```
 
