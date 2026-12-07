@@ -1841,7 +1841,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 
 #### R
 
-- [ropensci/nasapower](https://github.com/ropensci/nasapower) - API Client for NASA POWER Global Meteorology, Surface Solar Energy and Climatology in R. `★ 108` `custom licence`
+- [ropensci/nasapower](https://github.com/ropensci/nasapower) - API Client for NASA POWER Global Meteorology, Surface Solar Energy and Climatology in R. `★ 109` `custom licence`
 - [nasa/NASAaccess](https://github.com/nasa/NASAaccess) - NASAaccess is R package that can generate gridded ascii tables of climate (CIMP5) and weather data (GPM, TRMM, GLDAS) needed to drive various hydrological models (e.g., SWAT, VIC, RHESSys, ..etc). `★ 95` `custom licence`
 - [ropensci/weatherOz](https://github.com/ropensci/weatherOz) - An API Client for Australian Weather and Climate Data Resources. `★ 42` `GPL-3.0`
 - [ropensci/chirps](https://github.com/ropensci/chirps) - API Client for CHIRPS. `★ 39` `custom licence`

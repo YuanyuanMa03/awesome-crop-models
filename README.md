@@ -4,7 +4,7 @@
 
 **A curated map of open-source crop and agricultural process models on GitHub**<br>crop or process → programming language → repository
 
-[![repositories](https://img.shields.io/badge/repositories-15%2C291-2ea44f?style=flat-square)](#contents) [![last collection](https://img.shields.io/badge/last_collection-2026--12--06-informational?style=flat-square)](docs/status.md) [![licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square)](LICENSE) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
+[![repositories](https://img.shields.io/badge/repositories-15%2C291-2ea44f?style=flat-square)](#contents) [![last collection](https://img.shields.io/badge/last_collection-2026--12--07-informational?style=flat-square)](docs/status.md) [![licence](https://img.shields.io/badge/licence-MIT-blue?style=flat-square)](LICENSE) [![PRs](https://img.shields.io/badge/PRs-welcome-brightgreen?style=flat-square)](CONTRIBUTING.md)
 
 [English](README.md) · [简体中文](docs/README.zh-CN.md) · [Review queue](docs/discovered.md) · [Collection status](docs/status.md)
 
@@ -12,7 +12,7 @@
 
 Crop growth simulators; soil, water, nutrient and climate process models; the frameworks and tools that run them; studies that apply them; and data-driven yield and process models. Each repository appears once, under its main crop or process and its main programming language, ordered by stars. Crop models are listed below, and the other branches have their own pages. Listing is not a scientific endorsement: check each project's licence before reuse.
 
-> **15,291 repositories** · 437 crop models · 1,675 process models · 1,584 frameworks and tools · 769 applications · 10,826 data-driven models. Screened from 157,607 GitHub repositories found by 525 searches and 33 maintainer accounts.
+> **15,291 repositories** · 437 crop models · 1,675 process models · 1,584 frameworks and tools · 769 applications · 10,826 data-driven models. Screened from 163,705 GitHub repositories found by 525 searches and 33 maintainer accounts.
 
 ## Contents
 
@@ -48,18 +48,18 @@ The most-starred process-based models and tools on the list. Each also appears i
 | # | Repository | Description | Language | ★ |
 |---:|---|---|---|---:|
 | 1 | [altmenorg/HAsmartirrigation](https://github.com/altmenorg/HAsmartirrigation) | Smart Irrigation custom component for Home Assistant. | Python | 570 |
-| 2 | [ESCOMP/CTSM](https://github.com/ESCOMP/CTSM) | Community Terrestrial Systems Model (includes the Community Land Model of CESM). | Fortran | 352 |
-| 3 | [ajwdewit/pcse](https://github.com/ajwdewit/pcse) | Python environment for running crop growth and production models. | Python | 298 |
+| 2 | [ESCOMP/CTSM](https://github.com/ESCOMP/CTSM) | Community Terrestrial Systems Model (includes the Community Land Model of CESM). | Fortran | 360 |
+| 3 | [ajwdewit/pcse](https://github.com/ajwdewit/pcse) | Python environment for running crop growth and production models. | Python | 297 |
 | 4 | [PecanProject/pecan](https://github.com/PecanProject/pecan) | The Predictive Ecosystem Analyzer (PEcAn) is an integrated ecological bioinformatics toolbox. | R | 256 |
-| 5 | [DSSAT/dssat-csm-os](https://github.com/DSSAT/dssat-csm-os) | Cropping-system simulations across crop species, soils, weather, and management. | Fortran | 240 |
-| 6 | [APSIMInitiative/ApsimX](https://github.com/APSIMInitiative/ApsimX) | Next-generation APSIM framework for agricultural system simulations. | C# | 221 |
+| 5 | [DSSAT/dssat-csm-os](https://github.com/DSSAT/dssat-csm-os) | Cropping-system simulations across crop species, soils, weather, and management. | Fortran | 239 |
+| 6 | [APSIMInitiative/ApsimX](https://github.com/APSIMInitiative/ApsimX) | Next-generation APSIM framework for agricultural system simulations. | C# | 222 |
 | 7 | [woodcrafty/PyETo](https://github.com/woodcrafty/PyETo) | Reference and potential evapotranspiration calculation routines. | Python | 179 |
-| 8 | [aquacropos/aquacrop](https://github.com/aquacropos/aquacrop) | Python implementation of AquaCrop-OS for crop growth and water use. | Python | 173 |
+| 8 | [aquacropos/aquacrop](https://github.com/aquacropos/aquacrop) | Python implementation of AquaCrop-OS for crop growth and water use. | Python | 174 |
 | 9 | [hectornieto/pyTSEB](https://github.com/hectornieto/pyTSEB) | Two-source energy balance calculations for vegetation evapotranspiration. | Python | 172 |
 | 10 | [ajwdewit/pcse_notebooks](https://github.com/ajwdewit/pcse_notebooks) | A collection of Jupyter notebooks that demonstrate usage of PCSE. | Python | 168 |
 | 11 | [pyet-org/pyet](https://github.com/pyet-org/pyet) | Reference and potential evaporation estimation methods in Python. | Python | 167 |
 | 12 | [phydrus/phydrus](https://github.com/phydrus/phydrus) | :sweat_drops: Python implementation of the HYDRUS-1D unsaturated zone model. | Python | 114 |
-| 13 | [ropensci/nasapower](https://github.com/ropensci/nasapower) | API Client for NASA POWER Global Meteorology, Surface Solar Energy and Climatology in R. | R | 108 |
+| 13 | [ropensci/nasapower](https://github.com/ropensci/nasapower) | API Client for NASA POWER Global Meteorology, Surface Solar Energy and Climatology in R. | R | 109 |
 | 14 | [sbegueria/SPEI](https://github.com/sbegueria/SPEI) | An R package for computing the Standardized Precipitation-Evapotranspiration Index (SPEI), Penman-Monteith and other… | R | 108 |
 | 15 | [lzwei196/RS-DPCF](https://github.com/lzwei196/RS-DPCF) | Parallel, distributed framework for RZ-SHAW model calibration and multi-site simulations of seasonal frost in croplands. | Python | 107 |
 | 16 | [Christiaanvandertol/SCOPE](https://github.com/Christiaanvandertol/SCOPE) | SCOPE is a simulation model for radiative transfer, photosynthesis and energy fluxes in vegetation and soil. | MATLAB | 105 |
@@ -89,7 +89,7 @@ The most-starred process-based models and tools on the list. Each also appears i
 
 #### C#
 
-- [APSIMInitiative/ApsimX](https://github.com/APSIMInitiative/ApsimX) - Next-generation APSIM framework for agricultural system simulations. `★ 221` `custom licence`
+- [APSIMInitiative/ApsimX](https://github.com/APSIMInitiative/ApsimX) - Next-generation APSIM framework for agricultural system simulations. `★ 222` `custom licence`
 - [APSIMInitiative/APSIM710](https://github.com/APSIMInitiative/APSIM710) - Earlier APSIM implementation with crop, soil, and management modules. `★ 46` `no licence`
 
 <a id="general-crop-cplusplus"></a>
@@ -115,13 +115,13 @@ The most-starred process-based models and tools on the list. Each also appears i
 
 #### Fortran
 
-- [DSSAT/dssat-csm-os](https://github.com/DSSAT/dssat-csm-os) - Cropping-system simulations across crop species, soils, weather, and management. `★ 240` `BSD-3-Clause`
-- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - FAO-endorsed AquaCrop source for crop response to water availability. `★ 84` `custom licence`
+- [DSSAT/dssat-csm-os](https://github.com/DSSAT/dssat-csm-os) - Cropping-system simulations across crop species, soils, weather, and management. `★ 239` `BSD-3-Clause`
+- [KUL-RSDA/AquaCrop](https://github.com/KUL-RSDA/AquaCrop) - FAO-endorsed AquaCrop source for crop response to water availability. `★ 85` `custom licence`
 - [ajwdewit/WOFOST](https://github.com/ajwdewit/WOFOST) - Fortran implementation of WOFOST crop production simulations. `★ 75` `custom licence`
 - [chporter/SimpleCrop](https://github.com/chporter/SimpleCrop) - Ricardo Braga's Simple Crop model. Used as a simple example of a modular crop model in the style of DSSAT-CSM. `★ 12` `no licence`
+- [EcoSIM-model/EcoSIM](https://github.com/EcoSIM-model/EcoSIM) - Biogeochemical agro-ecosystem modelling library spun off from the ecosys model. `★ 5` `custom licence`
 - [ltsb-etsmtl/crop-model](https://github.com/ltsb-etsmtl/crop-model) - This project includes crop models used in various studied that were published by members of LTSB. The crops model. `★ 5` `no licence`
 - [CEMPD/FESTC-EPIC0509](https://github.com/CEMPD/FESTC-EPIC0509) - Fertilizer Emission Scenario Tool for CMAQ (FEST-C): Generate fertilizer application input for CMAQ bi-directional NH3 modeling. `★ 4` `no licence`
-- [jinyun1tang/EcoSIM](https://github.com/jinyun1tang/EcoSIM) - Biogeochemical agro-ecosystem modelling library spun off from the ecosys model. `★ 4` `custom licence`
 - [GCEL/DALEC-CropN](https://github.com/GCEL/DALEC-CropN) - DALEC-Crop model developments for simulating the impacts of N dilution on the ACM equation used to determine a leaf N and temperature limited rate of photosynthesis. `★ 1` `no licence`
 - [hutx2309/EPIC-RP](https://github.com/hutx2309/EPIC-RP) - A restructure and modularized EPIC model integrating radiative transfer and photosynthesis models for crop growth. `★ 1` `no licence`
 - [Longitude103/rzwqm_science](https://github.com/Longitude103/rzwqm_science) - Science code of the RZWQM2 Root Zone Water Quality Model, version 4.5. `★ 1` `no licence`
@@ -216,8 +216,8 @@ The most-starred process-based models and tools on the list. Each also appears i
 
 #### Python
 
-- [ajwdewit/pcse](https://github.com/ajwdewit/pcse) - Python environment for running crop growth and production models. `★ 298` `custom licence`
-- [aquacropos/aquacrop](https://github.com/aquacropos/aquacrop) - Python implementation of AquaCrop-OS for crop growth and water use. `★ 173` `Apache-2.0`
+- [ajwdewit/pcse](https://github.com/ajwdewit/pcse) - Python environment for running crop growth and production models. `★ 297` `custom licence`
+- [aquacropos/aquacrop](https://github.com/aquacropos/aquacrop) - Python implementation of AquaCrop-OS for crop growth and water use. `★ 174` `Apache-2.0`
 - [gicait/PyAEZ](https://github.com/gicait/PyAEZ) - Python implementation of FAO's agro-ecological zoning (GAEZ) for climate, soil and crop suitability and potential yield. `★ 105` `MIT`
 - [BerkeleyAutomation/AlphaGarden](https://github.com/BerkeleyAutomation/AlphaGarden) - A fast, first order open-access simulator that integrates single plant growth models with inter-plant competition for sun light and water. `★ 95` `no licence`
 - [RuminantFarmSystems/RuFaS](https://github.com/RuminantFarmSystems/RuFaS) - Ruminant Farm Systems (RuFaS) is an open-source, next-generation, whole-farm modeling environment that simulates dairy farm production and environmental impact. `★ 47` `GPL-3.0`
