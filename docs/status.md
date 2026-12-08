@@ -5,30 +5,30 @@ Machine-generated operational evidence; this is not a scientific review.
 ```json
 {
   "all_github_coverage_verified": false,
-  "attempted_at": "2026-12-07T13:19:59Z",
+  "attempted_at": "2026-12-08T14:22:44Z",
   "coverage_gaps": {
     "historical": 338,
-    "recent": 73
+    "recent": 74
   },
-  "finished_at": "2026-12-07T13:26:26Z",
-  "last_healthy_at": "2026-12-07T13:19:59Z",
+  "finished_at": "2026-12-08T14:29:40Z",
+  "last_healthy_at": "2026-12-08T14:22:44Z",
   "last_historical_pass_at": null,
   "maintainer_accounts": {
     "cycle": 14,
-    "new_repositories": 67,
-    "observed_at": "2026-12-07T13:19:59Z",
+    "new_repositories": 97,
+    "observed_at": "2026-12-08T14:22:44Z",
     "pages": 10,
-    "remaining_accounts_or_pages": 24
+    "remaining_accounts_or_pages": 14
   },
-  "new_repository_identities": 6098,
+  "new_repository_identities": 5190,
   "owner_listing_gaps": 0,
   "pending_search_jobs": {
-    "historical": 5,
-    "recent": 5
+    "historical": 10,
+    "recent": 4
   },
-  "previous_healthy_at": "2026-12-06T11:51:17Z",
+  "previous_healthy_at": "2026-12-07T13:19:59Z",
   "recent_search": {
-    "completed_windows": 583,
+    "completed_windows": 586,
     "coverage_gaps": [
       {
         "cycle": 2,
@@ -729,6 +729,16 @@ Machine-generated operational evidence; this is not a scientific review.
         "reason": "result_count_changed",
         "reported_total": 487,
         "start": "2026-10-09T13:46:41Z"
+      },
+      {
+        "cycle": 2,
+        "end": "2026-10-10T12:16:40Z",
+        "page": 6,
+        "previous_total": 922,
+        "query_id": "cn-crop-model",
+        "reason": "result_count_changed",
+        "reported_total": 924,
+        "start": "2026-10-10T06:39:11Z"
       }
     ],
     "coverage_note": "Completion means this query plan was traversed. GitHub search is mutable, may omit repositories, and does not prove coverage of all GitHub.",
@@ -736,24 +746,24 @@ Machine-generated operational evidence; this is not a scientific review.
     "cycle_end": "2026-10-22T11:09:10Z",
     "cycle_start": "2026-09-22T11:09:10Z",
     "cycle_started_at": "2026-10-22T11:09:10Z",
-    "discovered_repositories": 1717,
-    "observed_at": "2026-12-07T13:19:59Z",
+    "discovered_repositories": 1773,
+    "observed_at": "2026-12-08T14:22:44Z",
     "plan_completed": false,
-    "remaining_jobs": 5,
+    "remaining_jobs": 4,
     "requests": 20,
     "status": "partial",
-    "unresolved_gap_count": 73
+    "unresolved_gap_count": 74
   },
   "refresh": {
     "checked_repositories": 40,
-    "known_identities": 78771,
+    "known_identities": 84869,
     "new_repositories": 0,
-    "observed_at": "2026-12-07T13:19:59Z",
+    "observed_at": "2026-12-08T14:22:44Z",
     "seed_count": 15291
   },
   "requests": 160,
   "status": "partial_budget",
-  "tracked_repositories": 84869
+  "tracked_repositories": 90059
 }
 ```
 
