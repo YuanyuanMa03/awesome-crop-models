@@ -5,30 +5,30 @@ Machine-generated operational evidence; this is not a scientific review.
 ```json
 {
   "all_github_coverage_verified": false,
-  "attempted_at": "2026-12-08T14:22:44Z",
+  "attempted_at": "2026-12-09T16:39:23Z",
   "coverage_gaps": {
     "historical": 338,
     "recent": 74
   },
-  "finished_at": "2026-12-08T14:29:40Z",
-  "last_healthy_at": "2026-12-08T14:22:44Z",
+  "finished_at": "2026-12-09T16:45:59Z",
+  "last_healthy_at": "2026-12-09T16:39:23Z",
   "last_historical_pass_at": null,
   "maintainer_accounts": {
     "cycle": 14,
-    "new_repositories": 97,
-    "observed_at": "2026-12-08T14:22:44Z",
+    "new_repositories": 124,
+    "observed_at": "2026-12-09T16:39:23Z",
     "pages": 10,
-    "remaining_accounts_or_pages": 14
+    "remaining_accounts_or_pages": 5
   },
-  "new_repository_identities": 5190,
+  "new_repository_identities": 5999,
   "owner_listing_gaps": 0,
   "pending_search_jobs": {
-    "historical": 10,
+    "historical": 8,
     "recent": 4
   },
-  "previous_healthy_at": "2026-12-07T13:19:59Z",
+  "previous_healthy_at": "2026-12-08T14:22:44Z",
   "recent_search": {
-    "completed_windows": 586,
+    "completed_windows": 588,
     "coverage_gaps": [
       {
         "cycle": 2,
@@ -746,8 +746,8 @@ Machine-generated operational evidence; this is not a scientific review.
     "cycle_end": "2026-10-22T11:09:10Z",
     "cycle_start": "2026-09-22T11:09:10Z",
     "cycle_started_at": "2026-10-22T11:09:10Z",
-    "discovered_repositories": 1773,
-    "observed_at": "2026-12-08T14:22:44Z",
+    "discovered_repositories": 1700,
+    "observed_at": "2026-12-09T16:39:23Z",
     "plan_completed": false,
     "remaining_jobs": 4,
     "requests": 20,
@@ -756,14 +756,14 @@ Machine-generated operational evidence; this is not a scientific review.
   },
   "refresh": {
     "checked_repositories": 40,
-    "known_identities": 84869,
+    "known_identities": 90059,
     "new_repositories": 0,
-    "observed_at": "2026-12-08T14:22:44Z",
+    "observed_at": "2026-12-09T16:39:23Z",
     "seed_count": 15291
   },
   "requests": 160,
   "status": "partial_budget",
-  "tracked_repositories": 90059
+  "tracked_repositories": 96058
 }
 ```
 

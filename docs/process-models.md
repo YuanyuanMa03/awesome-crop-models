@@ -1554,7 +1554,7 @@ Process-based models of soil, water, climate, pests and other agricultural proce
 - [rafatieppo/sebal](https://github.com/rafatieppo/sebal) - Python code to run SEBAL method. `★ 28` `BSD-3-Clause`
 - [WSWUP/RefET](https://github.com/WSWUP/RefET) - ASCE Standardized Reference Evapotranspiration Functions. `★ 24` `Apache-2.0`
 - [wateraccounting/PySEBAL_dev](https://github.com/wateraccounting/PySEBAL_dev) - Python implementation of SEBAL. `★ 23` `Apache-2.0`
-- [Open-ET/openet-ptjpl](https://github.com/Open-ET/openet-ptjpl) - Earth Engine PT-JPL ET Model. `★ 20` `Apache-2.0`
+- [Open-ET/openet-ptjpl](https://github.com/Open-ET/openet-ptjpl) - Earth Engine PT-JPL ET Model. `★ 21` `Apache-2.0`
 - [JPL-Evapotranspiration-Algorithms/PT-JPL](https://github.com/JPL-Evapotranspiration-Algorithms/PT-JPL) - Priestley Taylor Jet Propulsion Laboratory (PT-JPL) Evapotranspiration Model Python Implementation. `★ 19` `Apache-2.0`
 - [wwolff7/SEBAL_GRASS](https://github.com/wwolff7/SEBAL_GRASS) - Script to calculate daily evapotranspiration for Landsat images in GRASS GIS 7.X. `★ 19` `no licence`
 - [xlsadai/Potential-Evapotranspiration](https://github.com/xlsadai/Potential-Evapotranspiration) - 应用Penman-Monteith公式计算气象站的潜在蒸散发（PET）. `★ 19` `no licence`

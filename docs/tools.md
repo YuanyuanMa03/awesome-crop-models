@@ -1662,7 +1662,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 #### Python
 
 - [AgriculturalSemantics/agro](https://github.com/AgriculturalSemantics/agro) - AgrO describes agronomic practices, techniques, and variables used in agronomic experiments. `★ 71` `CC-BY-4.0`
-- [Open-ET/flux-data-qaqc](https://github.com/Open-ET/flux-data-qaqc) - Energy Balance Closure Analysis and Eddy Flux Data Post-Processing. `★ 38` `BSD-3-Clause`
+- [Open-ET/flux-data-qaqc](https://github.com/Open-ET/flux-data-qaqc) - Energy Balance Closure Analysis and Eddy Flux Data Post-Processing. `★ 39` `BSD-3-Clause`
 - [earthobservations/phenodata](https://github.com/earthobservations/phenodata) - Acquire and process open access phenology data. `★ 29` `AGPL-3.0`
 - [WSWUP/agweather-qaqc](https://github.com/WSWUP/agweather-qaqc) - Visualized QA/QC of weather station data. `★ 25` `Apache-2.0`
 - [ajwdewit/agera5tools](https://github.com/ajwdewit/agera5tools) - Tools for manipulating (exporting, extracting) AgERA5 data. `★ 21` `MIT`
@@ -1998,7 +1998,7 @@ Modelling frameworks, model interfaces and wrappers, calibration and data-assimi
 #### Other
 
 - [ajwdewit/WOFOST_crop_parameters](https://github.com/ajwdewit/WOFOST_crop_parameters) - Parameter sets for the WOFOST crop simulation model implemented in YAML. `★ 84` `no licence`
-- [Open-ET/flux-data-footprint](https://github.com/Open-ET/flux-data-footprint) - Footprint estimation and analysis for eddy covariance flux tower data. `★ 35` `Apache-2.0`
+- [Open-ET/flux-data-footprint](https://github.com/Open-ET/flux-data-footprint) - Footprint estimation and analysis for eddy covariance flux tower data. `★ 36` `Apache-2.0`
 - [DSSAT/dssat-csm-data](https://github.com/DSSAT/dssat-csm-data) - Experimental data files for DSSAT-CSM. `★ 22` `no licence`
 - [QuantGen/MAIZE-HUB](https://github.com/QuantGen/MAIZE-HUB) - No description provided. `★ 10` `no licence`
 - [Benzlxs/MMCBE](https://github.com/Benzlxs/MMCBE) - MMCBE: Multi-modality Dataset for Crop Biomass Estimation and Beyond. `★ 4` `no licence`

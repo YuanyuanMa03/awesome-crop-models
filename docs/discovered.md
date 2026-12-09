@@ -2,7 +2,7 @@
 
 Repositories found by discovery that nobody has classified yet. To list one, add it to `config/seeds.json`; to reject one, record it with a reason in `config/excluded.json`. Forks are not listed unless curated.
 
-168895 tracked · 15291 listed · 78836 excluded · 798 forks · **73970 awaiting review**
+174894 tracked · 15291 listed · 78836 excluded · 798 forks · **79969 awaiting review**
 
 | Repository | ★ | Language | Description | Found by |
 |---|---|---|---|---|
@@ -11,9 +11,12 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [NaiboWang/EasySpider](https://github.com/NaiboWang/EasySpider) | 44822 | JavaScript | A visual no-code/code-free web crawler/spider易采集：一个可视化浏览器自动化测试/数据采集/网页爬虫软件，可以无代码图形化的设计和执行爬虫任务。别名：ServiceWrapper面向Web应用的智 | cn-crop-model |
 | [maboloshi/github-chinese](https://github.com/maboloshi/github-chinese) | 40226 | JavaScript | GitHub 汉化插件，GitHub 中文化界面。 (GitHub Translation To Chinese) | cn-crop-model |
 | [mli/paper-reading](https://github.com/mli/paper-reading) | 34184 |  | 深度学习经典、新论文逐段精读 | cn-crop-model |
+| [AccumulateMore/CV](https://github.com/AccumulateMore/CV) | 24411 | Jupyter Notebook | ✅（已完结）超级全面的 深度学习 笔记【土堆 Pytorch】【李沐 动手学深度学习】【吴恩达 深度学习】【大飞 大模型Agent】 | cn-crop-model |
 | [wistbean/learn_python3_spider](https://github.com/wistbean/learn_python3_spider) | 22328 | Python | python爬虫教程系列、从0到1学习python爬虫，包括浏览器抓包，手机APP抓包，如 fiddler、mitmproxy，各种爬虫涉及的模块的使用，如：requests、beautifulSoup、selenium、appium、sc | mdl-lpy |
+| [zijie0/HumanSystemOptimization](https://github.com/zijie0/HumanSystemOptimization) | 21944 |  | 健康学习到150岁 - 人体系统调优不完全指南 | cn-crop-model |
 | [iDvel/rime-ice](https://github.com/iDvel/rime-ice) | 20544 | Lua | Rime 配置：雾凇拼音 &#124; 长期维护的简体词库 | cn-crop-model |
 | [whyour/qinglong](https://github.com/whyour/qinglong) | 20150 | JavaScript | 支持 Python3、JavaScript、Shell、Typescript 的定时任务管理平台（Timed task management platform supporting Python3, JavaScript, Shell, T | cn-crop-model |
+| [xiaolincoder/CS-Base](https://github.com/xiaolincoder/CS-Base) | 18677 |  | 图解计算机网络、操作系统、计算机组成、数据库，共 1000 张图 + 50 万字，破除晦涩难懂的计算机基础知识，让天下没有难懂的八股文！🚀 在线阅读：https://xiaolincoding.com | cn-crop-model |
 | [Wechat-ggGitHub/Awesome-GitHub-Repo](https://github.com/Wechat-ggGitHub/Awesome-GitHub-Repo) | 17488 |  | 收集整理 GitHub 上高质量、有趣的开源项目。 | cn-crop-model |
 | [taowen/awesome-lowcode](https://github.com/taowen/awesome-lowcode) | 14745 |  | 国内低代码平台从业者交流 | cn-crop-model |
 | [EvanLi/Github-Ranking](https://github.com/EvanLi/Github-Ranking) | 13221 | Python | :star:Github Ranking:star: Github stars and forks ranking list. Github Top100 stars list of different languages. Automat | cn-crop-model |
@@ -39,6 +42,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [hugo2046/QuantsPlaybook](https://github.com/hugo2046/QuantsPlaybook) | 6969 | Jupyter Notebook | 量化研究-券商金工研报复现 | cn-crop-model |
 | [yanfeizhang/coder-kung-fu](https://github.com/yanfeizhang/coder-kung-fu) | 6821 | C | 开发内功修炼 | cn-crop-model |
 | [SuperMonster003/AutoJs6](https://github.com/SuperMonster003/AutoJs6) | 6761 | Kotlin | 安卓平台 JavaScript 自动化工具 (Auto.js 二次开发项目), 已停止维护, 最终版本 6.8.1 (no longer maintained, final version 6.8.1) | cn-crop-model |
+| [gonglei007/GameDevMind](https://github.com/gonglei007/GameDevMind) | 6746 | Python | 最全面的游戏开发技术图谱(Game Development Map)。帮助游戏开发者们在已知问题上节省时间，省出更多的精力投入到更有创造性的工作中去。 | cn-crop-model |
 | [alipay/SoloPi](https://github.com/alipay/SoloPi) | 6745 | Kotlin | SoloPi 自动化测试工具 | cn-crop-model |
 | [peng-zhihui/PocketLCD](https://github.com/peng-zhihui/PocketLCD) | 6538 |  | 带充电宝功能的便携显示器 | cn-crop-model |
 | [newbee-ltd/newbee-mall-vue3-app](https://github.com/newbee-ltd/newbee-mall-vue3-app) | 6499 | Vue | 🔥 🎉Vue3 全家桶 + Vant 搭建大型单页面商城项目，新蜂商城 Vue3.2 版本，技术栈为 Vue3.2 + Vue-Router4.x + Pinia + Vant4.x。 | cn-crop-model |
@@ -51,13 +55,17 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [wangyuan389/mall-cook](https://github.com/wangyuan389/mall-cook) | 5616 | Vue | 商城低代码平台，可视化搭建H5、小程序多端商城 | cn-crop-model |
 | [iGaoWei/BigDataView](https://github.com/iGaoWei/BigDataView) | 5370 | JavaScript | 100+套大数据可视化炫酷大屏Html5模板；包含行业：社区、物业、政务、交通、金融银行等，全网最新、最多，最全、最酷、最炫大数据可视化模板。陆续更新中 | cn-crop-model |
 | [CreditTone/hooker](https://github.com/CreditTone/hooker) | 5361 | JavaScript | 🔥🔥 hooker is a Frida-based reverse engineering toolkit for Android. It offers a user-friendly CLI, universal scripts, au | cn-crop-model |
+| [Threekiii/Awesome-POC](https://github.com/Threekiii/Awesome-POC) | 5273 | Java | 一个漏洞 PoC 知识库。A knowledge base for vulnerability PoCs(Proof of Concept),  with 1k+ vulnerabilities. | cn-crop-model |
 | [Turing-Project/WriteGPT](https://github.com/Turing-Project/WriteGPT) | 5266 | Python | 由图灵的猫开发，基于开源GPT2.0的初代创作型人工智能 &#124; 可扩展、可进化 | cn-crop-model |
 | [xlucn/oh-my-foss-android](https://github.com/xlucn/oh-my-foss-android) | 5253 |  | 个人收集的实用、良心开源安卓软件 | cn-crop-model |
 | [ayuer/shanghai_house_knowledge](https://github.com/ayuer/shanghai_house_knowledge) | 5091 |  | 2020年11月在上海买房经历总结出来的买房购房做的一些功课分享给大家，技术人帮助技术人，希望对大家有所帮助。 | cn-crop-model |
+| [palxiao/poster-design](https://github.com/palxiao/poster-design) | 5059 | Vue | 迅排设计 - 图片编辑器、AI 在线海报设计，仿稿定设计，适用于多种场景：海报生成、电商产品图、文章长图、视频/公众号封面等。A beautiful online image designer, suitable for various s | cn-crop-model |
 | [easychen/pushdeer](https://github.com/easychen/pushdeer) | 5026 | C | 开放源码的无App推送服务，iOS14+扫码即用。亦支持快应用/iOS和Mac客户端、Android客户端、自制设备 | cn-crop-model |
 | [MingchaoZhu/InterpretableMLBook](https://github.com/MingchaoZhu/InterpretableMLBook) | 4894 |  | 《可解释的机器学习--黑盒模型可解释性理解指南》，该书为《Interpretable Machine Learning》中文版 | cn-crop-model |
 | [201206030/novel-plus](https://github.com/201206030/novel-plus) | 4852 | Java | novel-plus 是一个多端（PC、WAP、APP、小程序）阅读 、功能完善的小说 CMS 系统。包括小说推荐、小说检索、小说排行、小说阅读、小说书架、小说书评、小说书单、小说爬虫、会员中心、作家专区、充值订阅、新闻发布等功能。 | cn-crop-model |
+| [MLNLP-World/Paper-Writing-Tips](https://github.com/MLNLP-World/Paper-Writing-Tips) | 4729 |  | MLNLP社区用来帮助大家避免论文投稿小错误的整理仓库。 Paper Writing Tips | cn-crop-model |
 | [981011512/--](https://github.com/981011512/--) | 4717 | Java | 停车场系统源码，新能源充电桩系统，停车场小程序，智能停车，Parking system，【功能介绍】：①兼容市面上主流的多家相机，理论上兼容所有硬件，可灵活扩展，②相机识别后数据自动上传到云端并记录，校验相机唯一id和硬件序列号，防止非法数 | cn-crop-model |
+| [MaaEnd/MaaEnd](https://github.com/MaaEnd/MaaEnd) | 4660 | C++ | MaaEnd 终末地小助手：基于视觉 AI 的「明日方舟：终末地」自动化工具 | cn-crop-model |
 | [woniudiancang/bee](https://github.com/woniudiancang/bee) | 4628 | JavaScript | 微信小程序-餐饮点餐外卖-开箱即用 | cn-crop-model |
 | [qiangmzsx/Software-Engineering-at-Google](https://github.com/qiangmzsx/Software-Engineering-at-Google) | 4493 | HTML | 《Software Engineering at Google》的中英文对译版本 | cn-crop-model |
 | [Snailclimb/guide-rpc-framework](https://github.com/Snailclimb/guide-rpc-framework) | 4449 | Java | A custom RPC framework implemented by Netty+Kyro+Zookeeper.（一款基于 Netty+Kyro+Zookeeper 实现的自定义 RPC 框架-附详细实现过程和相关教程。） | cn-crop-model |
@@ -65,16 +73,19 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [killop/anything_about_game](https://github.com/killop/anything_about_game) | 4246 |  | A wonderful list of Game Development resources. | cn-crop-model |
 | [doodlewind/jshistory-cn](https://github.com/doodlewind/jshistory-cn) | 4219 | TypeScript | 🇨🇳 《JavaScript 二十年》中文版 | cn-crop-model |
 | [Micro-sheep/efinance](https://github.com/Micro-sheep/efinance) | 4201 | Python | efinance 是一个可以快速获取基金、股票、债券、期货数据的 Python 库，回测以及量化交易的好帮手！🚀🚀🚀 | cn-crop-model |
+| [Hacker233/resume-design](https://github.com/Hacker233/resume-design) | 4146 | Vue | 猫步简历 – 一款开源免费的简历制作神器，支持导出超高清PDF、图片、源码级JSON数据、Markdown格式等，AI简历生成、AI润色、AI语种翻译等。提供海量在线制作模版、主题任意切换、高度定制化的简历模块。使用猫步简历，您可以制作出一 | cn-crop-model |
 | [IDEA-CCNL/Fengshenbang-LM](https://github.com/IDEA-CCNL/Fengshenbang-LM) | 4115 | Python | Fengshenbang-LM(封神榜大模型)是IDEA研究院认知计算与自然语言研究中心主导的大模型开源体系，成为中文AIGC和认知智能的基础设施。 | cn-crop-model |
 | [abcz316/SKRoot-linuxKernelRoot](https://github.com/abcz316/SKRoot-linuxKernelRoot) | 4008 | C++ | 新一代 SKRoot，完美隐藏Root功能，无视全网检测手段，实现SELinux零触碰、无挂载！ 通杀所有内核，免源码直接 Patch 原厂内核，完美保留官方内核所有特性。 | cn-crop-model |
 | [mpquant/Ashare](https://github.com/mpquant/Ashare) | 3963 | Python | 股票行情实时数据接口-A股,完全免费的沪深证券股票数据-中国股市,python最简封装的API接口,包含日线,历史K线,分时线,分钟线,全部实时采集，系统包括新浪腾讯双数据核心采集获取，自动故障切换，STOCK数据格式成DataFrame格 | cn-crop-model |
 | [pingfangushi/screw](https://github.com/pingfangushi/screw) | 3943 | Java | 简洁好用的数据库表结构文档生成器 | cn-crop-model |
+| [MLNLP-World/DeepLearning-MuLi-Notes](https://github.com/MLNLP-World/DeepLearning-MuLi-Notes) | 3877 | Jupyter Notebook | Notes about courses Dive into Deep Learning by Mu Li | cn-crop-model |
 | [THUDM/GLM](https://github.com/THUDM/GLM) | 3701 | Python | GLM (General Language Model) | cn-crop-model |
 | [ThisisGame/cpp-game-engine-book](https://github.com/ThisisGame/cpp-game-engine-book) | 3628 | C++ | 从零编写游戏引擎教程 Writing a game engine tutorial from scratch | cn-crop-model |
 | [kelvinBen/AppInfoScanner](https://github.com/kelvinBen/AppInfoScanner) | 3596 | Python | 一款适用于以HW行动/红队/渗透测试团队为场景的移动端(Android、iOS、WEB、H5、静态网站)信息收集扫描工具，可以帮助渗透测试工程师、攻击队成员、红队成员快速收集到移动端或者静态WEB站点中关键的资产信息并提供基本的信息输出,如 | cn-crop-model |
 | [nanaism/yomiyasu](https://github.com/nanaism/yomiyasu) | 3481 | Python | AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese | cn-crop-model |
 | [newbee-ltd/vue3-admin](https://github.com/newbee-ltd/vue3-admin) | 3463 | Vue | 🔥 🎉Vue 3 + Vite 2 + Vue-Router 4 + Element-Plus + Echarts 5 + Axios 开发的后台管理系统 | cn-crop-model |
 | [YunYouJun/air-conditioner](https://github.com/YunYouJun/air-conditioner) | 3457 | TypeScript | ❄️ Yun Portable Air Conditoner. 云空调，便携小空调，为你的夏日带去清凉！ | cn-crop-model |
+| [liyupi/sql-generator](https://github.com/liyupi/sql-generator) | 3412 | Vue | 结构化复杂 SQL 生成器（SQL Generator）是由程序员鱼皮开源的纯前端在线工具，支持用 JSON 模板以类似函数调用与嵌套传参的方式编写结构化语句并一键生成完整的复杂 SQL，也可作为通用重复代码生成器使用。项目面向大数据离线分 | cn-crop-model |
 | [aws-powertools/powertools-lambda-python](https://github.com/aws-powertools/powertools-lambda-python) | 3303 | Python | A developer toolkit to implement Serverless best practices and increase developer velocity. | mdl-lpy |
 | [Weikezi-AI/GoGuide](https://github.com/Weikezi-AI/GoGuide) | 3253 |  | 「Go语言学习指南」一份涵盖大部分 Golang 程序员所需要掌握的核心知识，拥有 Go语言教程、Go开源书籍、Go语言入门教程、Go语言学习路线。零基础学习 Go语言、Go编程，首选 GoGuide。 | cn-crop-model |
 | [RuoJi6/ARTEX](https://github.com/RuoJi6/ARTEX) | 3204 | Go | Autumn-27/ARTEX 原始仓库开发者，现继续维护开源版本。Original repo developer of Autumn-27/ARTEX, now continuing the open-source version. | cn-crop-model |
@@ -84,8 +95,10 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [jackotom/hongguo-drama](https://github.com/jackotom/hongguo-drama) | 3008 | JavaScript | &#91;暂停维护&#93; 红果短剧桌面版 · 支持 M 系列 Mac、Intel Mac 和 Windows · 三来源搜索、播放、下载与追剧 · GPL-3.0 开源 | cn-crop-model |
 | [FengQuanLi/ResnetGPT](https://github.com/FengQuanLi/ResnetGPT) | 2979 | Python | 用Resnet101+GPT搭建一个玩王者荣耀的AI | cn-crop-model |
 | [dromara/RuoYi-Vue-Plus](https://github.com/dromara/RuoYi-Vue-Plus) | 2922 | Java | 多租户后台管理系统 重写RuoYi-Vue所有功能 集成 Sa-Token、Mybatis-Plus、WarmFlow、SpringDoc、Hutool、OSS 定期同步 | cn-crop-model |
+| [Tangent-Wei/crypto_info](https://github.com/Tangent-Wei/crypto_info) | 2910 |  | （原创）全网最全-币圈区块链各类常用工具与相关信息资料大全-虚拟加密货币-欧易OKX币安Binace芝麻开门Gate-交易所App注册-NFT-Defi-加密钱包-比特币-新手入门教程 -持续更新 | cn-crop-model |
 | [eastlakeside/awesome-productivity-cn](https://github.com/eastlakeside/awesome-productivity-cn) | 2866 |  | 绝妙的个人生产力（Awesome Productivity - Chinese version） | cn-crop-model |
 | [lxgw/LxgwNeoXiHei](https://github.com/lxgw/LxgwNeoXiHei) | 2766 | Python | A Chinese sans-serif font derived from IPAex Gothic. 一款衍生于「IPAexゴシック」的中文黑体字型。 | cn-crop-model |
+| [vvmdx/Sec-Interview-4-2023](https://github.com/vvmdx/Sec-Interview-4-2023) | 2742 |  | 一个2023届毕业生在毕业前持续更新、收集的安全岗面试题及面试经验分享~ | cn-crop-model |
 | [Tencent/GameAISDK](https://github.com/Tencent/GameAISDK) | 2736 | C++ | 基于图像的游戏AI自动化框架 | cn-crop-model |
 | [go-musicfox/go-musicfox](https://github.com/go-musicfox/go-musicfox) | 2684 | Go | go-musicfox是用Go写的又一款网易云音乐命令行客户端，支持UnblockNeteaseMusic、各种音质级别、lastfm、MPRIS、MacOS交互响应（睡眠暂停、蓝牙耳机连接断开响应、菜单栏控制等）... | cn-crop-model |
 | [0voice/campus_recruitmen_questions](https://github.com/0voice/campus_recruitmen_questions) | 2668 |  | 2021年最新整理，5000道秋招/提前批/春招/常用面试题（含答案），包括leetcode，校招笔试题，面试题，算法题，语法题。 | cn-crop-model |
@@ -107,8 +120,11 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [TingFree/NLPer-Arsenal](https://github.com/TingFree/NLPer-Arsenal) | 2236 | Python | 收录NLP竞赛策略实现、各任务baseline、相关竞赛经验贴（当前赛事、往期赛事、训练赛）、NLP会议时间、常用自媒体、GPU推荐等，持续更新中 | cn-crop-model |
 | [zhongqiangwu960812/AI-RecommenderSystem](https://github.com/zhongqiangwu960812/AI-RecommenderSystem) | 2187 | Jupyter Notebook | 该仓库尝试整理推荐系统领域的一些经典算法模型 | cn-crop-model |
 | [getActivity/AndroidVersionAdapter](https://github.com/getActivity/AndroidVersionAdapter) | 2182 |  | Android 版本适配全套指南 | cn-crop-model |
+| [chainreactors/gogo](https://github.com/chainreactors/gogo) | 2180 | Go | 面向红队的, 高性能高度自由可拓展的自动化扫描引擎 &#124; A highly controllable and extensionable automated scanning engine for red teams | cn-crop-model |
+| [cloudtogo/pageplug](https://github.com/cloudtogo/pageplug) | 2180 | TypeScript | PagePlug是 Appsmith 的中国化项目，基于Appsmith做了整体性能的优化及汉化，也集合了特色表单解决方案Formily组件、图表解决方案Echarts组件、低代码小程序开发等，是面向研发使用的一个开源的、声明式的前后端一体 | cn-crop-model |
 | [phodal/ledge](https://github.com/phodal/ledge) | 2170 | TypeScript | Ledge —— DevOps knowledge learning platform. DevOps、研发效能知识和工具平台，是我们基于在 ThoughtWorks 进行的一系列 DevOps 实践、敏捷实践、软件开发与测试、精益实践提炼 | cn-crop-model |
 | [JasonMa0012/JTRP](https://github.com/JasonMa0012/JTRP) | 2168 | C# | JTRP : Unity HDRP ToonShading Render Pipeline (Preview) | cn-crop-model |
+| [xioacd99/study-is-wonderful](https://github.com/xioacd99/study-is-wonderful) | 2126 | HTML | awesome public courses and wonderful study resource | cn-crop-model |
 | [DrFlower/TowerDefense-GameFramework-Demo](https://github.com/DrFlower/TowerDefense-GameFramework-Demo) | 2125 | C# | 基于Unity开源框架GameFramewrk实现的一款塔防游戏Demo | cn-crop-model |
 | [ZongXR/SuperMarket](https://github.com/ZongXR/SuperMarket) | 2112 | Java | 设计精良的网上商城系统，包括前端、后端、数据库、负载均衡、数据库缓存、分库分表、读写分离、全文检索、消息队列等，使用SpringCloud框架，基于Java开发。该项目可部署到服务器上，不断完善中…… | cn-crop-model |
 | [wuyoscar/AISafetyHot](https://github.com/wuyoscar/AISafetyHot) | 2082 | TeX | AI Safety HOT: daily AI safety news, papers and incidents in one place — jailbreaks, prompt injection, alignment, evals, | cn-crop-model |
@@ -118,6 +134,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [XINCGer/UnityToolchainsTrick](https://github.com/XINCGer/UnityToolchainsTrick) | 1893 | C# | 提供一些UnityEditor工具链开发的常用小技巧与示例(Provides some common tips and examples for developing the UnityEditor toolchain) | cn-crop-model |
 | [jahnli/awesome-flutter-plugins](https://github.com/jahnli/awesome-flutter-plugins) | 1860 |  | 🔥🔥 收集好用的Flutter插件以便更效率的开发 | cn-crop-model |
 | [BDBC-KG-NLP/QA-Survey-CN](https://github.com/BDBC-KG-NLP/QA-Survey-CN) | 1821 |  | 北京航空航天大学大数据高精尖中心自然语言处理研究团队开展了智能问答的研究与应用总结。包括基于知识图谱的问答（KBQA），基于文本的问答系统（TextQA），基于表格的问答系统（TableQA）、基于视觉的问答系统（VisualQA）和机器阅 | cn-crop-model |
+| [coderonion/awesome-yolo-object-detection](https://github.com/coderonion/awesome-yolo-object-detection) | 1805 |  | 🚀🚀🚀 A collection of some awesome public YOLO object detection series projects and the related object detection datasets. | cn-crop-model |
 | [Tyson0314/java-books](https://github.com/Tyson0314/java-books) | 1795 |  | 程序员常读书单整理，附下载地址，希望对你有帮助。书单包括设计模式、计算机网络、操作系统、数据库、数据结构与算法、架构、中间件等等。本仓库持续更新中，可以star一下，下次找书直接在上面搜索 | cn-crop-model |
 | [RangerNJU/Static-Program-Analysis-Book](https://github.com/RangerNJU/Static-Program-Analysis-Book) | 1767 |  | Getting started with static program analysis. 静态程序分析入门教程。 | cn-crop-model |
 | [DA-southampton/Tech_Aarticle](https://github.com/DA-southampton/Tech_Aarticle) | 1757 |  | 主要是我是日常看过的不错的文章的资源汇总，方便自己也分享给大家。有些我看过的，就会做简单的解读，没看过的，就先罗列一下，然后之后看了把解读更新上；涉及到搜索/推荐/自然语言处理。 | cn-crop-model |
@@ -131,6 +148,8 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [wfh45678/radar](https://github.com/wfh45678/radar) | 1625 | Java | 实时风控引擎(Risk Engine)，自定义规则引擎（Rule Script），完美支持中文，适用于反欺诈(Anti-fraud)应用场景，开箱即用！！！移动互联网时代的风险管理利器，你 Get 到了吗？ | cn-crop-model |
 | [newbee-ltd/newbee-mall-vue-app](https://github.com/newbee-ltd/newbee-mall-vue-app) | 1601 | Vue | 🔥 🎉Vue2 全家桶 + Vant 搭建大型单页面商城项目。新蜂商城前后端分离版本-前端Vue项目源码 | cn-crop-model |
 | [wangschang/web3.0](https://github.com/wangschang/web3.0) | 1592 |  | web3.0知识整理 web3.0知识 web3.0学习资料 web3工作 web3书籍 web3job 区块链知识 blockchain | cn-crop-model |
+| [pseudoyu/yu-tools](https://github.com/pseudoyu/yu-tools) | 1568 | Astro | 我的个人工具箱 (设备, macOS 软件, iOS Apps...) | cn-crop-model |
+| [TransparentLC/realesrgan-gui](https://github.com/TransparentLC/realesrgan-gui) | 1566 | Python | 实用、美观的 Real-ESRGAN 图形界面，同时支持 Windows、Ubuntu 和 macOS 平台。现在也支持 Real-CUGAN 了！(Cross-platform GUI for image upscaler Real-ES | cn-crop-model |
 | [chinaBerg/awesome-canvas](https://github.com/chinaBerg/awesome-canvas) | 1528 |  | Canvas资源库大全中文版。An awesome Canvas packages and resources. | cn-crop-model |
 | [newbee-ltd/newbee-mall-api](https://github.com/newbee-ltd/newbee-mall-api) | 1482 | Java | 🔥 🎉新蜂商城前后端分离版本-后端API源码 | cn-crop-model |
 | [goodseafly/how-to-make-work-pay](https://github.com/goodseafly/how-to-make-work-pay) | 1479 | HTML | 教你把工资、加班费和没休完的年假一分不少地要回来，社保断了怎么接、工伤生育怎么办；被针对、被调岗、被裁时知道怎么走、怎么不留尾巴。576 条建议，每条写明花掉什么、换回什么、证据有多硬，来源只引官方文件原文和研究文献。 | cn-crop-model |
@@ -140,17 +159,21 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Moriafly/DsoMusic](https://github.com/Moriafly/DsoMusic) | 1463 | Kotlin | Kotlin 开发的美观安卓音乐软件，音源：网易云音乐、QQ 音乐、酷我音乐、Bilibili | cn-crop-model |
 | [zhaoolee/garss](https://github.com/zhaoolee/garss) | 1443 | TypeScript | Github Actions采集RSS, 打造无广告内容优质的头版头条超赞宝藏页 | cn-crop-model |
 | [jianweie/CoreShop](https://github.com/jianweie/CoreShop) | 1439 | C# | 基于 Asp.Net Core 9.0、Uni-App开发，支持可视化布局的小程序商城系统，前后端分离，支持分布式部署，跨平台运行，拥有分销、代理、团购、拼团、秒杀、直播、优惠券、自定义表单等众多营销功能，拥有完整SKU、下单、售后、物流流 | cn-crop-model |
+| [ZhaJiHu/Cubli_Mini](https://github.com/ZhaJiHu/Cubli_Mini) | 1437 | C++ |  | cn-crop-model |
 | [liyupi/daxigua](https://github.com/liyupi/daxigua) | 1432 | JavaScript | 合成大西瓜（daxigua）开源魔改与快速发布项目由程序员鱼皮整理制作，基于 Cocos2d-js 物理引擎与 Canvas 刚体碰撞实现经典的合成大西瓜 H5 休闲网页小游戏，并提供开箱即用的零代码魔改配置方案。开发者与普通玩家无需修改复 | cn-crop-model |
 | [riba2534/claude-opus-5-5-demo](https://github.com/riba2534/claude-opus-5-5-demo) | 1425 | JavaScript | claude-opus-5-5-demo | cn-crop-model |
 | [xiaoZ-hc/redtool](https://github.com/xiaoZ-hc/redtool) | 1422 | Shell | 日常积累的一些红队工具及自己写的脚本，更偏向于一些diy的好用的工具，并不是一些比较常用的msf/awvs/xray这种 | cn-crop-model |
+| [fltenwall/web3-awesome](https://github.com/fltenwall/web3-awesome) | 1418 | HTML | web3百科全书👏🏻 打造 web3 全球第一中文资源 | cn-crop-model |
 | [fenwii/OpenHarmony](https://github.com/fenwii/OpenHarmony) | 1406 | C | 华为鸿蒙分布式操作系统（Huawei HarmonyOS，纯血鸿蒙Harmony Next ），开源鸿蒙分布式操作系统（ OpenHarmony）开发技术交流，最全鸿蒙技术资料库，手册，指南，共建国产操作系统万物互联新生态。 | cn-crop-model |
 | [ITmonkey-cn/shopro-uniapp](https://github.com/ITmonkey-cn/shopro-uniapp) | 1398 | Vue | Shopro分销商城 uniapp前端开源代码，一款落地生产的 基于uni-app的多端商城。使用文档：https://gitee.com/itmonkey-cn/shopro.git | cn-crop-model |
+| [msojocs/bilibili-linux](https://github.com/msojocs/bilibili-linux) | 1397 | TypeScript | 基于哔哩哔哩官方客户端移植的Linux版本 支持漫游 | cn-crop-model |
 | [DLLXW/data-science-competition](https://github.com/DLLXW/data-science-competition) | 1387 | Python | 该仓库用于记录作者本人参加的各大数据科学竞赛的获奖方案源码以及一些新比赛的原创baseline. 主要涵盖：kaggle, 阿里天池，华为云大赛校园赛，百度aistudio，和鲸社区，datafountain等 | cn-crop-model |
 | [cubxxw/awesome-cs-cloudnative-blockchain](https://github.com/cubxxw/awesome-cs-cloudnative-blockchain) | 1375 | HTML | 📚 菜鸟成长手册🚀  CS系列 、云原生系列、区块链系列、web3系列🔥、Golang系列💡...... | cn-crop-model |
 | [ToanTech/py-apple-quadruped-robot](https://github.com/ToanTech/py-apple-quadruped-robot) | 1363 | Python | 一个低成本大型全套四足机器人软硬件开源项目 | cn-crop-model |
 | [kanition/pbrtbook](https://github.com/kanition/pbrtbook) | 1361 | TeX | pbrt 中文整合翻译 基于物理的渲染：从理论到实现 Physically Based Rendering: From Theory To Implementation | cn-crop-model |
 | [JackonYang/money-maker-apps](https://github.com/JackonYang/money-maker-apps) | 1359 | JavaScript | 我认为有赚钱能力的开源小程序、个人网站 | cn-crop-model |
 | [dromara/RuoYi-Cloud-Plus](https://github.com/dromara/RuoYi-Cloud-Plus) | 1343 | Java | 微服务管理系统 重写RuoYi-Cloud所有功能 整合 SpringCloudAlibaba、Dubbo3.0、Sa-Token、Mybatis-Plus、MQ、WarmFlow、ES、Docker 全方位升级 定期同步 | cn-crop-model |
+| [SexyBeast233/SecBooks](https://github.com/SexyBeast233/SecBooks) | 1331 | HTML | 安全类各家文库大乱斗 | cn-crop-model |
 | [wormtql/yas](https://github.com/wormtql/yas) | 1323 | Rust | Blazingly fast Genshin Impact/Honkai: Starrail artifacts scanner | cn-crop-model |
 | [Quyunshuo/AndroidBaseFrameMVVM](https://github.com/Quyunshuo/AndroidBaseFrameMVVM) | 1321 | Kotlin | 基于 Jetpack + Kotlin 的 Android 组件化 MVVM 框架 | cn-crop-model |
 | [bsauce/kernel-exploit-factory](https://github.com/bsauce/kernel-exploit-factory) | 1307 | C | Linux kernel CVE exploit analysis report and relative debug environment. You don't need to compile Linux kernel and conf | cn-crop-model |
@@ -164,29 +187,37 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [shack2/SuperSQLInjection](https://github.com/shack2/SuperSQLInjection) | 1274 | C | 超级SQL注入工具（SSQLInjection）是一款基于HTTP协议自组包的SQL注入工具支持各种类型的SQL注入，支持HTTPS模式注入；支持以盲注、错误显示、Union注入等方式来获取数据；支持常见数据库，可以采用自动化模式和手动模式 | cn-crop-model |
 | [OpenStick/OpenStick](https://github.com/OpenStick/OpenStick) | 1265 |  | reverse engineering on msm8916 based 4G modem. | cn-crop-model |
 | [BillEliot/GASDocumentation_Chinese](https://github.com/BillEliot/GASDocumentation_Chinese) | 1258 |  |  | cn-crop-model |
+| [nwuzmedoutlook/university](https://github.com/nwuzmedoutlook/university) | 1239 |  | :octocat:120+国内高校课程资源纯手工整理，欢迎补充、修订 | cn-crop-model |
 | [didi/turbo](https://github.com/didi/turbo) | 1224 | Java | Turbo is a light-weight flow engine framework, support BPMN2.0. 一款轻量级流程引擎服务框架，可作为底层服务支持各类流程设计、低代码设计、工作流、审批流、服务编排等场景 | cn-crop-model |
 | [hai-27/vue-store](https://github.com/hai-27/vue-store) | 1206 | Vue | 基于Vue+Vue-Router+Vuex+Element-ui+axios，参考小米商城，实现的电商项目。 | cn-crop-model |
 | [jenly1314/MLKit](https://github.com/jenly1314/MLKit) | 1181 | Kotlin | 🌝  MLKit是一个强大易用的工具包。通过ML Kit您可以很轻松的实现文字识别、条码识别、图像标记、人脸检测、对象检测等功能。 | cn-crop-model |
 | [sirius-ai/LPRNet_Pytorch](https://github.com/sirius-ai/LPRNet_Pytorch) | 1168 | Python | Pytorch Implementation For LPRNet, A High Performance And Lightweight License Plate Recognition Framework. | mdl-lpy |
 | [joeseesun/opus-video-prompts](https://github.com/joeseesun/opus-video-prompts) | 1154 |  | Claude Opus 5.5 用代码生成视频：全网案例与可直接复制的提示词 &#124; Copy-ready prompts & 54 cases of Opus 5.5 code-rendered videos | cn-crop-model |
+| [hamflx/huawei-pc-manager-bootstrap](https://github.com/hamflx/huawei-pc-manager-bootstrap) | 1140 | Rust | 解决非华为电脑无法安装华为电脑管家的问题。 | cn-crop-model |
 | [0voice/Understanding_in_Rust](https://github.com/0voice/Understanding_in_Rust) | 1135 |  | 【最安全的编程语言】Rust工程师枕边资料，大牛文章，开源框架，官方文档，视频，推荐书籍，学习干货，大牛语录 | cn-crop-model |
 | [wuba/Picasso](https://github.com/wuba/Picasso) | 1127 | TypeScript | 一款UI自动生成代码插件，提供UI自动生成代码全流程解决方案。 | cn-crop-model |
+| [skygazer42/DL-Hub](https://github.com/skygazer42/DL-Hub) | 1120 | Python | llms 大模型 笔记50篇 此仓库包含关于机器学习、深度学习、计算机视觉、自然语言处理、大模型 爬虫等领域 项目实战 | cn-crop-model |
 | [hujjun/mcd-saver-strategist](https://github.com/hujjun/mcd-saver-strategist) | 1118 | Python | 麦当劳省钱点餐助手（麦门精算师）｜麦当劳优惠券组合优化 Skill：拉取麦当劳菜单与全部可用优惠券，算出最省的点餐组合，巨无霸套餐 ¥47 → ¥21.9（省 53%）。McDonalds MCP（麦当劳 MCP）coupon optimi | cn-crop-model |
 | [taroify/taroify](https://github.com/taroify/taroify) | 1104 | TypeScript | Taroify 是移动端组件库 Vant 的 Taro 版本，两者基于相同的视觉规范，提供一致的 API 接口，助力开发者快速搭建小程序应用。 | cn-crop-model |
 | [eddycjy/go-developer-roadmap](https://github.com/eddycjy/go-developer-roadmap) | 1101 |  | 【Go 学习路线图】涵盖业内 Go 面试题和所需要掌握的 Go 核心知识大全 | cn-crop-model |
 | [able8/weread-hot-booklists](https://github.com/able8/weread-hot-booklists) | 1098 | Go | 微信读书 热门书单榜 热门笔记 | cn-crop-model |
 | [tangwz/db-monthly](https://github.com/tangwz/db-monthly) | 1090 |  | 阿里云数据库内核月报分类整理（定时更新） http://mysql.taobao.org/monthly/ | cn-crop-model |
 | [CoderLeixiaoshuai/wuhan-IT](https://github.com/CoderLeixiaoshuai/wuhan-IT) | 1088 |  | 『武汉互联网』持续关注武汉互联网公司，帮助大家排坑，让一线浪子顺利回家 | cn-crop-model |
+| [0x7c13/Pal3.Unity](https://github.com/0x7c13/Pal3.Unity) | 1070 | C# | The Legend of Sword and Fairy 3 (仙剑奇侠传三) & The Legend of Sword and Fairy 3 Gaiden: Wenqing Pian (仙剑奇侠传三外传：问情篇) re-implem | cn-crop-model |
+| [CCBP/NUEDC_Topic](https://github.com/CCBP/NUEDC_Topic) | 1068 |  | 收集并整理了全国大学生电子设计竞赛从1994年至2025年的历年赛题，如有遗漏欢迎补充！ | cn-crop-model |
 | [heiyeluren/xmm](https://github.com/heiyeluren/xmm) | 1068 | Go | XMM is a high performance third party memory manager for Go environments that is not affected by Gc and guarantees high | cn-crop-model |
 | [ctripxchuang/dotnetfly](https://github.com/ctripxchuang/dotnetfly) | 1049 |  | 关注 windbg 在 .NET 领域下的探究，带你一起解读.NET程序生产级事故！ | cn-crop-model |
+| [Dimsmary/OpenSTM](https://github.com/Dimsmary/OpenSTM) | 1049 | HTML | A Scanning Tunneling Microscope Project | cn-crop-model |
 | [Pangu-Immortal/KeepAlivePerfect](https://github.com/Pangu-Immortal/KeepAlivePerfect) | 1044 | Kotlin | 💰Android终极保活：Android4.1 到 Android16.0  完美的保活方案 | cn-crop-model |
 | [CKopoer/BiliSail](https://github.com/CKopoer/BiliSail) | 1041 | Dart | A cross-platform Bilibili third-party client focused on viewing experience &#124; 跨平台B站第三方客户端 - 专注观看体验 | cn-crop-model |
+| [taishi-i/awesome-japanese-nlp-resources](https://github.com/taishi-i/awesome-japanese-nlp-resources) | 1038 |  | A curated list of resources for Japanese natural language processing (NLP): Python libraries, LLMs, dictionaries, corpor | cn-crop-model |
 | [adunext/adu-motion-video](https://github.com/adunext/adu-motion-video) | 1016 | JavaScript | 阿杜的 AI 剪辑 Skill｜全系列模板已升级为 MotionGit .motion 开放格式，下载后直接发给助手即可创作。下载：https://motiongit.com/@adunext ｜精选阿杜与 Opus 5.5 制作的代码级动 | cn-crop-model |
 | [gooking/apifm-wxapi](https://github.com/gooking/apifm-wxapi) | 1004 | JavaScript | 微信小程序云开发工具包，借此工具包，你将无需投入服务器、无需接口编程、无需开发后台，将传统开发小程序效率提升百倍 | cn-crop-model |
 | [Eternaldeath/BlockchainHome](https://github.com/Eternaldeath/BlockchainHome) | 994 | HTML | 构建区块链学习的知识体系合集，汇聚各种区块链资源 | cn-crop-model |
 | [mymagicpower/AIAS](https://github.com/mymagicpower/AIAS) | 993 | Java | 提供产品级IOCR自定义模板识别，以图搜图，人像搜索等，免费，可商用，Java AI 人工智能一站式解决方案，为工作减负，为产品研发加速。项目类别包括：以及AI SDK，web应用等。 | cn-crop-model |
 | [yliu7949/KouShare-dl](https://github.com/yliu7949/KouShare-dl) | 984 | Go | KouShare-dl 是一个用于从“蔻享学术”视频网站下载视频和课件、录制直播的命令行工具。 | cn-crop-model |
 | [RUCAIBox/Awesome-RSPapers](https://github.com/RUCAIBox/Awesome-RSPapers) | 982 |  | Recommender System Papers | cn-crop-model |
+| [cunyu1943/JavaPark](https://github.com/cunyu1943/JavaPark) | 977 |  | ☕️「Java 自学指南」Java 学习保姆级教程、计算机基础、数据库、实战实践、效率工具、资源分享、程序人生。 | cn-crop-model |
 | [justjavac/ali-words](https://github.com/justjavac/ali-words) | 977 | TypeScript | 互联网黑话词汇表，包含“赋能、抓手、闭环、沉淀、打通”等阿里味儿词汇 | cn-crop-model |
 | [shibing624/textgen](https://github.com/shibing624/textgen) | 974 | Python | TextGen: Implementation of Text Generation models, include LLaMA, BLOOM, GPT2, BART, T5, SongNet and so on. 文本生成模型，实现了包括 | cn-crop-model |
 | [dromara/dante-cloud](https://github.com/dromara/dante-cloud) | 972 | Java | 🐉 Dante Cloud 是支持阻塞式与响应式服务并行的微服务云原生基座和面向AI Agent开发的智能基座，基于领域驱动模型（DDD）设计，以高质量代码与低安全漏洞为核心，高度模块化、组件化，覆盖IoT设备认证、国家等保三级、接口国密数 | cn-crop-model |
@@ -199,6 +230,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [peng-zhihui/ST-Link-Nano](https://github.com/peng-zhihui/ST-Link-Nano) | 945 |  | 自制超迷你的ST-Link模块。 | cn-crop-model |
 | [JaguarJack/catch-admin](https://github.com/JaguarJack/catch-admin) | 936 | PHP | CatchAdmin 是一个功能强大、易于扩展的现代化 PHP 后台管理系统。它采用前后端分离架构，CatchAdmin 集成了 Token 鉴权、权限管理、动态路由、动态表格、分页封装、资源权限、上传下载、代码生成器支持一键导出导入，数据 | cn-crop-model |
 | [yann0917/dedao-dl](https://github.com/yann0917/dedao-dl) | 922 | Go | 得到 APP 课程下载工具，可在终端查看文章内容，可生成 PDF，音频文件，markdown 文稿，可下载电子书。可结合 agent +skills 等使用 | cn-crop-model |
+| [YDHCUI/manjusaka](https://github.com/YDHCUI/manjusaka) | 908 | Rust | 牛屎花 一款基于AI的远程主机管理工具 | cn-crop-model |
 | [ZWD11/house-plan-designer](https://github.com/ZWD11/house-plan-designer) | 899 | HTML | 一张户型图，一句话，Agent 就把它还原成可 2D/3D 直接设计的装修设计器网页（单文件 HTML，离线可用）。适用于任何支持 Skill 的 Agent｜注：要想达到满血效果不推荐使用诸如豆包等大模型 | cn-crop-model |
 | [CDDSCLab/training-plan](https://github.com/CDDSCLab/training-plan) | 897 |  | 电子科技大学分布式存储与计算实验室新生训练计划 | cn-crop-model |
 | [jasonbitsmith/muse-skills](https://github.com/jasonbitsmith/muse-skills) | 897 |  | 300 条 Muse 技能：每条一句话痛点 + 三步做法，点开就能用 | cn-crop-model |
@@ -209,6 +241,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [howie6879/liuli](https://github.com/howie6879/liuli) | 882 | Python | 一站式构建多源、干净、个性化的阅读环境(Build a multi-source, clean and personalized reading environment in one stop.) | cn-crop-model |
 | [god-jason/iot-master](https://github.com/god-jason/iot-master) | 875 | Go | 物联大师是开源免费的物联网平台，集成了标准Modbus和主流PLC等多种协议，支持数据采集、公式计算、定时控制、自动控制、异常报警、流量监控、Web组态、远程调试等功能，适用于大部分物联网和工业互联网应用场景。 | cn-crop-model |
 | [automaticdai/awesome-robotics-ee-opensource](https://github.com/automaticdai/awesome-robotics-ee-opensource) | 871 |  | (CN) 机器人、电子设计、机器学习开源项目列表 (中文) | cn-crop-model |
+| [WNLUO/dsh-mobile-plugin](https://github.com/WNLUO/dsh-mobile-plugin) | 862 | JavaScript | AI-HUB for DeepSeek Harness: iOS/Android client with mobile API (/api/mobile/v1), outbound relay tunnel, LAN pairing, he | cn-crop-model |
 | [Syencil/mobile-yolov5-pruning-distillation](https://github.com/Syencil/mobile-yolov5-pruning-distillation) | 853 | Jupyter Notebook | mobilev2-yolov5s剪枝、蒸馏，支持ncnn，tensorRT部署。ultra-light but better performence！ | cn-crop-model |
 | [itwanger/LearnCS-ByYourself](https://github.com/itwanger/LearnCS-ByYourself) | 849 |  | CS 自学指南（Java编程语言、数据库、数据结构与算法、计算机组成原理、操作系统、计算机网络、英语、简历、面试） | cn-crop-model |
 | [XIAN-HHappy/handpose_x](https://github.com/XIAN-HHappy/handpose_x) | 845 | Python | 手部21个关键点检测，二维手势姿态，手势识别，pytorch,handpose | cn-crop-model |
@@ -218,6 +251,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [xmu-xiaoma666/FightingCV-Paper-Reading](https://github.com/xmu-xiaoma666/FightingCV-Paper-Reading) | 822 | Shell | ⭐⭐⭐FightingCV Paper Reading, which helps you understand the most advanced research work in an easier way 🍀 🍀 🍀 | cn-crop-model |
 | [cocos/cocos-awesome-tech-solutions](https://github.com/cocos/cocos-awesome-tech-solutions) | 821 | TypeScript | Cocos' Awesome Technical Solutions | cn-crop-model |
 | [intsmaze/flink-boot](https://github.com/intsmaze/flink-boot) | 817 | Java | 懒松鼠Flink-Boot 脚手架让Flink全面拥抱Spring生态体系，使得开发者可以以Java WEB开发模式开发出分布式运行的流处理程序，懒松鼠让跨界变得更加简单。懒松鼠旨在让开发者以更底上手成本（不需要理解分布式计算的理论知识和F | cn-crop-model |
+| [bbbestb/KeXueShangWang_Google_Facebook_Twitter_VPN_VPS_Proxy](https://github.com/bbbestb/KeXueShangWang_Google_Facebook_Twitter_VPN_VPS_Proxy) | 805 | Python | 科学上网🟢🟢科学上网🔴🔴科学上网🟡🟡科学上网 | cn-crop-model |
 | [TurtleZhong/Map-based-Visual-Localization](https://github.com/TurtleZhong/Map-based-Visual-Localization) | 802 |  | A general framework for map-based visual localization. It contains 1) Map Generation which support traditional features | cn-crop-model |
 | [vandit15/Class-balanced-loss-pytorch](https://github.com/vandit15/Class-balanced-loss-pytorch) | 801 | Python | Pytorch implementation of the paper "Class-Balanced Loss Based on Effective Number of Samples" | mdl-lpy |
 | [kahowang/sensor-fusion-for-localization-and-mapping](https://github.com/kahowang/sensor-fusion-for-localization-and-mapping) | 800 | C++ | 深蓝学院 多传感器定位融合第四期 学习笔记 | cn-crop-model |
@@ -230,6 +264,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [liqian-bio/Event-Extraction](https://github.com/liqian-bio/Event-Extraction) | 771 | Python | 近年来事件抽取方法总结，包括中文事件抽取、开放域事件抽取、事件数据生成、跨语言事件抽取、小样本事件抽取、零样本事件抽取等类型，DMCNN、FramNet、DLRNN、DBRNN、GCN、DAG-GRU、JMEE、PLMEE等方法 | cn-crop-model |
 | [yikeke/tao-of-programming](https://github.com/yikeke/tao-of-programming) | 761 |  | 《编程之道》 (Tao of Programming, 1987) 最新中英双语版 | cn-crop-model |
 | [0voice/Introduce_to_virtualization](https://github.com/0voice/Introduce_to_virtualization) | 750 |  | 500篇关于虚拟化的经典资料，含CPU虚拟化，磁盘虚拟化，内存虚拟化，io虚拟化。 | cn-crop-model |
+| [JamLeong/leetcode](https://github.com/JamLeong/leetcode) | 750 | Python | python  数据结构与算法   leetcode 算法题与书籍 刷算法全靠套路与总结！Crack LeetCode, not only how, but also why. | cn-crop-model |
 | [chr233/ASFEnhance](https://github.com/chr233/ASFEnhance) | 749 | C# | ASF 扩展命令插件 / External commands for ArchiSteamFarm | cn-crop-model |
 | [tmeseoi/telegram.github.io](https://github.com/tmeseoi/telegram.github.io) | 734 |  | telegram群组，TG群组，电报群组 | cn-crop-model |
 | [zykzhangyukang/Xinguan](https://github.com/zykzhangyukang/Xinguan) | 733 | Java | SpringBoot+Vue+Element-UI (新冠-物资管理系统)  纯前后端分离项目， 抗疫相关物料的管理系统，领用、派发记录，库存查询统计。寂寞消遣之作~, 项目预览地址：https://www.zykhome.club   武 | cn-crop-model |
@@ -238,8 +273,10 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [jackluo2012/datacenter](https://github.com/jackluo2012/datacenter) | 725 | Go | 数据中台系统，基于go-zero框架（有商业版本数据中台java版本出售） | cn-crop-model |
 | [CocaineCong/gin-mall](https://github.com/CocaineCong/gin-mall) | 719 | Go | 基于 gin+gorm+redis+mysql 读写分离的电子商城，包括 JWT 鉴权，CORS跨域，AES 对称加密，引入ELK体系方便日志查看，jaeger进行trace查看，skywalking进行检测，使用docker容器化部署 | cn-crop-model |
 | [chenjiabing666/JavaFamily](https://github.com/chenjiabing666/JavaFamily) | 718 | Java | 【Java面试+Java学习指南】 一份涵盖大部分Java程序员所需要掌握的核心知识。 | cn-crop-model |
+| [Aizaren/Telegram](https://github.com/Aizaren/Telegram) | 717 |  | Telegram 电报严选资源导航 机场 VPN | cn-crop-model |
 | [guyuehome/guyueclass](https://github.com/guyuehome/guyueclass) | 717 | Python | 古月学院课程代码 | cn-crop-model |
 | [enomothem/Whoamifuck](https://github.com/enomothem/Whoamifuck) | 716 | Shell | 用于Linux应急响应，快速排查异常用户登录情况和入侵信息排查，准确定位溯源时间线，高效辅助还原攻击链。 | cn-crop-model |
+| [dorisoy/Dorisoy.Pan](https://github.com/dorisoy/Dorisoy.Pan) | 714 | C# | Dorisoy.Pan 是基于 .NET 10 的跨平台文档管理系统，使用 MS SQL 2012 / MySQL 8.0（或更高版本）后端数据库，您可以在 Windows、Linux 或 Mac 上运行它。项目中的所有方法都是异步的，支持 | cn-crop-model |
 | [syficy/RuanWeiBible](https://github.com/syficy/RuanWeiBible) | 711 |  | 北大软微学子励志语录 | cn-crop-model |
 | [142vip/408CSFamily](https://github.com/142vip/408CSFamily) | 709 | C++ | 计算机408专业课。等等我，还在努力... | cn-crop-model |
 | [6tail/lunar-python](https://github.com/6tail/lunar-python) | 707 | Python | 日历、公历(阳历)、农历(阴历、老黄历)、佛历、道历，支持节假日、星座、儒略日、干支、生肖、节气、节日、彭祖百忌、每日宜忌、吉神宜趋凶煞宜忌、吉神(喜神/福神/财神/阳贵神/阴贵神)方位、胎神方位、冲煞、纳音、星宿、八字、五行、十神、建除十 | mdl-lpy |
@@ -249,6 +286,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [realpdai/tech-pdai-spring-demos](https://github.com/realpdai/tech-pdai-spring-demos) | 702 | Java | Spring Framework5/SpringBoot 2.5.x Demos | cn-crop-model |
 | [lmintlcx/pvztoolkit](https://github.com/lmintlcx/pvztoolkit) | 701 | C++ | 植物大战僵尸 PC 版综合修改器 | cn-crop-model |
 | [chenjiandongx/mandodb](https://github.com/chenjiandongx/mandodb) | 694 | Go | 🤔 A minimize Time Series Database, written from scratch as a learning project. 从零开始实现一个 TSDB | cn-crop-model |
+| [shinezyy/micro-arch-training](https://github.com/shinezyy/micro-arch-training) | 691 |  | How to make undergraduates or new graduates ready for advanced computer architecture research or modern CPU design | cn-crop-model |
 | [vChewing/vChewing-macOS](https://github.com/vChewing/vChewing-macOS) | 684 | Swift | 唯音輸入法 macOS 版，恐怕是截至目前為止在功能多樣性方面最強的第三方免費 macOS 系統專用輸入法，採純 Swift 語言寫就，同時支援拼音與注音打字。唯音的著力點是盡可能在力所能及的範圍內將整個產品的功能做得更好用，搭配特製的簡體 | cn-crop-model |
 | [JingyibySUTsoftware/Yolov5-deepsort-driverDistracted-driving-behavior-detection](https://github.com/JingyibySUTsoftware/Yolov5-deepsort-driverDistracted-driving-behavior-detection) | 675 | Python | 基于深度学习的驾驶员分心驾驶行为（疲劳+危险行为）预警系统使用YOLOv5+Deepsort实现驾驶员的危险驾驶行为的预警监测 | cn-crop-model |
 | [ABCDELabs/Understanding-Ethereum-Go-version](https://github.com/ABCDELabs/Understanding-Ethereum-Go-version) | 669 | Go | Understanding Ethereum: Go-Ethereum Code Analysis｜理解以太坊: Go-Ethereum 源码剖析 | cn-crop-model |
@@ -258,10 +296,13 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [jaywcjlove/swiftui-example](https://github.com/jaywcjlove/swiftui-example) | 659 | Swift | SwiftUI 示例，技巧和技术集合，帮助我构建应用程序，解决问题以及了解SwiftUI的实际工作方式。 | cn-crop-model |
 | [AmosHuKe/Mood-Example](https://github.com/AmosHuKe/Mood-Example) | 653 | Dart | 🐦 Flutter 3 心情记录 样例工程 - 国际化 i18n、uni 小程序、深色模式、多主题、本地数据管理、路由管理、状态管理、无障碍（Semantics）、异步 FFI、集成测试、图表统计、Excel 导入导出、游戏… | cn-crop-model |
 | [mashanglinyu/luanyujia-workbench](https://github.com/mashanglinyu/luanyujia-workbench) | 647 | JavaScript | 多场景 AI 工作台：六层总纲 + 拓扑连线图 + 公开版工作台模板（四场景可跑，源码照搬即用）+ 记忆机制。配套集市：https://www.mydsh.xyz 。作者：https://linyujia.me 。注意：不是装完就能用，场景 | cn-crop-model |
+| [wzy6642/Dive-Into-Deep-Learning-PyTorch-PDF](https://github.com/wzy6642/Dive-Into-Deep-Learning-PyTorch-PDF) | 640 | Jupyter Notebook | 本项目对中文版《动手学深度学习》中的代码进行了PyTorch实现并整理为PDF版本供下载 | mdl-lpy |
 | [AIPMAndy/how-to-survive-unemployment](https://github.com/AIPMAndy/how-to-survive-unemployment) | 635 | HTML | 被裁员/失业后怎么办：中国打工人失业自救手册｜N+1/2N、失业金、医保社保、公积金、求职与现金流，附政策原文并标注核验日期｜China layoff survival handbook ｜ 微信 AIPMAndy · 官网 https:/ | cn-crop-model |
+| [52CV/CVPR-2022-Papers](https://github.com/52CV/CVPR-2022-Papers) | 626 |  |  | cn-crop-model |
 | [MrXujiang/frontend-developer-roadmap](https://github.com/MrXujiang/frontend-developer-roadmap) | 623 |  | 前端学习之路, 记录前端小白成长历程, 学习总结, 工具汇总, 打造开箱即用的学习体验 | cn-crop-model |
 | [1314521gjy/ninfer-fusion-kvmem](https://github.com/1314521gjy/ninfer-fusion-kvmem) | 617 | C++ |  | cn-crop-model |
 | [0voice/newsql_nosql_library](https://github.com/0voice/newsql_nosql_library) | 614 |  | 整理12种数据库相关资料，mysql，mariaDB，Percona Server，MongoDB，Redis，RocksDB，TiDB，CouchDB，Cassandra，TokuDB，MemDB，Oceanbase | cn-crop-model |
+| [WangXuan95/BSV_Tutorial_cn](https://github.com/WangXuan95/BSV_Tutorial_cn) | 612 | Bluespec | 一篇全面的 Bluespec SystemVerilog (BSV) 中文教程，介绍了BSV的调度、FIFO数据流、多态等高级特性，展示了BSV相比于传统Verilog开发的优势。 | cn-crop-model |
 | [joeat1/GNN_note](https://github.com/joeat1/GNN_note) | 608 |  | 图神经网络整理 | cn-crop-model |
 | [cdfan/my-admin](https://github.com/cdfan/my-admin) | 607 | JavaScript | MyAdmin后台管理系统 | cn-crop-model |
 | [km1994/RES-Interview-Notes](https://github.com/km1994/RES-Interview-Notes) | 607 |  | 该仓库主要记录 推荐系统 算法工程师相关的面试题 | cn-crop-model |
@@ -272,6 +313,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [RC1844/FastGithub](https://github.com/RC1844/FastGithub) | 600 | JavaScript | 快速跳转GitHub镜像网站、镜像克隆下载的猴油脚本 | cn-crop-model |
 | [ukr8b3g-cmyk/H3-Character-Sheet-Designer](https://github.com/ukr8b3g-cmyk/H3-Character-Sheet-Designer) | 600 | Python | Turn a reference image into character turnarounds and facial expression sheets with MiniMax H3 in ComfyUI. | cn-crop-model |
 | [yangyiRunning/Beijing-House](https://github.com/yangyiRunning/Beijing-House) | 598 |  | 面向北京码农同胞的从0开始的买房踩盘实录，目标只有一个: 每一分钱都花的明白(持续补充和完善ing…) | cn-crop-model |
+| [Rhine-Music-Database/Rhine-Music-Database](https://github.com/Rhine-Music-Database/Rhine-Music-Database) | 594 | C | 基于莱茵生命终端的音乐面板 | cn-crop-model |
 | [taichi-dev/games201](https://github.com/taichi-dev/games201) | 590 | Python | Advanced Physics Engines 2020: A Hands-on Tutorial | cn-crop-model |
 | [taishan1994/pytorch_bert_bilstm_crf_ner](https://github.com/taishan1994/pytorch_bert_bilstm_crf_ner) | 587 | Python | 基于pytorch的bert_bilstm_crf中文命名实体识别 | cn-crop-model |
 | [NiuTrans/CNSurvey](https://github.com/NiuTrans/CNSurvey) | 582 |  | 一份中文综述文章列表（自然语言处理&机器学习） | cn-crop-model |
@@ -284,19 +326,27 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [SpeechColab/Leaderboard](https://github.com/SpeechColab/Leaderboard) | 559 | Python | SpeechIO Leaderboard: a large, robust, comprehensive, benchmarking platform for Automatic Speech Recognition. | cn-crop-model |
 | [vietnh1009/Flappy-bird-deep-Q-learning-pytorch](https://github.com/vietnh1009/Flappy-bird-deep-Q-learning-pytorch) | 558 | Python | Deep Q-learning for playing flappy bird game | mdl-lpy |
 | [yuedizhibo/MHI2Q-CarPlay-AltScreen](https://github.com/yuedizhibo/MHI2Q-CarPlay-AltScreen) | 553 | C | 补全 Audi MHI2Q / MIB2 High AUG22 的 CarPlay AltScreen 逻辑，让 CarPlay 第二屏显示在 Virtual Cockpit 仪表盘。Completes CarPlay AltScreen | cn-crop-model |
+| [PointRider/open-java](https://github.com/PointRider/open-java) | 550 | Java |  | cn-crop-model |
+| [phodal/modernization](https://github.com/phodal/modernization) | 548 |  | summary for code analysis and auto-refactor。《代码分析与自动化重构》  - 如何自己动手设计源码解析、构建代码的代码模型、可视化代码、以及如何进行自动化的重构和守护。 | cn-crop-model |
+| [bbbestb/meimei](https://github.com/bbbestb/meimei) | 545 | Python | 梯子 🔴 🟠 🟡 🟢 🔵 🟣 PC电脑梯子 | cn-crop-model |
 | [guojianyang/cv-detect-robot](https://github.com/guojianyang/cv-detect-robot) | 545 | Python | 🔥🔥🔥🔥🔥🔥Docker NVIDIA Docker2 YOLOV5 YOLOX YOLO Deepsort TensorRT ROS Deepstream Jetson Nano TX2 NX for High-performance d | cn-crop-model |
 | [xiaodou-official/xiaodou-open-platform](https://github.com/xiaodou-official/xiaodou-open-platform) | 540 |  | 个人支付接口：小豆支付开放平台——个人可申请的支付宝、微信支付接口。个人支付接口无需营业执照，身份证+银行卡即可接入；RSA2 签名、webhook 验签、持牌机构清算、次日中午前到账。China individual payment AP | cn-crop-model |
 | [fumingyang2004/Tulpa](https://github.com/fumingyang2004/Tulpa) | 538 | Python | 使用MCP，让你几乎所有的Agent访问QQ/微信/B站，甚至亲自下场水群和发消息！ | cn-crop-model |
+| [rockbenben/LearnData](https://github.com/rockbenben/LearnData) | 537 | JavaScript | 开源笔记模板，一键部署个人知识库和博客 &#124; 开源工具、效率方法、心理学探索的自我提升笔记 | cn-crop-model |
 | [vietnh1009/Tetris-deep-Q-learning-pytorch](https://github.com/vietnh1009/Tetris-deep-Q-learning-pytorch) | 532 | Python | Deep Q-learning for playing tetris game | mdl-lpy |
+| [dengqizhou30/AIAssistOpenCV](https://github.com/dengqizhou30/AIAssistOpenCV) | 530 | C++ | AIAssistC是一个AI游戏助手，使用OpenCv、DNN、ssd_mobilenet/efficientdet、MFC等技术，截取游戏屏幕进行对象识别，使用虚拟鼠标键盘hook实现自动瞄准/自动开枪等功能，提升玩家的游戏体验。 | cn-crop-model |
 | [m969/GameAndUnity-TechLib](https://github.com/m969/GameAndUnity-TechLib) | 530 |  | 游戏、Unity技术项目引用目录 | cn-crop-model |
 | [liyupi/ai-promo-video-maker](https://github.com/liyupi/ai-promo-video-maker) | 529 | Python | 一句话让 AI 帮你做产品宣传片！把产品名或网址告诉 Cursor、Claude Code、Codex 等 AI 编程工具，它会自己调研产品、画出多种风格样图让你挑选、截取 4K 真实页面、按音乐节拍卡点剪辑、生成 AI 旁白并逐句转写校验 | cn-crop-model |
 | [xym-ee/electronics](https://github.com/xym-ee/electronics) | 529 | Python | 【笔记】电子学基础。电路分析、模拟电路、数字电路、电力电子。 | cn-crop-model |
+| [wsk1103/Used-Trading-Platform2](https://github.com/wsk1103/Used-Trading-Platform2) | 527 | Java | 基于Spring Boot的校园二手交易网站 | cn-crop-model |
 | [yangjianxin1/CPM](https://github.com/yangjianxin1/CPM) | 527 | Python | Easy-to-use CPM for Chinese text generation（基于CPM的中文文本生成） | cn-crop-model |
 | [kechengsou/awesome-ios](https://github.com/kechengsou/awesome-ios) | 524 |  | 每位 iOS 从业者都值得收藏的资源列表，涵盖教程、框架、工具、网站、资讯等 4600+ 个资源，是目前市面上最全的 iOS 资源聚合文档。 | cn-crop-model |
 | [liujh0729-jpg/aipdd-drama-agent](https://github.com/liujh0729-jpg/aipdd-drama-agent) | 524 | Python | aipdd开源的集成画布与agent，实现短剧制作 | cn-crop-model |
 | [doubleZ0108/TJ-Graduation-Project-2021](https://github.com/doubleZ0108/TJ-Graduation-Project-2021) | 519 | Python | Tongji Univ. Undergraduate Graduation Project 2021. &#124; 🎉含: 同济er毕设答辩PPT模板 | cn-crop-model |
 | [CLUEbenchmark/FewCLUE](https://github.com/CLUEbenchmark/FewCLUE) | 518 | Python | FewCLUE 小样本学习测评基准，中文版 | cn-crop-model |
 | [SYaoJun/cpp_Interview](https://github.com/SYaoJun/cpp_Interview) | 516 |  | C/C++ study notes | cn-crop-model |
+| [dcasia/mini-program-tailwind](https://github.com/dcasia/mini-program-tailwind) | 515 | TypeScript | 让你的小程序用上原汁原味的 Tailwind/Windi CSS | cn-crop-model |
+| [FirstUI/FirstUI](https://github.com/FirstUI/FirstUI) | 513 | Vue | First UI 是一套基于uni-app开发的组件化、可复用、易扩展、低耦合的跨平台移动端UI 组件库。全面兼容App-Nvue、App-vue、小程序（微信、支付宝、百度、字节、QQ）、H5。文档地址：https://doc.first | cn-crop-model |
 | [lixeon/iiecas-kaoyan-bo-docs](https://github.com/lixeon/iiecas-kaoyan-bo-docs) | 513 |  | National Postgraduate Entrance Exam Documents of Institute of Information Engineering, Chinese Academy of Sciences.  中国科 | cn-crop-model |
 | [wayn111/newbee-mall-pro](https://github.com/wayn111/newbee-mall-pro) | 513 | Java | newbee-mall-pro是newbee-mall商城的pro版本，商城样式了进行大量美化，提升交互性。实现了推荐算法、商品秒杀、优惠卷使用，滑块验证码，支付宝支付，中文分词检索等高级功能 | cn-crop-model |
 | [liuyubobobo/ai-learning-roadmap](https://github.com/liuyubobobo/ai-learning-roadmap) | 505 |  | Ai Learning Roadmap based on lots of open course sources and book materials. 我总结的 AI 学习路径。 | cn-crop-model |
@@ -309,25 +359,30 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [yatengLG/Focal-Loss-Pytorch](https://github.com/yatengLG/Focal-Loss-Pytorch) | 496 | Jupyter Notebook | 全中文注释.(The loss function of retinanet  based on pytorch).(You can use it on one-stage detection task or classifical task | mdl-lpy |
 | [wallechfox/offline-pdf-tools](https://github.com/wallechfox/offline-pdf-tools) | 495 | HTML | 一套纯离线运行的 PDF 处理工具集，共40余项功能，1个网页文件。包含合并、拆分（支持页码范围/固定页数/单页/奇偶拆分）、旋转、删除、PDF 转图片、图片转 PDF、页面可视化重排、对开页切分、交替合并。无需安装软件，无需上传文件，打开 | mdl-cropbox |
 | [Harry-hhj/CVRM2021-sjtu](https://github.com/Harry-hhj/CVRM2021-sjtu) | 492 | C | 上海交通大学 RoboMaster 2021赛季 视觉代码 | cn-crop-model |
+| [international-explore/awesome-privacy-chinese](https://github.com/international-explore/awesome-privacy-chinese) | 491 | HTML | &#91;WIP&#93;国内隐私合规技术交流 | cn-crop-model |
 | [dvsusan/susanSayJava](https://github.com/dvsusan/susanSayJava) | 490 |  | Java 面试八股文 + 企业级项目实战：Spring、Spring Boot、Spring Cloud、JVM、Redis、MySQL、分布式、微服务、AI Agent，附详细答案与学习路线。 | cn-crop-model |
 | [iwxyi/Qt-ShowyWidgets](https://github.com/iwxyi/Qt-ShowyWidgets) | 488 |  | &#91;Qt&#93; 个人开发的各种花里胡哨的Qt控件集合 | cn-crop-model |
+| [quuuuj/hrm](https://github.com/quuuuj/hrm) | 488 | Java | Hrm人事系统：Flowable审批流 + RAG知识库 + 智能问答 | cn-crop-model |
 | [leetomlee123/book](https://github.com/leetomlee123/book) | 485 | Dart | 笔趣阁源基于flutter的小说阅读app | cn-crop-model |
 | [stacklens/django-vue-tutorial](https://github.com/stacklens/django-vue-tutorial) | 484 | Vue | 用 django-rest-framework 和 vue 搭建前后端分离的个人博客 | cn-crop-model |
 | [mulingyuer/Typecho_Theme_JJ](https://github.com/mulingyuer/Typecho_Theme_JJ) | 481 | TypeScript | Typecho主题-《JJ》高仿掘金，支持Typecho 1.3版本 | cn-crop-model |
 | [xiihoo/Books_Robot_SLAM_Navigation](https://github.com/xiihoo/Books_Robot_SLAM_Navigation) | 478 | C++ | This project is supporting code for the book of Robot SLAM Navigation Core Technology and the Actual Combat. | cn-crop-model |
 | [zjcscut/octopus](https://github.com/zjcscut/octopus) | 476 | Java | 长链接压缩为短链接的服务 | cn-crop-model |
+| [RaivoKoot/Video-Dataset-Loading-Pytorch](https://github.com/RaivoKoot/Video-Dataset-Loading-Pytorch) | 473 | Python | Generic PyTorch dataset implementation to load and augment VIDEOS for deep learning training loops. | mdl-lpy |
 | [XTeam-Wing/RedTeaming2020](https://github.com/XTeam-Wing/RedTeaming2020) | 472 |  | RedTeaming知识星球2020年安全知识汇总 | cn-crop-model |
 | [everyinfra/seo-skills](https://github.com/everyinfra/seo-skills) | 471 | Python | Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tes | cn-crop-model |
 | [flier268/ConvertZZ](https://github.com/flier268/ConvertZZ) | 471 | Rust | 繼承自convertz，但更好用的簡繁轉換工具 | cn-crop-model |
 | [alphaSeclab/anti-av](https://github.com/alphaSeclab/anti-av) | 470 |  | Resources About Anti-Virus and Anti-Anti-Virus, including 200+ tools and 1300+ posts | cn-crop-model |
 | [Jacen789/relation-extraction](https://github.com/Jacen789/relation-extraction) | 467 | Python | 中文关系抽取 | cn-crop-model |
 | [747929791/majsoul_wrapper](https://github.com/747929791/majsoul_wrapper) | 466 | Python | 自动化雀魂AI的SDK，实时解析雀魂对局信息，并模拟鼠标动作出牌 | cn-crop-model |
+| [gbstack/CVPR-2022-papers](https://github.com/gbstack/CVPR-2022-papers) | 466 |  | CVPR 2022 papers with code (论文及代码） | cn-crop-model |
 | [Cantoria/dynamic-graph-papers](https://github.com/Cantoria/dynamic-graph-papers) | 464 |  | Archive of Temporal Knowledge Reasoning in Social Network and Knowledge Graph | cn-crop-model |
 | [guohuadeng/app-odoo](https://github.com/guohuadeng/app-odoo) | 463 | HTML | Odoo Free Addon for 20,19,18,17,16,15,14,13,12,11,10, CE and EE and SH。Odoo的社区版、企业版、.sh版等全版本开源免费增强模块应用集合。 | cn-crop-model |
 | [openbiox/weekly](https://github.com/openbiox/weekly) | 461 | HTML | 本项目已经完成历史想法与期待，停止更新，感谢所有的读者！ | cn-crop-model |
 | [EasyAbp/awesome-abp](https://github.com/EasyAbp/awesome-abp) | 457 |  | Resources for abp.io - a modular application framework for .net core | cn-crop-model |
 | [extreme-assistant/survey-computer-vision-2020](https://github.com/extreme-assistant/survey-computer-vision-2020) | 457 |  | 2020-2021年计算机视觉综述论文分方向整理 | cn-crop-model |
 | [labulakalia/ibm_bak](https://github.com/labulakalia/ibm_bak) | 457 | Go | IBM Developer 中文网站文章备份 | cn-crop-model |
+| [tx7do/kratos-transport](https://github.com/tx7do/kratos-transport) | 457 | Go | Unified transport and broker extension set for the Kratos microservice framework: 30+ message-queue, RPC-framework, real | cn-crop-model |
 | [PaddlePaddle/PaddleScience](https://github.com/PaddlePaddle/PaddleScience) | 454 | Python | PaddleScience is SDK and library for developing AI-driven scientific computing applications based on PaddlePaddle. | cn-crop-model |
 | [TastSong/GameProgrammerStudyNotes](https://github.com/TastSong/GameProgrammerStudyNotes) | 453 | Python | 面向游戏程序员的可验证、可检索、可被 AI 使用的知识库 | cn-crop-model |
 | [zezhishao/DailyArXiv](https://github.com/zezhishao/DailyArXiv) | 452 | Python | Daily ArXiv Papers. | crop-phenology |
@@ -336,11 +391,15 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [chengyi-ai/cy-carousel-skill](https://github.com/chengyi-ai/cy-carousel-skill) | 449 | Python | 图文轮播 Skill（cy-carousel）：给一个选题，查证、找素材、排版、检查、打包，交付封面＋10 页 | cn-crop-model |
 | [weizhanzhan/vue3-ts-template-h5](https://github.com/weizhanzhan/vue3-ts-template-h5) | 448 | TypeScript | 🍰🤡 Vue3.0 +  Typescript + Sass + Vant 移动端 ,附属微信朋友圈demo 。访问weizhan.site | cn-crop-model |
 | [zc911/MatrixSlow](https://github.com/zc911/MatrixSlow) | 446 | TypeScript | A simple deep learning framework in pure python for purpose of learning in DL | cn-crop-model |
+| [zhaoyun0071/Disco-Stable-Diffusion-Win-GUI](https://github.com/zhaoyun0071/Disco-Stable-Diffusion-Win-GUI) | 446 | Python | 只要是Windows系统，3G以上显存的英伟达显卡，下载解压就能直接用，什么环境都不用配置 | cn-crop-model |
 | [miemie2013/Keras-YOLOv4](https://github.com/miemie2013/Keras-YOLOv4) | 445 | Python | yolov4 42.0% mAP.ppyolo 45.1% mAP. | cn-crop-model |
+| [xiaodingding/iotfast](https://github.com/xiaodingding/iotfast) | 445 | Go | 物联网管理平台 | cn-crop-model |
+| [bbbestb/bestcnvpn](https://github.com/bbbestb/bestcnvpn) | 443 |  | 【国内梯子排行】最好用的VPN梯子推荐与科学上网测评 -梯子、科学上网、翻墙、机场、v2ray、trojan、shadowsock | cn-crop-model |
 | [liuyubing233/zhihu-custom](https://github.com/liuyubing233/zhihu-custom) | 443 | TypeScript | 知乎修改器，目前适用于Tampermonkey，主要功能：知乎高性能模式；页面模块自定义隐藏；列表及回答内容过滤；浏览内容历史记录；推荐页内容缓存；列表种类和关键词强过滤，自动调用「不感兴趣」接口；屏蔽用户回答；回答视频下载；回答内容按照点 | cn-crop-model |
 | [Sallyn0225/eidolon-sc](https://github.com/Sallyn0225/eidolon-sc) | 443 | Python | 和《偶像大师 闪耀色彩》偶像实时语音/文字对话的 AI 分身：日语原声 + 中文字幕、回忆原作剧情、跨角色共享记忆；支持 Google/GitHub 登录与自带密钥，Docker Compose 一键部署（参考 LAPLACE Eidolo | cn-crop-model |
 | [wlgys8/GPUDrivenTerrainLearn](https://github.com/wlgys8/GPUDrivenTerrainLearn) | 442 | C# | A Unity Project used for Learning GPU Driven Terrain Render | cn-crop-model |
 | [jhhuang96/ConvLSTM-PyTorch](https://github.com/jhhuang96/ConvLSTM-PyTorch) | 440 | Python | ConvLSTM/ConvGRU (Encoder-Decoder) with PyTorch on Moving-MNIST | mdl-lpy |
+| [birdhan/SecurityTools](https://github.com/birdhan/SecurityTools) | 437 |  | 渗透测试工具包 &#124; 开源安全测试工具 &#124; 网络安全工具 | cn-crop-model |
 | [JY0284/zizhitongjian](https://github.com/JY0284/zizhitongjian) | 434 | Python | 资治通鉴，文言/白话文对照文本。前五卷交互探索：https://jy0284.github.io/zizhitongjian/explore/ 文白对照阅读：https://jy0284.github.io/zizhitongjian/ | cn-crop-model |
 | [Kianzzz/xilo-opus-video](https://github.com/Kianzzz/xilo-opus-video) | 430 | Python | 用 Claude Opus 5.5 写代码做视频：先给三个方案和预览，确认后逐帧渲染成片 &#124; Canvas / WebGL / Three.js / Remotion / HyperFrames &#124; Claude Code Skill | cn-crop-model |
 | [vis-three/viseek](https://github.com/vis-three/viseek) | 429 |  | 快速构建实时可交互的在线web3D场景工具软件。 | cn-crop-model |
@@ -358,6 +417,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [DonnYep/CosmosFramework](https://github.com/DonnYep/CosmosFramework) | 413 | C# | CosmosFramework is a medium-lightweight plug-in Unity development framework . Has a rich Unity method extensions and too | cn-crop-model |
 | [arthurdouillard/incremental_learning.pytorch](https://github.com/arthurdouillard/incremental_learning.pytorch) | 411 | Python | A collection of incremental learning paper implementations including PODNet (ECCV20) and Ghost (CVPR-W21). | mdl-lpy |
 | [sunwenzhe-git/atlas](https://github.com/sunwenzhe-git/atlas) | 409 | HTML | Project Harness: repository-level workflow & gate governance for AI-assisted coding (atlas-project-harness). | cn-crop-model |
+| [binghe001/BingheGuide](https://github.com/binghe001/BingheGuide) | 408 | Python | 🔥🔥🔥 📚 本代码库是作者冰河多年从事互联网大厂开发、架构的学习历程技术汇总，旨在为大家提供一个清晰详细的学习教程，侧重点更倾向编写AI、Agent、AI项目、Java和Go核心内容、底层原理、架构知识、渗透技术。如果本仓库能为您提供帮助， | cn-crop-model |
 | [ice-lab/build-scripts](https://github.com/ice-lab/build-scripts) | 406 | TypeScript | :octopus: 基于 Webpack 的插件化工程构建工具，支持快速建设一套开箱即用的工程方案。 | cn-crop-model |
 | [secnotes/fuzzing-tutorial](https://github.com/secnotes/fuzzing-tutorial) | 406 | Python | Curated list of classic fuzzing books, papers about fuzzing at information security top conferences over the years, comm | cn-crop-model |
 | [0voice/backend_video](https://github.com/0voice/backend_video) | 405 |  | 后端免费技术分享视频，包含Linux，RTSP RTMP, HLS, 流媒体, ffmpeg, WebRTC,golang,Nginx，ZeroMQ，MySQL，Redis，fastdfs，MongoDB，ZK，CDN，P2P，K8S，Do | cn-crop-model |
@@ -365,13 +425,17 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [lemomo-ai/lemo-wake](https://github.com/lemomo-ai/lemo-wake) | 402 | Python | Claude Code plugin: turn one still image into a ~5 s seamless looping animation (MP4, GIF, WebP, Live Photo). · 把一张图做成约 | cn-crop-model |
 | [WarrenWen666/AI-Software-Startups](https://github.com/WarrenWen666/AI-Software-Startups) | 400 |  | A Survey of AI startups | cn-crop-model |
 | [AdrianLuo-X/ConcordRTS](https://github.com/AdrianLuo-X/ConcordRTS) | 399 | C++ | C++20 RTS 引擎源码，支持 RA2/YR 规则与地图格式，不包含官方游戏素材。 | cn-crop-model |
+| [Housz/awesome-simulation](https://github.com/Housz/awesome-simulation) | 399 |  | Resources for Physics based simulation in Computer Graphics 图形学中物理模拟的资源整理 | cn-crop-model |
 | [webVueBlog/Leetcode](https://github.com/webVueBlog/Leetcode) | 397 | JavaScript | 🎲【每日更新 question & answers】一个 ☝️ 正经的前端学习，每天进步一点点！手写源码，api，算法；包含JavaScript / Vue / React /  TypeScript /HTML / CSS / Nodej | cn-crop-model |
 | [ZJUZBW/-Wotr-BD-](https://github.com/ZJUZBW/-Wotr-BD-) | 397 | HTML | 开拓者-正义之怒的剧情队友和动物伙伴的Build收集。虽说是收集，但是其实都是自己写的，只是有部分参考QQ群和贴吧的BD思路。 | cn-crop-model |
+| [dashiell-zhang/NetEngine](https://github.com/dashiell-zhang/NetEngine) | 391 | C# | 基于 .Net 框架搭建的一个基础项目结构 | cn-crop-model |
 | [masonmosen/muse-video-prompt-skill](https://github.com/masonmosen/muse-video-prompt-skill) | 386 | Python | Prompt engineering workflow skill for Muse built-in video generation (Muse Video): six-part prompt templates → generatio | cn-crop-model |
 | [DongZhouGu/MathModel-Pretrain](https://github.com/DongZhouGu/MathModel-Pretrain) | 385 | Jupyter Notebook | 研究生数学建模，华为杯数学建模，2021D题（数模之星），乳腺癌，机器学习，数据分析 | cn-crop-model |
+| [robGoods/sams](https://github.com/robGoods/sams) | 383 | Go | 山姆抢购 | cn-crop-model |
 | [kesixin/dati](https://github.com/kesixin/dati) | 382 | JavaScript | 开源的答题小程序，考试小程序，答题，考试，刷题，活动答题，JAVA(springboot)和PHP版本，管理后台使用vue.js，PC端使用vue.js，小程序端使用uniapp开发 | cn-crop-model |
 | [hiboys/ExploreFinance](https://github.com/hiboys/ExploreFinance) | 380 | MDX | 金融知识学习整理，知识来源包括行业书籍、财新周刊、前沿论文、法律法规等 | cn-crop-model |
 | [binghe001/technology-binghe](https://github.com/binghe001/technology-binghe) | 377 |  | 主要收录【冰河技术】微信公众号文章，作者为冰河，《深入理解高并发编程：核心原理与案例实战》、《深入理解高并发编程：JDK核心技术》、《深入理解分布式事务：原理与实战》、《海量数据处理与大数据技术实战》、《MySQL技术大全：开发、优化与运维 | cn-crop-model |
+| [mineadmin/MineAdmin-Vue](https://github.com/mineadmin/MineAdmin-Vue) | 377 | Vue | MineAdmin Vue 是一个开源免费专门适配于 MineAdmin 后台权限管理系统的前端中后台模板，使用了 vue3, vite8, typescript 等主流开发技术。 | cn-crop-model |
 | [kumopult/blender_BoneAnimCopy](https://github.com/kumopult/blender_BoneAnimCopy) | 374 | Python | 用于在blender中桥接骨骼动画的插件 | cn-crop-model |
 | [libigl/libigl-python-bindings](https://github.com/libigl/libigl-python-bindings) | 373 | C++ | libigl python bindings | mdl-lpy |
 | [redragon1985/redragon-erp](https://github.com/redragon1985/redragon-erp) | 372 | Java | Redragon ERP aims to provide a free, open source, business-satisfied, flexible and stable ERP management system for smal | cn-crop-model |
@@ -411,13 +475,16 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Chocolate1999/hexo-blog-lionkk](https://github.com/Chocolate1999/hexo-blog-lionkk) | 332 | HTML | :zap:魔改自butterfly :butterfly:主题，提供完整详细的文档，同时为了回馈开源，这不是生成后的网页文件，是您可以直接使用的源码，您只需要把博客相关信息换成您自己的就可以部署了，对于新手或者不懂编程的小伙伴来说，简直是福 | cn-crop-model |
 | [YunYouJun/advjs](https://github.com/YunYouJun/advjs) | 332 | TypeScript | 🎮 ADV.JS Web AVG Engine 面向未来与前端的文字冒险游戏引擎（WIP） | cn-crop-model |
 | [emacs-lsp/lsp-pyright](https://github.com/emacs-lsp/lsp-pyright) | 330 | Emacs Lisp | lsp-mode :heart: pyright | mdl-lpy |
+| [bbbestb/tizi](https://github.com/bbbestb/tizi) | 329 | JavaScript | 梯子 梯子推荐 电脑PC梯子 国内翻墙梯子 欧美日代理梯子 🍏 🍎  🍌 🍉 🍇 🍓 🍈 🍒 | cn-crop-model |
 | [lilishop/lilishop-uniapp](https://github.com/lilishop/lilishop-uniapp) | 329 | Vue | Uniapp小程序商城源码 / H5 App 微信小程序商城前端 -Lilishop | cn-crop-model |
 | [plusls/MasaGadget](https://github.com/plusls/MasaGadget) | 329 | Java | Masa Gadget | cn-crop-model |
 | [zjunlp/OpenUE](https://github.com/zjunlp/OpenUE) | 328 | Python | &#91;EMNLP 2020&#93; OpenUE: An Open Toolkit of Universal Extraction from Text | cn-crop-model |
 | [madebyzan/vue-h5-template](https://github.com/madebyzan/vue-h5-template) | 324 | JavaScript |  | cn-crop-model |
 | [Work-Fisher/ComfyUI-Fisher-Pose](https://github.com/Work-Fisher/ComfyUI-Fisher-Pose) | 323 | JavaScript | ComfyUI 姿势与机位编辑器 for Qwen Image 2.1：VNCCS 真人人偶 + OpenPose 一键摆姿（内置 209 骨架）+ 自由视角多人机位 &#124; Pose & camera studio with VNCCS Po | cn-crop-model |
+| [yangjianxin1/ClipCap-Chinese](https://github.com/yangjianxin1/ClipCap-Chinese) | 323 | Python | 基于ClipCap的看图说话Image Caption模型 | cn-crop-model |
 | [a312863063/Video-Auto-Wipe](https://github.com/a312863063/Video-Auto-Wipe) | 322 | Python | Erase specific content from the video that you don't wanna see | cn-crop-model |
 | [Roylyl/WinPlay](https://github.com/Roylyl/WinPlay) | 322 | JavaScript | WinPlay是一款开源Windows无线CarPlay接收软件，支持本机热点与局域网连接，让你在电脑上显示和操作iPhone的CarPlay界面。 | cn-crop-model |
+| [RotaNova/asmoboot](https://github.com/RotaNova/asmoboot) | 321 | Java | Java低代码快速开发框架，含轻量级数据中台、轻量级物联网平台、基于ZLmediakit的流媒体平台等。基于该框架开发的智慧安防平台项目：https://github.com/RotaNova/isc | cn-crop-model |
 | [T7moris/GPT-Niang](https://github.com/T7moris/GPT-Niang) | 319 | PowerShell | GPT娘额度挂件：Windows / macOS 白发龙娘桌面挂件，自动识别 Free、Go、Plus、Pro 等套餐，按实际额度窗口显示，支持单行居中、语录、按压反馈、拖动缩放和主窗口跟随。 | cn-crop-model |
 | [Akun-python/autumn-recruitment](https://github.com/Akun-python/autumn-recruitment) | 317 | Jupyter Notebook | Autumn-Recruit Algo Notes(秋招算法学习仓库)，面向大模型时代的算法、工程与AI学习共建仓库。从数学基础、数据结构，到机器学习、深度学习、LLM、Agent、AI-Infra、语音与数据科学，通过「理解→推导→手写 | cn-crop-model |
 | [woniu201/interview-reference](https://github.com/woniu201/interview-reference) | 317 |  | 2021年最新总结，腾讯、阿里、美团、百度、字节跳动、京东等技术面试题，以及答案，专家出题人分析汇总。 | cn-crop-model |
@@ -425,11 +492,14 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Charmve/CppMaster](https://github.com/Charmve/CppMaster) | 316 | C++ | C++ Master Learning Roadmap, especially for AIoT and C++ advanced SWE | cn-crop-model |
 | [734839030/seezoon-stack](https://github.com/734839030/seezoon-stack) | 315 | Java | 一款基于当前最前沿的前端（Vue3 + Vite + Antdv）和后台（Spring boot）实现的低代码开发平台。 | cn-crop-model |
 | [percent4/spo_extract_platform](https://github.com/percent4/spo_extract_platform) | 315 | Python | 本项目是利用深度学习技术来构建知识图谱方向上的一次尝试，作为开放领域的关系抽取，算是笔者的一次创新，目前在这方面的文章和项目都很少。 | cn-crop-model |
+| [isquicha/exercicios-logica-python](https://github.com/isquicha/exercicios-logica-python) | 314 | Python | Resolução em Python dos exercícios de Lógica de Programação e Algoritmos da lista de exercícios da Wiki da Python Brasil | mdl-lpy |
+| [Codecademy/learn-python](https://github.com/Codecademy/learn-python) | 312 | Python | Codecademy &#124; Learn Python 3 | mdl-lpy |
 | [HangboQuan/wego](https://github.com/HangboQuan/wego) | 312 | Java | 校园社区论坛毕设项目，基于SpringBoot和Vue.js框架，类似牛客网讨论区。技术栈：Spring Boot、Spring MVC、MyBatis、Redis、Quartz、WebSocket | cn-crop-model |
 | [CLAY-BIOS/Lenovo-ThinkPad-T450s-Hackintosh-OpenCore](https://github.com/CLAY-BIOS/Lenovo-ThinkPad-T450s-Hackintosh-OpenCore) | 310 | ASL | 此仓库可以让你在macos中使用ThinkPad T450s T450 X250 X1C3的所有功能(不包括指纹、VGA)，且99%接近于白苹果的完美黑苹果。 | cn-crop-model |
 | [Yif1999/TA-Learning](https://github.com/Yif1999/TA-Learning) | 310 | ASP.NET | Trying to be a Technical Artist. | cn-crop-model |
 | [microwind/design-patterns](https://github.com/microwind/design-patterns) | 309 | Java | 🚀 AI时代，人人都是系统设计师。本项目旨在研究设计模式、编程范式、设计原则与微服务架构等，通过C/Java/Go/JavaScript/Python等多种语言实现样例。帮助您深入理解问题本质，在复杂系统中做出合理的架构决策，驱动AI干活。 | cn-crop-model |
 | [LAGcomcom/zen-gate](https://github.com/LAGcomcom/zen-gate) | 308 | Go | 把 OpenCode Zen 免费模型装进你所有的 AI Agent —— Windows 托盘网关，OpenAI/Anthropic 兼容，自动适配 10+ Agent，限流自动切换 | cn-crop-model |
+| [pangao1990/PPX](https://github.com/pangao1990/PPX) | 307 | Python | 基于Python和JavaScript，一键生成macOS、Windows和Linux平台客户端应用程序 | cn-crop-model |
 | [txfly/CS](https://github.com/txfly/CS) | 305 |  |  | cn-crop-model |
 | [hac425xxx/heap-exploitation-in-real-world](https://github.com/hac425xxx/heap-exploitation-in-real-world) | 302 |  |  | cn-crop-model |
 | [bilibili/BRouter](https://github.com/bilibili/BRouter) | 301 | Kotlin |  | cn-crop-model |
@@ -443,13 +513,17 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [AppleReer/Anti-Disassembly-On-Arm64](https://github.com/AppleReer/Anti-Disassembly-On-Arm64) | 293 |  | User inline asm to anti-disassembly on arm64 | cn-crop-model |
 | [Suyixiu/robot_sim](https://github.com/Suyixiu/robot_sim) | 293 | C++ | A ROS based Open Source Simulation Environment for Robotics Beginners | cn-crop-model |
 | [aws/aws-lambda-python-runtime-interface-client](https://github.com/aws/aws-lambda-python-runtime-interface-client) | 292 | Python |  | mdl-lpy |
+| [YuetianW/HUST_EIC_Intro](https://github.com/YuetianW/HUST_EIC_Intro) | 292 | Python | :label: 华中科技大学电信学院-电信专业 的课程分享与攻略 | cn-crop-model |
 | [kumakichi/easy_rust_chs](https://github.com/kumakichi/easy_rust_chs) | 291 | Shell | https://github.com/Dhghomon/easy_rust 简体中文翻译 | cn-crop-model |
 | [Microqian2th/dsh-codex-effort-slider](https://github.com/Microqian2th/dsh-codex-effort-slider) | 291 | JavaScript | Codex 风格的推理等级滑条（DeepSeek Harness 插件）：可拖动连续滑条 + 高档位渐变星尘特效 | cn-crop-model |
 | [shuma12303/ip-optimizer](https://github.com/shuma12303/ip-optimizer) | 291 | Python | 数码解码 IP 优选器 —— Cloudflare IP 自动获取 / 三级测速 / 综合评分排名 / 稳定性复测（Windows 桌面版，免安装 exe 见 Releases） | cn-crop-model |
 | [thomas-yanxin/ColugoMum](https://github.com/thomas-yanxin/ColugoMum) | 291 | Python | 🍰🍎ColugoMum: Intelligent Retail Settlement Platform can accurately locate and identify each commodity, and can return a | cn-crop-model |
+| [supersymmetry-technologies/BBT-FinCUGE-Applications](https://github.com/supersymmetry-technologies/BBT-FinCUGE-Applications) | 288 | Python |  | cn-crop-model |
+| [fuxuemingzhu/DDIA-Reading-Notes](https://github.com/fuxuemingzhu/DDIA-Reading-Notes) | 287 |  | 《数据密集型应用系统设计》精华整理，字数为原书的 1/5 左右。图文并茂，适合阅读。 | cn-crop-model |
 | [hoilc/scoop-lemon](https://github.com/hoilc/scoop-lemon) | 287 | PowerShell | 🍋Yet Another Personal Bucket for Scoop | cn-crop-model |
 | [TianmingLi/early_retirement_extreme_cn](https://github.com/TianmingLi/early_retirement_extreme_cn) | 286 | HTML | Early Retirement Extreme 中文翻译 Renaissance & Liberty | cn-crop-model |
 | [JEen-wang/Adaptive-rag](https://github.com/JEen-wang/Adaptive-rag) | 284 | Python | 按问题复杂度自动分流的电商客服 RAG：简单问题直接回答；复杂问题经过多跳检索并自我纠错；查单、退改通过工具调用完成，且高风险写操作必须先经人工确认。基于 FastAPI 和 LangGraph，混合检索并附带引用，内置离线评测与 Prom | cn-crop-model |
+| [Wanxp/obsidian-douban](https://github.com/Wanxp/obsidian-douban) | 284 | JavaScript | an obsidian plugin that can pull data from douban to your markdown file | cn-crop-model |
 | [YixuanFranco/YourBoyfriend](https://github.com/YixuanFranco/YourBoyfriend) | 282 | Python | 帮你做个男朋友. | cn-crop-model |
 | [Al1ex/Red-Team](https://github.com/Al1ex/Red-Team) | 281 |  | Red-Team Attack Guid | cn-crop-model |
 | [foocker/deeplearningtheory](https://github.com/foocker/deeplearningtheory) | 279 |  |  | cn-crop-model |
@@ -462,23 +536,31 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [webfansplz/volute](https://github.com/webfansplz/volute) | 273 | JavaScript | Raspberry Pi + Nodejs = Speech Robot | cn-crop-model |
 | [xiaodou-official/xiaodou-market](https://github.com/xiaodou-official/xiaodou-market) | 273 |  | 小豆集市｜数字商品交易平台：发卡寄售、卡密平台、虚拟发卡、寄售网。24 小时发卡平台、卡密自动发货；虚拟商品寄售免费开店，买家免注册，支付宝、微信收款（支付宝内可选花呗/信用卡，微信内可选信用卡），持牌机构清算、次日中午前到账（含节假日）。 | cn-crop-model |
 | [fb029ed/yolov5_cpp_openvino](https://github.com/fb029ed/yolov5_cpp_openvino) | 272 | C++ | 用c++实现了yolov5使用openvino的部署 | cn-crop-model |
+| [Linxfeng/flow-eda](https://github.com/Linxfeng/flow-eda) | 272 | Java | 采用springboot+vue/react搭建的一个基于事件驱动的流式低代码编程应用程序，您可以在编辑器中采用拖拽的形式来实现业务编程工作，一键运行和停止，让开发工作变得更简单高效。 | cn-crop-model |
 | [nmwsharp/robust-laplacians-py](https://github.com/nmwsharp/robust-laplacians-py) | 272 | C++ | Build high-quality Laplace matrices on meshes and point clouds in Python. Implements &#91;Sharp & Crane SGP 2020&#93;. | mdl-lpy |
 | [QingniaoDawn/Antigravity-YiJianHanHua](https://github.com/QingniaoDawn/Antigravity-YiJianHanHua) | 270 | Python | Antigravity（Google Agentic IDE）Windows / macOS / Linux 三平台一键汉化：21030 翻译单元、内置插件面板也中文、原生右键菜单也中文、一键还原、双击即用，永久免费 | cn-crop-model |
 | [zoolapp/aime](https://github.com/zoolapp/aime) | 270 | Swift | 艾么输入法 · An open-source Chinese input method for macOS, built on RIME. Local first, optional AI. | cn-crop-model |
+| [d2l-ai/d2l-pytorch-slides](https://github.com/d2l-ai/d2l-pytorch-slides) | 269 | Jupyter Notebook | Automatically Generated Notebook Slides | mdl-lpy |
 | [YCC-Lover/research-starter-skills](https://github.com/YCC-Lover/research-starter-skills) | 267 | Python | 面向科研新手的 Codex 科研协作技能集：选题、文献检索与阅读、论文写作、自然润色、审稿返修和可编辑学术汇报。结合 Research-Starter-Kit 原创教程，用 1 个总入口与 6 个专业模块推进研究。 Research tra | cn-crop-model |
 | [wszqkzqk/pypvz](https://github.com/wszqkzqk/pypvz) | 265 | Python | 植物大战僵尸的开源Python实现 (An open-source python implementation of Plants vs. Zombies) | cn-crop-model |
+| [whx-prog/The-Seed-Link-Future](https://github.com/whx-prog/The-Seed-Link-Future) | 262 | C# | 基于Unity，硬件Quest2旨在帮助开发者快速构造VR游戏原型以及初学者快速入门。同时也是刀剑神域项目的功能原型模板。 | cn-crop-model |
 | [DoctorLai/Teaching-Kids-Programming](https://github.com/DoctorLai/Teaching-Kids-Programming) | 261 | Shell | Teaching Kids Programming / Teaching Wife Programming | cn-crop-model |
 | [liuhuanyong/PersonGraphDataSet](https://github.com/liuhuanyong/PersonGraphDataSet) | 261 |  | PersonGraphDataSet, nearly 10 thousand person2person relationship facts。 人物图谱数据集，近十万的人物关系图谱事实数据库，通过人物关系抽取算法抽取+人工整理得出，可用于 | cn-crop-model |
+| [jeecgboot/jeecgboot-vue2](https://github.com/jeecgboot/jeecgboot-vue2) | 260 | Java | JeecgBoot低代码平台—Vue2版本【停止更新】，前后端分离架构SpringBoot 2，SpringCloud，Ant Design&Vue2，Mybatis，Shiro，JWT。强大的代码生成器让前后端代码一键生成，无需写任何代码 | cn-crop-model |
+| [Threekiii/Awesome-Laws](https://github.com/Threekiii/Awesome-Laws) | 260 |  | 一个网络安全相关法律法规、安全政策、国家标准、行业标准知识库。A knowledge base of cybersecurity policies, laws, guidelines, and technical standards. | cn-crop-model |
 | [THU-MIG/torch-model-compression](https://github.com/THU-MIG/torch-model-compression) | 260 | Python | 针对pytorch模型的自动化模型结构分析和修改工具集，包含自动分析模型结构的模型压缩算法库 | cn-crop-model |
 | [Hanson0910/DL-Algorithm-Summary](https://github.com/Hanson0910/DL-Algorithm-Summary) | 259 |  | 深度学习总结，包含基础知识、目标检测、目标跟踪、目标分类，深度学习八股文，相关竞赛等 | cn-crop-model |
+| [owo12321/Yolov5_DeepSort_Traffic-counter](https://github.com/owo12321/Yolov5_DeepSort_Traffic-counter) | 259 | Python | 基于Yolov5_DeepSort的物体计数器，可以统计车流或人流量等 | cn-crop-model |
 | [newbee-ltd/newbee-mall-manage](https://github.com/newbee-ltd/newbee-mall-manage) | 258 | JavaScript | 新蜂商城后台管理系统 | cn-crop-model |
 | [Roylyl/MacPlay](https://github.com/Roylyl/MacPlay) | 258 | Rust | 让Mac通过USB或共用Wi-Fi接收iPhone CarPlay画面的原生macOS应用，支持分辨率与高帧率配置。 | cn-crop-model |
 | [52CV/ICCV-2021-Papers](https://github.com/52CV/ICCV-2021-Papers) | 257 |  |  | cn-crop-model |
+| [csLinZhang/CVBook](https://github.com/csLinZhang/CVBook) | 257 | C | 计算机视觉：原理算法与实践 | cn-crop-model |
 | [raymond-zhao/cat-mall](https://github.com/raymond-zhao/cat-mall) | 256 | JavaScript | 尚硅谷《谷粒商城》-开发笔记，另有学习文档笔记，期待大家的加入， | cn-crop-model |
 | [ICTMCG/fake-news-detection](https://github.com/ICTMCG/fake-news-detection) | 255 |  | This repo is a collection of AWESOME things about fake news detection, including papers, code, etc. | cn-crop-model |
 | [0voice/develop_skill_tree](https://github.com/0voice/develop_skill_tree) | 254 |  | 2021年最新整理，名企校招各大岗位的技能树，含技术细节，Java，C/C++，前端，运维，测试，运营岗位。持续更新中 | cn-crop-model |
 | [mfp0610/HUST-AIA-Courses-Resource](https://github.com/mfp0610/HUST-AIA-Courses-Resource) | 252 | CSS | &#91;Open-Source&#93; 华中科技大学人工智能与自动化学院课程资源 | cn-crop-model |
 | [phoniex628/jd_maotai_seckill](https://github.com/phoniex628/jd_maotai_seckill) | 252 |  | 优化版本的京东茅台抢购神器 | cn-crop-model |
+| [eai2x/TimeSeriesMoonlightBox](https://github.com/eai2x/TimeSeriesMoonlightBox) | 249 | Jupyter Notebook | time series analysis models source code | cn-crop-model |
 | [fgyeason/algorithm-and-risk-management](https://github.com/fgyeason/algorithm-and-risk-management) | 249 | Jupyter Notebook | 风控、大数据、算法。 | cn-crop-model |
 | [wangjiezju1988/aichpoem](https://github.com/wangjiezju1988/aichpoem) | 249 |  | 手把手教你搭建人工智能AI写诗平台，从模型搭建到前后端开发到SEO优化推广 | cn-crop-model |
 | [not522/ac-library-python](https://github.com/not522/ac-library-python) | 247 | Python |  | mdl-lpy |
@@ -495,18 +577,26 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [YyAdnBug/kitty-tools](https://github.com/YyAdnBug/kitty-tools) | 239 | Swift | 纯原生 macOS 菜单栏效率工具：剪贴板历史、翻译（划词 / 截图翻译 / 大模型流式）、启动器、截图标注与长截图。Swift 6 + SwiftUI / AppKit，零第三方依赖，Apple 芯片，macOS 15+。 | cn-crop-model |
 | [alpha-miner/alpha-mind](https://github.com/alpha-miner/alpha-mind) | 238 | Jupyter Notebook | quantitative security portfolio analysis. The analysis pipeline including data storage abstraction, alpha calculation, M | cn-crop-model |
 | [louchi1984-coder/ow-bridge](https://github.com/louchi1984-coder/ow-bridge) | 237 | JavaScript | OW Bridge — 让 WorkBuddy 使用 OpenCode 免费模型。支持 macOS / Windows，自动发现模型、一键导入。 | cn-crop-model |
+| [pmocz/latticeboltzmann-python](https://github.com/pmocz/latticeboltzmann-python) | 237 | Python | Lattice Boltzmann fluid simulation | mdl-lpy |
 | [QuantEcon/lecture-python.notebooks](https://github.com/QuantEcon/lecture-python.notebooks) | 237 | Jupyter Notebook | Notebooks for https://python.quantecon.org | mdl-lpy |
 | [huangfeidian/mosaic_game](https://github.com/huangfeidian/mosaic_game) | 236 | C++ | game server for distributed space | cn-crop-model |
 | [LcodeCoder/CG-Claude](https://github.com/LcodeCoder/CG-Claude) | 236 | TypeScript | A software that disguises the operating system's information | cn-crop-model |
 | [JN-H/awesome-made-by-chinese](https://github.com/JN-H/awesome-made-by-chinese) | 234 |  | A collection of amazing open source projects that were made and mainly contributed by Chinese developers.I call it the h | cn-crop-model |
+| [DangoRyn/UnityGameFramework_HybridCLR](https://github.com/DangoRyn/UnityGameFramework_HybridCLR) | 233 | C# | UnityGameFramework框架，目标整合HybridCLR和luban提供完整热更和配置表演示。 | cn-crop-model |
+| [fuzhengwei/book-small-spring](https://github.com/fuzhengwei/book-small-spring) | 233 | Java |  | cn-crop-model |
 | [huangfox/dpkb](https://github.com/huangfox/dpkb) | 233 |  | 大数据相关内容汇总，包括分布式存储引擎、分布式计算引擎、数仓建设等。关键词：Hadoop、HBase、ES、Kudu、Hive、Presto、Spark、Flink、Kylin、ClickHouse | cn-crop-model |
 | [SnowSky1/universal-imagegen-agent](https://github.com/SnowSky1/universal-imagegen-agent) | 233 | Python | 把 Codex imagegen 的工作流与提示词库带到任意智能体；支持 npm/pnpm 一键安装、配套 skill、独立 API 与 Qwen-Image 兼容网关。 | cn-crop-model |
 | [wuxue107/bookjs-eazy](https://github.com/wuxue107/bookjs-eazy) | 232 | JavaScript | web print / html to pdf so eazy ,HTML自动分页插件。用于生成PDF,前端WEB打印生成PDF或后端wkhtmltopdf、chrome headless生成 | cn-crop-model |
 | [Wscats/awesome-harmony](https://github.com/Wscats/awesome-harmony) | 231 | JavaScript | 收录来源于网上鸿蒙系统开发的相关资料 | cn-crop-model |
 | [wlmosv-png/wpaforge](https://github.com/wlmosv-png/wpaforge) | 230 | Java | 智能字典破解 WiFi：按 SSID 与线索现场生成候选、逐条真实关联验证；含 WPS PIN、局域网侦察、.cap/.hc22000 离线校验、信道诊断；收尾自动写回目标原网络配置并回读确认。需 Root。 &#124; Smart-diction | cn-crop-model |
+| [hlerenow/chameleon](https://github.com/hlerenow/chameleon) | 229 | TypeScript | React Web visual programming engine -- LowCode | cn-crop-model |
+| [xlvchao/spartacus](https://github.com/xlvchao/spartacus) | 229 | Java | Spartacus, born to freedom! | cn-crop-model |
 | [hlwgy/cnn_auto_correct](https://github.com/hlwgy/cnn_auto_correct) | 228 | Python | CNN基础识别-想为女儿批作业 | cn-crop-model |
 | [Napoleon-x/multi-logger-python-discord-token-logger-and-chrome-password-stealer-through-webhooks](https://github.com/Napoleon-x/multi-logger-python-discord-token-logger-and-chrome-password-stealer-through-webhooks) | 228 | Python | Logs System Info, IP/MAC Address and Discord Token, Chrome passwords and sends it to a discord webhook, no API key bullc | mdl-lpy |
+| [zhenhua-chen1/Postgraduate-Mathematical-Contest-in-Modelling2](https://github.com/zhenhua-chen1/Postgraduate-Mathematical-Contest-in-Modelling2) | 228 | Python | 华为杯研究生数学建模竞赛:历年来数据分析类代码(不定时更新，曾获一等奖) | cn-crop-model |
 | [chauby/V-REP-YouBot-Demo](https://github.com/chauby/V-REP-YouBot-Demo) | 227 | Python | YouBot Control demos on V-REP platform. | cn-crop-model |
+| [LinWin-Cloud/setool-master](https://github.com/LinWin-Cloud/setool-master) | 226 | CSS | SetoolMaster是一款让你入门即入狱的python3开发的进阶型社会工程学工具。包括了全球定位、Ngrok内网穿透、Seeker高精度定位、网页钓鱼、病毒攻击、恐吓勒索信、爬虫、网站克隆、物联网设备搜索等，同时拥有中文支持，内置大量 | cn-crop-model |
+| [gexiao/web3-intro-for-programmers](https://github.com/gexiao/web3-intro-for-programmers) | 225 |  | 工程师视角的 Web3 初探 | cn-crop-model |
 | [0voice/linux_environment_tools](https://github.com/0voice/linux_environment_tools) | 223 |  | 总结linux环境开发工具，包含linux，虚拟机，编译器，编辑器，测试工具，加密工具 | cn-crop-model |
 | [ainrichman/Peppa-Facial-Landmark-PyTorch](https://github.com/ainrichman/Peppa-Facial-Landmark-PyTorch) | 223 | Python | Facial Landmark Detection based on PyTorch | mdl-lpy |
 | [17MKH/Mkh](https://github.com/17MKH/Mkh) | 222 | C# | 基于.Net 6+Vue3开发的业务模块化快速开发框架 | cn-crop-model |
@@ -520,25 +610,32 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [km1994/RS_paper_study](https://github.com/km1994/RS_paper_study) | 216 | Python | 推荐系统学习笔记 | cn-crop-model |
 | [vseasky/riscv-k210](https://github.com/vseasky/riscv-k210) | 216 | C | K210  PCB YOLO | cn-crop-model |
 | [ZongxianLee/MMD_Loss.Pytorch](https://github.com/ZongxianLee/MMD_Loss.Pytorch) | 216 | Python | A pytorch implementation of Maximum Mean Discrepancies(MMD) loss | mdl-lpy |
+| [GuoguoDad/jd_mall](https://github.com/GuoguoDad/jd_mall) | 215 | Kotlin | 🔥🔥高仿某东商城App，具有完整的结构，代码整洁规范，结构清晰，集成Flutter模块，具备React-Native热更功能... 同款Flutter版本（ https://github.com/GuoguoDad/jd_mall_flut | cn-crop-model |
 | [lilishop/lilishop-ui](https://github.com/lilishop/lilishop-ui) | 215 | JavaScript | Vue商城系统前端 / Java开源商城管理端与商家端源码-Lilishop | cn-crop-model |
 | [huaize2020/awesome-frontend](https://github.com/huaize2020/awesome-frontend) | 214 |  | 前端开发资源大全中文版。An awesome front end develop packages and resources | cn-crop-model |
 | [peiss/ant-learn-python](https://github.com/peiss/ant-learn-python) | 213 |  | 蚂蚁学Python，微信公众号的代码仓库 | mdl-lpy |
 | [zhaoolee/WordPressXMLRPCTools](https://github.com/zhaoolee/WordPressXMLRPCTools) | 213 | Python | 用Hexo的方式管理WordPress(使用Github Actions自动更新文章到WordPress) | cn-crop-model |
 | [Jason-chen-coder/Mxgraph-EasyFlowEditor](https://github.com/Jason-chen-coder/Mxgraph-EasyFlowEditor) | 212 | Vue | 基于mxGraph和Vue2.0 设计的流程图编辑器（A flowchart editor designed with mxGraph and Vue 2.0） | cn-crop-model |
 | [momasiku/dsh-pilot](https://github.com/momasiku/dsh-pilot) | 212 | JavaScript | DeepSeek Harness 的桌面自动化：给整台 Windows 机器装上眼睛和手。可以做人能做的任何事，包括且不仅限于CAD，WPS，浏览器操作，发微信。安全，快速，可靠，聪明，人性化。 | cn-crop-model |
+| [qiwenshare/qiwen-file](https://github.com/qiwenshare/qiwen-file) | 212 | Java | 【奇文网盘】基于Spring Boot 2 + VUE CLI@3框架开发的分布式文件管理系统--后台 | cn-crop-model |
 | [tumuyan/Tree-Style-History](https://github.com/tumuyan/Tree-Style-History) | 212 | JavaScript | Not only show browser history in tree style. 不止用树状形式展示浏览器历史  (For Edge / Chromium / Chrome) | cn-crop-model |
 | [Zhou-Yujing114514/deepseek-harness-linux](https://github.com/Zhou-Yujing114514/deepseek-harness-linux) | 212 | TypeScript | First-class Linux packaging for DeepSeek Harness desktop — AppImage, .deb, .tar.gz for x64/arm64, built by native CI. | cn-crop-model |
 | [xiaoqinxing/ImageTools](https://github.com/xiaoqinxing/ImageTools) | 210 | Python | 这是一款图像相关的工具软件，扩展性好。目前集成有镜头计算器、抖动测试工具、看图工具、RAW图编辑（ISP算法的实现）、PQtools直接生成代码、多视频对比等功能。可以方便的进行后期算法的验证 | cn-crop-model |
+| [jaxxchen003/muse-use-cases](https://github.com/jaxxchen003/muse-use-cases) | 209 |  | Meta 个人 AI 智能体 Muse 的真实高价值玩法合集。 收录标准：只收录 X（Twitter）上的真实用户分享，优先收录结果明确、有数字、可复制的案例。 | cn-crop-model |
 | [lobe/lobe-python](https://github.com/lobe/lobe-python) | 209 | Python | Python toolset for working with Lobe models | mdl-lpy |
 | [wzs28150/coolui-scroller](https://github.com/wzs28150/coolui-scroller) | 208 | HTML | 微信小程序下拉刷新上拉加载组件 | cn-crop-model |
+| [yiliyassh/authority-data](https://github.com/yiliyassh/authority-data) | 208 | Python | 官方权威数据：统计年签，统计公报，互联网行业报告，工信部数据，ICT报告等 Official authoritative data (Chinese) | cn-crop-model |
 | [it2025/saasbook](https://github.com/it2025/saasbook) | 207 | HTML | 以开源项目的形式收集全国SaaS产品 | cn-crop-model |
 | [CVUsers/Auto_maker](https://github.com/CVUsers/Auto_maker) | 206 | Python | 大家好，这是cv调包侠开源原创项目，您可以特别方便地通过我的auto-Maker实现目标检测数据集的实时生成，包括：实时数据采集、自动标注、转换、增强，并可以直接进行yolov3、yolov4、yolov5、eficientdet等，它可以 | cn-crop-model |
+| [NikoLuo1010/GeneDAO](https://github.com/NikoLuo1010/GeneDAO) | 206 |  |  | cn-crop-model |
 | [becauseofAI/lffd-pytorch](https://github.com/becauseofAI/lffd-pytorch) | 205 | Python | A light and fast one class detection framework for edge devices. We provide face detector, head detector, pedestrian det | mdl-lpy |
+| [crazyofapple/Reading_groups](https://github.com/crazyofapple/Reading_groups) | 205 |  | A paper & resource list of large language models, including course, paper, demo, figures | cn-crop-model |
 | [HRuiCcc/RuiC-motion-reel](https://github.com/HRuiCcc/RuiC-motion-reel) | 205 | Python | 一句话 brief 生成动态图形 / 动效宣传片 · Agent Skill。时长按 BPM×小节算（12–60 秒），默认 1920×1080；常规宣传片走 remotion/ 模板，特殊质感走自研引擎：2× 超采样矢量/文字、真 3D | cn-crop-model |
 | [iizyd/SourceHanSansCN-TTF-Min](https://github.com/iizyd/SourceHanSansCN-TTF-Min) | 205 | Shell | 【字体压缩】精简版 思源字体（思源宋体，思源黑体，阿里巴巴普惠体），有 ttf、otf 版本。内含原始字体文件及方法，可进行二次精简。字体精简-SourceHanSerifCN-Regular  字体压缩 | cn-crop-model |
 | [qiin2333/monkey-master](https://github.com/qiin2333/monkey-master) | 205 | JavaScript | A deno tool for buying hot GPUs in JD, such as RTX3080 rx6800, a thick-skinned orange! | cn-crop-model |
 | [Tang1705/Intelligent-Elderly-Care](https://github.com/Tang1705/Intelligent-Elderly-Care) | 205 | Python | 基于计算机视觉的智慧养老系统通过（模拟）多组摄像头实时拍摄到的画面，用计算机视觉技术实时分析老人的情感、是否有人摔倒、是否有人闯入禁止区域、老人是否有和义工互动、分析是否有陌生人出现并追踪陌生人。一旦上述事件发生，该事件会立即插入到数据库中 | cn-crop-model |
 | [buhuixiezuowendelihua/Anomaly-Detection](https://github.com/buhuixiezuowendelihua/Anomaly-Detection) | 204 | Jupyter Notebook | 异常值检测算法总结 | cn-crop-model |
+| [kody-black/SecKill](https://github.com/kody-black/SecKill) | 204 | Python | 一个超级好用的抢单软件（支持淘宝/京东） | cn-crop-model |
 | [46zhang/Note](https://github.com/46zhang/Note) | 203 | C++ | 📚 技术面试指南，记录着我面经过程所遇到的问题以及总结的知识点。面试的公司：腾讯、阿里巴巴、字节跳动、虎牙直播、CVTE。所包含的知识点：c/c++/python ，算法，操作系统，计算机网络，数据库 | cn-crop-model |
 | [JialiangFan/music_recommend](https://github.com/JialiangFan/music_recommend) | 203 | Python | 基于协同过滤的音乐推荐系统 | cn-crop-model |
 | [LarryE135/dsh-flash-presets](https://github.com/LarryE135/dsh-flash-presets) | 203 | JavaScript | 降低Deepseek v4.1flash的Token消耗/Raising Token efficiency without lossing performance(Works for v4.1flash) | cn-crop-model |
@@ -553,6 +650,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [gezhongran/DougSociety](https://github.com/gezhongran/DougSociety) | 199 | JavaScript | 道格学社官方仓库 | cn-crop-model |
 | [sunyd1006/ssp](https://github.com/sunyd1006/ssp) | 199 | Java | sssssssssssssssssss p find job!!! | cn-crop-model |
 | [OedoSoldier/Endfield-Poser](https://github.com/OedoSoldier/Endfield-Poser) | 198 | C++ |  | cn-crop-model |
+| [dante-is-shipping/CProxy](https://github.com/dante-is-shipping/CProxy) | 197 | C++ | 基于epoll实现的C++版内网穿透 | cn-crop-model |
 | [houxin0010/distinctive-ai-design](https://github.com/houxin0010/distinctive-ai-design) | 197 | Python | 中文 Codex skill：通过创意探索、独立截图评审与减法精修，建立有辨识度的界面设计。 | cn-crop-model |
 | [panyang/AINLP-Archive](https://github.com/panyang/AINLP-Archive) | 197 |  | Archive for AINLP History Article | cn-crop-model |
 | [qianguyihao/duku-list](https://github.com/qianguyihao/duku-list) | 197 |  | 读库 MOOK 的全部目录+内容简介（2006至2025）：方便检索，免得总是去豆瓣搜。 | cn-crop-model |
@@ -565,8 +663,10 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [sanyuered/WeChat-MiniProgram-AR-AI](https://github.com/sanyuered/WeChat-MiniProgram-AR-AI) | 194 | JavaScript | 微信小程序AI人脸检测和AR平面跟踪。项目特色是使用的微信官方API。包含AR试戴眼镜、AR测量尺子、AR玩具机器人等。 | cn-crop-model |
 | [TonyZ1Min/yolo-for-k210](https://github.com/TonyZ1Min/yolo-for-k210) | 194 | Python |  | cn-crop-model |
 | [KYRIE66nb/mobile-agent](https://github.com/KYRIE66nb/mobile-agent) | 193 | Kotlin | Android 端 AI 聊天 + 本地工具 Agent | cn-crop-model |
+| [PKM-er/Obsidian-Plug-and-Play](https://github.com/PKM-er/Obsidian-Plug-and-Play) | 193 | CSS | 一个简单的Obsidian 即开即用库，希望它能节省你调试的时间，更多关注笔记和知识本身。A simple Obsidian plug and play vault.Hopefully it will save you time debug | cn-crop-model |
 | [fanfansann/fanfan-deep-learning-note](https://github.com/fanfansann/fanfan-deep-learning-note) | 192 | Jupyter Notebook | 《繁凡的深度学习笔记》代码、PDF文件仓库 | cn-crop-model |
 | [KhoaDauTay/learn-python](https://github.com/KhoaDauTay/learn-python) | 192 | Python |  | mdl-lpy |
+| [Runc2333/dingdong-helper-node](https://github.com/Runc2333/dingdong-helper-node) | 191 | JavaScript | 叮咚买菜助手，使用iOS客户端原生API，支持高峰期下单、支持捡漏、支持多账号、支持webhook通知（需自行实现对端） | cn-crop-model |
 | [wangfupeng1988/what-is-fe](https://github.com/wangfupeng1988/what-is-fe) | 190 |  | Web 前端知识体系 | cn-crop-model |
 | [DahnJ/EO-jobs](https://github.com/DahnJ/EO-jobs) | 189 | Haskell | 🛰️ List of earth observation companies and job sites | soil-carbon-crop |
 | [GraduationGuide/GraduationGuide](https://github.com/GraduationGuide/GraduationGuide) | 189 |  | 计算机毕业设计指南，专注毕业设计七年，用心整理毕业设计编程及软件资源，内有海量源码更新，全网唯一所有项目提供在线演示站，并全部含有代码讲解视频，并定时分享免费源码，另外也会不间断更新毕业设计开题报告、论文写作、答辩PPT等相关撰写技巧，以及 | cn-crop-model |
@@ -577,16 +677,21 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [cbwang505/CVE-2020-1066-EXP](https://github.com/cbwang505/CVE-2020-1066-EXP) | 187 | C++ | CVE-2020-1066-EXP支持Windows 7和Windows Server 2008 R2操作系统 | cn-crop-model |
 | [kelvins-io/micro-mall-api](https://github.com/kelvins-io/micro-mall-api) | 187 | Go | 微商城，基于kelvins-io/kelvins，gRPC构建的微服务商城，包含用户，商品，购物车，订单，支付共计16个微服务并通过micro-mall-api聚合 | cn-crop-model |
 | [lestweforget/COVID-19-Timeline](https://github.com/lestweforget/COVID-19-Timeline) | 187 | Ruby | 请关注端点星案和张展。// 以社会学年鉴模式体例规范地统编自2019年末起武汉新冠肺炎疫情进展的时间线(2019年12月1日-2020年4月24日)。感谢志愿者的辛劳操作。A  sociology timeline (2019.12.1-2 | cn-crop-model |
+| [FuSiry/OpenSA](https://github.com/FuSiry/OpenSA) | 186 | Python | Aiming at the common training datsets split, spectrum preprocessing, wavelength select and calibration models algorithm | cn-crop-model |
 | [BadbotAI/BadGoods](https://github.com/BadbotAI/BadGoods) | 185 | Python | BadGoods · 机器特产：前端审查助手与实用 AI Skill | cn-crop-model |
+| [lframework/xingyun](https://github.com/lframework/xingyun) | 185 | Java | 星云ERP是基于SpringBoot框架的中小企业完全开源的ERP | cn-crop-model |
 | [richard1208/parallio](https://github.com/richard1208/parallio) | 185 | TypeScript | Open-source multi-model desktop group chat and Chrome extension | cn-crop-model |
 | [xiarimangguo/aLive2D](https://github.com/xiarimangguo/aLive2D) | 185 | JavaScript | aLive2D! 一个萌萌哒 Live2D API o(*≧▽≦)ツ 快来向web页面添加可爱的看板娘吧～ | cn-crop-model |
 | [Ramos-dev/graph4code](https://github.com/Ramos-dev/graph4code) | 184 | Java | 超硬核！使用图数据技术发现软件漏洞 | cn-crop-model |
 | [rnckp/awesome-ogd-switzerland](https://github.com/rnckp/awesome-ogd-switzerland) | 184 | Python | A manually curated list of Open Government Data portals, websites, APIs, tools and other related resources in Switzerlan | soil-carbon-crop |
 | [Hype-yolo/claude-motion-skill](https://github.com/Hype-yolo/claude-motion-skill) | 183 | JavaScript | Source-assisted animation Skill: 47 open-source cases, editable scenes and MP4 export. Public beta. | cn-crop-model |
+| [rayc2020/LessonPythonCode](https://github.com/rayc2020/LessonPythonCode) | 183 | Jupyter Notebook | LessonPythonCode | mdl-lpy |
 | [Tyler-Ou/tmall_springboot](https://github.com/Tyler-Ou/tmall_springboot) | 181 | Java | 淘宝天猫电商商城 SpringBoot 基于前后端分离+SpringBoot+BootStrap+Vue.js+JQuery+JPA+Redis+shiro+Elasticsearch | cn-crop-model |
 | [HanXinzi-AI/awesome-python-resources](https://github.com/HanXinzi-AI/awesome-python-resources) | 180 |  | a collection of awesome Python open-source libraries & tools. 热门实用的Python开源库和工具集合 | cn-crop-model |
 | [hello8817/jd-seckill-maotai](https://github.com/hello8817/jd-seckill-maotai) | 180 |  | 京东茅台抢购最新优化版本，京东秒杀，添加误差时间调整，优化了茅台抢购进程队列 | cn-crop-model |
+| [KT-Yeh/Genshin-Discord-Bot](https://github.com/KT-Yeh/Genshin-Discord-Bot) | 180 | Python | 原神小幫手：一個多功能的 原神 & 星穹鐵道 Discord Bot 機器人，包含：即時便箋、Hoyolab 每日自動簽到、角色展示櫃、深境螺旋紀錄、旅行者札記...等等 | cn-crop-model |
 | [abclq/home-dns-adblock](https://github.com/abclq/home-dns-adblock) | 179 | Python | 🏠 家庭 DNS 广告拦截（红果短剧 / 番茄小说等）—— 在家、出门（Tailscale）都能用。85 条精确规则 + 928 条上游社区规则，零误伤。Home DNS ad-blocker for Chinese apps. | cn-crop-model |
+| [DanDDXuanX/TRPG-Replay-Generator](https://github.com/DanDDXuanX/TRPG-Replay-Generator) | 179 | Python | 回声工坊：像编写文档一样简单地创作跑团replay视频 | cn-crop-model |
 | [mstxq17/SecurityArticleLogger](https://github.com/mstxq17/SecurityArticleLogger) | 179 |  | 分类和整理自己看过的所有文章，方便知识体系的建立和查漏补缺 | cn-crop-model |
 | [37MobileTeam/Easy-Signer](https://github.com/37MobileTeam/Easy-Signer) | 178 | C | iOS App 的 Mac 重签名工具 | cn-crop-model |
 | [dragonir/zelda-map](https://github.com/dragonir/zelda-map) | 178 | JavaScript | zelda-map 塞尔达：旷野之息地图 🗺 | cn-crop-model |
@@ -610,33 +715,43 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [qydysky/bili_danmu](https://github.com/qydysky/bili_danmu) | 169 | Go | Bilibili 直播、弹幕录制回放工具 go1.27+ | cn-crop-model |
 | [yingpingzhang/enterprise_blockchain_tutorial](https://github.com/yingpingzhang/enterprise_blockchain_tutorial) | 169 | JavaScript | 企业级区块链实战教程 | cn-crop-model |
 | [kelecn/OpenMV-autodrive](https://github.com/kelecn/OpenMV-autodrive) | 168 | C | 😉基于OpenMV的无人驾驶智能小车模拟系统 | cn-crop-model |
+| [mechsihao/FaissSearcher](https://github.com/mechsihao/FaissSearcher) | 168 | Python | a common faiss searcher | cn-crop-model |
 | [uzi-yyds-code/IOS-programmer-all-resources](https://github.com/uzi-yyds-code/IOS-programmer-all-resources) | 168 |  | 对市面上几乎所有和 iOS 开发相关的资源文档进行重新整理、融合和补充，更适合国内开发者。 | cn-crop-model |
 | [weekCodeing/WebFamily](https://github.com/weekCodeing/WebFamily) | 166 | JavaScript | 【每日学习打卡come on】一份涵盖大部分Web前端开发程序员所需要掌握的核心知识。前端技术博客仓库，Vue 源码解析，React 深度实践，TypeScript 进阶艺术，工程化，性能优化实践…… | cn-crop-model |
+| [WeitaoZhu/wi-fi_books](https://github.com/WeitaoZhu/wi-fi_books) | 166 |  | Wi-Fi 经典协议书籍 | cn-crop-model |
 | [2792273/programmer-makemoney](https://github.com/2792273/programmer-makemoney) | 165 |  | 一个程序猿赚钱平台，平台内包含平台内包含商城、社区团购、OA、ERP、SAAS、B2C、CMS、CPS、官网（门户店）、餐饮外卖、社交通讯、游戏、财务、直播、短视频、智能工具、配送跑腿、知识付费、视频授课等多种系统，其中包括微信小程序（支付 | cn-crop-model |
 | [S-aiueo32/lpips-pytorch](https://github.com/S-aiueo32/lpips-pytorch) | 165 | Python | A simple and useful implementation of LPIPS. | mdl-lpy |
 | [sharenjun/ARTEX-main](https://github.com/sharenjun/ARTEX-main) | 165 | Go | 可以提交issue和优化思路，会维护 | cn-crop-model |
+| [Starknet-ZH/Awesome-StarkNet-Chinese](https://github.com/Starknet-ZH/Awesome-StarkNet-Chinese) | 165 |  | StarkNet 中文版资源、开发工具、代码库、文章等聚合内容。方便开发者和学习者使用。 | cn-crop-model |
 | [yangsong158/chiner](https://github.com/yangsong158/chiner) | 165 | JavaScript | 中文：元数建模，一款丰富数据库生态，独立于具体数据库之外的，数据库关系模型设计平台。 | cn-crop-model |
 | [Bidvia/Python-100-Days](https://github.com/Bidvia/Python-100-Days) | 164 | Jupyter Notebook | python100天从新手到大师 | cn-crop-model |
+| [JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant](https://github.com/JinLingxi/MathCyclus---Lingxi-Question-Bank-Assistant) | 164 | Python | Config files for my GitHub profile.基于 Streamlit 和 LaTeX 的自动化高中数学题库管理与智能组卷系统。支持 OCR 识别、TikZ 实时渲染与自动归档。 | cn-crop-model |
 | [kaixindelele/Mujoco-Issues](https://github.com/kaixindelele/Mujoco-Issues) | 164 |  | 欢迎大家在issues中挂自己mujoco开发过程中遇到的问题，也欢迎大家去帮忙解决其他人的问题，互相学习互相进步。 | cn-crop-model |
 | [lxydiy/ESP32-Paperang-Emulator](https://github.com/lxydiy/ESP32-Paperang-Emulator) | 164 | C++ | Make a Paperang printer with ESP32 Arduino | cn-crop-model |
 | [NodeBE4/impact](https://github.com/NodeBE4/impact) | 164 | HTML | Github social impact projects | cn-crop-model |
+| [songjian/cnstats](https://github.com/songjian/cnstats) | 164 | Python | 获取中国国家统计局网站数据。 | cn-crop-model |
 | [xjli360/sealeap-ecommerce-skills](https://github.com/xjli360/sealeap-ecommerce-skills) | 164 | Python | 195 MIT-licensed Agent Skills for Shopify, Etsy, eBay, TikTok Shop, Walmart, Mercado Libre, OZON and Wayfair. Includes M | cn-crop-model |
 | [lmliheng/Adelie](https://github.com/lmliheng/Adelie) | 163 | TypeScript | A local-first multi-agent app development platform, built on PenguinHarness | cn-crop-model |
 | [luoguoxiong/office-agent](https://github.com/luoguoxiong/office-agent) | 163 | TypeScript | Tauri 2 + React desktop app: VSCode-style file tree, live Excel/Word/PPT preview (OfficeCLI), and AI chat editing of Off | cn-crop-model |
 | [tianma-if/yoma](https://github.com/tianma-if/yoma) | 163 | Java | 一个小而美的低代码全栈开发平台，一键生成后端api接口+前端页面代码+在线接口文档，节省50%的前后端开发的工作量。基于springboot +mybatis+spring security+vue 技术栈 | cn-crop-model |
+| [WolfChen1996/DesktopPet](https://github.com/WolfChen1996/DesktopPet) | 163 | Python | 我的梦想，是让每个人都可以轻松地制作属于自己的桌宠！ | cn-crop-model |
 | [Xie-Minghui/EntityRelationExtraction](https://github.com/Xie-Minghui/EntityRelationExtraction) | 163 | Python | 实体关系抽取pipline方式，使用了BiLSTM+CRF+BERT | cn-crop-model |
 | [xieyezi/sku-algorithm](https://github.com/xieyezi/sku-algorithm) | 163 | TypeScript | Product multi-variant selection - SKU algorithm | cn-crop-model |
 | [YunYouJun/el-bot](https://github.com/YunYouJun/el-bot) | 162 | TypeScript | 🤖 基于 Node.js，可配置、可自定义插件的 QQ 机器人框架。（Refactoring...） | cn-crop-model |
 | [jinmanji/jinmanji-app](https://github.com/jinmanji/jinmanji-app) | 161 | Kotlin | 禁漫姬 - 更好的 Android 禁漫客户端 | cn-crop-model |
+| [jerrylususu/bangumi-takeout-py](https://github.com/jerrylususu/bangumi-takeout-py) | 160 | Python | 从 Bangumi 导出自己的标注记录 | cn-crop-model |
+| [julxxy/chinaport-data-signature](https://github.com/julxxy/chinaport-data-signature) | 160 | Java | China E-Port Data Signature — Free, open-source solution for CEBXxxMessage & Customs 179 data signing. Plug-and-play: su | cn-crop-model |
 | [sublimelsp/LSP-pyright](https://github.com/sublimelsp/LSP-pyright) | 160 | Python | Python support for Sublime's LSP plugin provided through microsoft/pyright. | mdl-lpy |
 | [weike-zhang/architecture-canvas](https://github.com/weike-zhang/architecture-canvas) | 160 | Python | Chat with your documents to create and refine editable architecture diagrams. Local workspace, Excalidraw canvas, option | cn-crop-model |
 | [yzyyz1387/nonebot_plugin_admin](https://github.com/yzyyz1387/nonebot_plugin_admin) | 160 | Python | Nonebot2 群管插件，不仅仅是踢禁改 | cn-crop-model |
 | [zhangyuanes/postgraduate_material](https://github.com/zhangyuanes/postgraduate_material) | 160 |  | SCUT专硕考试内容 | cn-crop-model |
+| [ayuanlmo/lmo-data-visualization](https://github.com/ayuanlmo/lmo-data-visualization) | 159 | TypeScript | ✨lmo-DataVisualization，一款开源可视化数据制作工具。可以将各种轻量级业务数据转换为视频动画、使数据更形象、生动。 | cn-crop-model |
 | [Manavarya09/public-apis-live](https://github.com/Manavarya09/public-apis-live) | 159 | TypeScript | Every public API in one place — aggregated, deduped, and auto-checked for reachability. Refreshed daily. npm + Claude pl | soil-carbon-crop |
 | [univquant/ft](https://github.com/univquant/ft) | 159 | C++ |  | cn-crop-model |
 | [yaoxiaoyuan/mimix](https://github.com/yaoxiaoyuan/mimix) | 159 | Python | Mimix: A Text Generation Tool and Pretrained Chinese Models | cn-crop-model |
 | [Gaoyuan-0423/biomedical-paper-reader](https://github.com/Gaoyuan-0423/biomedical-paper-reader) | 157 | Python | 生物医学论文精读 Skill 与本地阅读 App：逐图解析、证据评估、研究设计借鉴，支持中文、英文及双语报告。 &#124; Biomedical paper-reading skill & local app: figure analysis, e | cn-crop-model |
 | [huanghanchi/Quant-AI-OR-Math-Statistics](https://github.com/huanghanchi/Quant-AI-OR-Math-Statistics) | 157 |  |  | cn-crop-model |
+| [wannanbigpig/gin-layout](https://github.com/wannanbigpig/gin-layout) | 157 | Go | Gin framework is used as the core of this project to build a template, based on this project can quickly complete busine | cn-crop-model |
 | [Blue-Mink/moo](https://github.com/Blue-Mink/moo) | 156 | Go | Moo — fnOS 第三方应用中心：三源同步 / 智能归类 / 安装更新 / 多渠道通知 / GitHub 加速 | cn-crop-model |
 | [Brooooooklyn/pinyin](https://github.com/Brooooooklyn/pinyin) | 156 | Rust | rust-pinyin binding for Node.js | cn-crop-model |
 | [JobInterviewGuide/interview_guide](https://github.com/JobInterviewGuide/interview_guide) | 156 |  | 字节内推小天使，专门为正在面试路上的你 准备的！ | cn-crop-model |
@@ -644,6 +759,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [xuesongbj/Rust-Notes](https://github.com/xuesongbj/Rust-Notes) | 156 | Rust | 🦀️  Rust学习笔记 📖 | cn-crop-model |
 | [asdbex1078/MySQL](https://github.com/asdbex1078/MySQL) | 153 |  | 从入门到删库跑路 | cn-crop-model |
 | [TiesdeKok/limperg_python](https://github.com/TiesdeKok/limperg_python) | 153 | Jupyter Notebook | Repository with material for the Limperg Python course by Ties de Kok. | mdl-lpy |
+| [diyigemt/arona](https://github.com/diyigemt/arona) | 152 | JavaScript | mirai-console的blue archive插件 | cn-crop-model |
 | [cscs181/CAI](https://github.com/cscs181/CAI) | 151 | Python | 🤖 又一个 QQ 协议支持库，使用 Python 编写 Yet Another Bot Framework for Tencent QQ Written in Python | cn-crop-model |
 | [DiamonWoo/Laosheng.top](https://github.com/DiamonWoo/Laosheng.top) | 151 | HTML | 老生常谈，节约您的搜寻时间。Laosheng.top 一带一路民间站，全球免费云媒体，五大洲的报纸、电视、通讯社；The Belt and Road Cloud Media。　外交国别速查表，央企股票全家福。高等院校三千所，国际组织四大类。 | cn-crop-model |
 | [feiyangqingyun/QWidgetExe](https://github.com/feiyangqingyun/QWidgetExe) | 151 | C++ | Qt编写的一些组件的可执行文件，包括对应的说明文档、运行截图等，项目都是商业级别，如有需要完整源码或者定制功能请联系购买，QQ：517216493 微信：feiyangqingyun   推荐加微信。公众号：Qt实战/Qt入门和进阶/Qt教 | cn-crop-model |
@@ -659,16 +775,22 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Potterli20/trojan-go-fork](https://github.com/Potterli20/trojan-go-fork) | 149 | Go | 社区trojan-go(欢迎各位给pr和修复bug) | cn-crop-model |
 | [CodeAllen999/Linux-C-CPP-Collection](https://github.com/CodeAllen999/Linux-C-CPP-Collection) | 148 |  | Linux/C/CPP开源项目 - 【高级嵌入式软件工程师自学之路】，编程学习+行业动态+资源分享+面试方法+岗位分析 | cn-crop-model |
 | [Kingbultsea/vite-analysis](https://github.com/Kingbultsea/vite-analysis) | 148 | Rust | 出最新版本的全部源码分析中...（换了m1芯片arm64架构的电脑，旧版本无法运行，如esbuild Chromium） | cn-crop-model |
+| [llq20133100095/DeskTopPet](https://github.com/llq20133100095/DeskTopPet) | 148 | Python | 桌面宠物 | cn-crop-model |
 | [plusls/oh-my-minecraft-client](https://github.com/plusls/oh-my-minecraft-client) | 148 | Java | oh-my-minecraft-client | cn-crop-model |
 | [cowbi/javaer-roadmap](https://github.com/cowbi/javaer-roadmap) | 147 |  | javaer技术图谱，提供图谱需要的工具和电子书，除技术之外，还提供了大量圈外读物，产品、运营、管理、营销、英语等 | cn-crop-model |
 | [DRL-CASIA/RMAI2020-Planning](https://github.com/DRL-CASIA/RMAI2020-Planning) | 147 | C++ |  | cn-crop-model |
+| [zixi-liu/Fraud-Detection-Papers](https://github.com/zixi-liu/Fraud-Detection-Papers) | 147 | Jupyter Notebook | Learning Fraud Detection from research papers and industry applications. | cn-crop-model |
 | [Albert-Zhan/php-decrypt](https://github.com/Albert-Zhan/php-decrypt) | 146 | PHP | PHP Decrypt是一个跨平台用来解密PHP源码的扩展 | cn-crop-model |
 | [jiangmin42/knowledge-download](https://github.com/jiangmin42/knowledge-download) | 146 |  | 知识付费资料整理，并且附带下载方法，包括写作、副业、公众号、电商、短视频、投资、引流、运营、社群、知乎、变现等资源。 | cn-crop-model |
+| [dunwu/waterdrop](https://github.com/dunwu/waterdrop) | 145 |  | 📚 钝悟的IT技术文档归档仓库 | cn-crop-model |
 | [intsmaze/flink-book](https://github.com/intsmaze/flink-book) | 144 | Java | 大数据，流计算，实时计算，Flink框架学习资料。畅销书籍《深入理解Flink核心设计与实践原理》 随书代码,书中讲解的Flink特性均有完整可运行的代码供读者运行和测试。整个工程共有【182个Java文件】，你要的Demo这里都有,相关特 | cn-crop-model |
 | [zwl568633995/AspNetCoreScaffolding](https://github.com/zwl568633995/AspNetCoreScaffolding) | 144 | C# | .NetCore基础框架，集成分布式中间件 | cn-crop-model |
+| [709343767/phoenix](https://github.com/709343767/phoenix) | 143 | Java | “phoenix”是一个灵活可配置的开源监控平台，主要用于监控应用程序、服务器、网络设备、docker、数据库、网络、tcp端口和http接口，在发现异常时实时推送告警信息，并且提供了可视化系统进行配置、管理、查看。 | cn-crop-model |
 | [enginJie/guoapp](https://github.com/enginJie/guoapp) | 143 |  | 红果鉴 / 真果鉴：Flutter + Go 多端短剧客户端，含 GitHub Actions 自动构建 Android / Windows / iOS | cn-crop-model |
 | [Leifzhang/AndroidStartup](https://github.com/Leifzhang/AndroidStartup) | 143 | Kotlin | 模块化启动框架 | cn-crop-model |
 | [lyx2099/Software-Testing](https://github.com/lyx2099/Software-Testing) | 143 |  | 软件测试经典面试、笔试题及答案整理，欢迎投稿补充 | cn-crop-model |
+| [qianguyihao/website-list](https://github.com/qianguyihao/website-list) | 143 |  | 最实用、最全面的在线网站清单，只收集精品网站。持续更新中 | cn-crop-model |
+| [TRT2022/MST-plus-plus-TensorRT](https://github.com/TRT2022/MST-plus-plus-TensorRT) | 143 | Python | :poodle: :poodle: :poodle: TensorRT 2022复赛方案： 首个基于Transformer的图像重建模型MST++的TensorRT模型推断优化 | cn-crop-model |
 | [jiangnanboy/movie_knowledge_graph_app](https://github.com/jiangnanboy/movie_knowledge_graph_app) | 142 | JavaScript | 电影知识图谱，主要包括实体识别、实体查询、关系查询以及智能问答等。movie knowledge graph(Entity identification, graph display, and intelligent question an | cn-crop-model |
 | [joeseesun/qiaomu-codex-imagegen](https://github.com/joeseesun/qiaomu-codex-imagegen) | 142 | JavaScript | 让任何 Agent 调用 Codex 内置生图（MCP + CLI + Skill），内置小红书、视频封面、Mondo 海报技巧 · Codex image generation for any agent | cn-crop-model |
 | [luolaihua/point-cloud-viewer](https://github.com/luolaihua/point-cloud-viewer) | 142 | C++ | A tool about 3D point cloud viewer with PCL | cn-crop-model |
@@ -679,6 +801,7 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [blanboom/awesome-technical-diy-cn](https://github.com/blanboom/awesome-technical-diy-cn) | 140 |  | DIY Projects/Tools/Books for Makers | cn-crop-model |
 | [maplexrain/unyra](https://github.com/maplexrain/unyra) | 140 | TypeScript | 归一 Unyra · 探索式学习：本地优先的 AI 学习辅助桌面应用（Electron + React） | cn-crop-model |
 | [Minghou-Lei/GPU-Skinning-Demo](https://github.com/Minghou-Lei/GPU-Skinning-Demo) | 140 | C# | GPU Skinning 与 GPU Instancing 的技术演示，unity版本为2019.4.21f1c1 | cn-crop-model |
+| [Dinosaur-MC/BestEnchSeq](https://github.com/Dinosaur-MC/BestEnchSeq) | 139 | C++ | 一个带有自定义功能且致力于计算最佳的铁砧附魔顺序的附魔计算器. | cn-crop-model |
 | [gonzalo-araoz/SV3DS-releases](https://github.com/gonzalo-araoz/SV3DS-releases) | 139 |  | Builds of SV3DS (unofficial Stardew Valley port for 3DS). No game files. | soil-carbon-crop |
 | [viewweiwu/amiya](https://github.com/viewweiwu/amiya) | 138 | TypeScript | 让 antd4 用起来更省心 | cn-crop-model |
 | [the-anylogic-company/AnyLogic-Pypeline](https://github.com/the-anylogic-company/AnyLogic-Pypeline) | 137 | HTML | A custom AnyLogic library for running Python inside an AnyLogic model (Java) | mdl-lpy |
@@ -707,9 +830,11 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [taoAIGC/AICompare](https://github.com/taoAIGC/AICompare) | 132 | JavaScript | one click to open multi AI sites ｜ 一键打开多个 AI 站点，查看 AI 结果 | cn-crop-model |
 | [jiangmin42/Coding-Interview-University](https://github.com/jiangmin42/Coding-Interview-University) | 131 |  | 一个国外大神，每天8~12个小时，自学了几个月后，加入了Google。随后他公开了他的学习主题清单。在做完这份清单上的每个目标后，他成为了Google的软件开发工程师! 这份清单包含了几乎所有的成为优秀工程师的知识。另外这里面还有他的经历“ | cn-crop-model |
 | [ABC12345anouys/EvoBot](https://github.com/ABC12345anouys/EvoBot) | 130 | Python | Agent + reusable skill library for LIBERO manipulation tasks (no RL / VLA / world model; no LLM calls at runtime) | cn-crop-model |
+| [DrFlower/Hana-SoftwareRenderer](https://github.com/DrFlower/Hana-SoftwareRenderer) | 130 | C++ | 基于C++实现的一个光栅化软渲染器 | cn-crop-model |
 | [oxomkbk/earth-migration](https://github.com/oxomkbk/earth-migration) | 130 | JavaScript | 基于 three.js r160 的电影级交互式 WebGL 体验：行星发动机、赤道转向阵列、太空电梯， 以及一部讲述地球离开太阳系的影片。 | cn-crop-model |
 | [tianyuan881214/free-programming-books-zh_CN](https://github.com/tianyuan881214/free-programming-books-zh_CN) | 130 |  | 免费的编程中文书籍索引，本书内容为网上内容 | cn-crop-model |
 | [chencodeX/triplet-loss-pytorch](https://github.com/chencodeX/triplet-loss-pytorch) | 129 | Python | A generic triplet data loader for image classification problems,and a triplet loss net demo. | mdl-lpy |
+| [fuzhaoyang/js-util-libs](https://github.com/fuzhaoyang/js-util-libs) | 129 | JavaScript | 这些是在工作中积累的一些常用的前端开源工具函数，需要读者根据自己的实际业务需求进行 install 安装,根据业务需求选用，涵盖率80%以上，欢迎留言交流和补充。^_^  另外，不要重复造轮子，把精力放在业务逻辑上！ | cn-crop-model |
 | [hululuzhu/chinese-ai-writing-share](https://github.com/hululuzhu/chinese-ai-writing-share) | 129 | Jupyter Notebook | 中文AI写作（写诗或写对联） | cn-crop-model |
 | [ObservingTheSea/ObservingTheSea.github.io](https://github.com/ObservingTheSea/ObservingTheSea.github.io) | 129 | Swift | 孩子的学习平台 - ChinaStudyFree 部署站 | cn-crop-model |
 | [virzs/Search-Next](https://github.com/virzs/Search-Next) | 129 | TypeScript | 一个简单的浏览器主页 / 新标签页，由React编写，支持本地账户切换，多引擎搜索，网址导航，更多功能正在开发 | cn-crop-model |
@@ -725,13 +850,19 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [geektimeshare/geektime_mp3](https://github.com/geektimeshare/geektime_mp3) | 126 |  | 极客时间  数据结构与算法之美 音频 mp3 | cn-crop-model |
 | [huaize2020/awesome-react](https://github.com/huaize2020/awesome-react) | 126 |  | React 资源大全中文版。An awesome React packages and resources | cn-crop-model |
 | [wlgys8/PBDClothLearn](https://github.com/wlgys8/PBDClothLearn) | 126 | C# | Cloth Simulation by Position Based Dynamics + Unity Job System | cn-crop-model |
+| [BallCoding/SecureComm](https://github.com/BallCoding/SecureComm) | 125 | Python | Config files for my GitHub profile. | cn-crop-model |
 | [CMMAi/ABAQUS_UMAT](https://github.com/CMMAi/ABAQUS_UMAT) | 125 | Fortran | This is a public repository for the book of Create your own material library using Abauqs UMAT | cn-crop-model |
 | [joeseesun/qiaomu-rss-dsh](https://github.com/joeseesun/qiaomu-rss-dsh) | 125 | JavaScript | 在 DeepSeek Harness 中阅读 RSS，与原生 AI 对话伴读文章 &#124; RSS reading with native AI companion for DeepSeek Harness | cn-crop-model |
+| [KieSun/web-infra](https://github.com/KieSun/web-infra) | 125 |  | 前端工程化系列 | cn-crop-model |
 | [lsl08/yiran](https://github.com/lsl08/yiran) | 125 |  | 在RuoYi项目基础上改造，通过多模块的方式整合其他经常被用到的功能模块，特别感谢RuoYi。 基于SpringBoot2.0的开发的系统 易读易懂、界面简洁美观。 具备支付系统通用的支付、对账、清算、账户管理、支付订单管理等功能；支持多商 | cn-crop-model |
+| [nekosilverfox/OpenGL](https://github.com/nekosilverfox/OpenGL) | 125 | C++ | 📽 基于 Qt & OpenGL 的计算机图形学实例 | cn-crop-model |
 | [silversparro/wav2letter.pytorch](https://github.com/silversparro/wav2letter.pytorch) | 125 | Python | A fully convolution-network for speech-to-text, built on pytorch. | mdl-lpy |
+| [Xiaoqi-Zhao-DLUT/PySegMetric_EvalToolkit](https://github.com/Xiaoqi-Zhao-DLUT/PySegMetric_EvalToolkit) | 125 | Python | PySegMetrics (PSM): A Python-based Simple yet Efficient Evaluation Toolbox for  Segmentation-like tasks | cn-crop-model |
 | [yihong0618/dalian-IT](https://github.com/yihong0618/dalian-IT) | 125 |  | 『大连互联网』大连基本没啥互联网 | cn-crop-model |
+| [Akegarasu/blivedm-go](https://github.com/Akegarasu/blivedm-go) | 124 | Go | go 版 b站/bilibili 直播/bili直播 弹幕库 - websocket协议 | cn-crop-model |
 | [liuhuanyong/CognitiveInference](https://github.com/liuhuanyong/CognitiveInference) | 124 |  | Cognitive Inference，认知推理、常识知识库、常识推理与常识推理评估的系统项目，以现有国内外已有的常识知识库为研究对象，从常识知识库资源建设和常识推理测试评估两个方面出发进行整理，并结合自己近几年来在逻辑性推理知识库的构建、 | cn-crop-model |
 | [maomao1996/daily-notes](https://github.com/maomao1996/daily-notes) | 124 | JavaScript | 不定期更新的日常笔记记录（零零散散啥都记系列） | cn-crop-model |
+| [sherlcok314159/ChineseMRC-Data](https://github.com/sherlcok314159/ChineseMRC-Data) | 124 |  | 收集了目前为止中文领域的MRC抽取式数据集 | cn-crop-model |
 | [wx-chevalier/K8s-Notes](https://github.com/wx-chevalier/K8s-Notes) | 124 | HTML | 深入浅出 K8s：概念与部署 工作载荷 服务负载 存储 权限 网络 生态扩展 | cn-crop-model |
 | [dotnetlowcode/HiSql](https://github.com/dotnetlowcode/HiSql) | 123 | C# | HiSql 新一代无实体ORM框架 为低代码而生的ORM框架 | cn-crop-model |
 | [extreme-assistant/Object-Tracking-Paper-Benchmark-Team](https://github.com/extreme-assistant/Object-Tracking-Paper-Benchmark-Team) | 123 |  | 2019-2020年目标跟踪资源全汇总（论文、模型代码、优秀实验室）极市团队整理 | cn-crop-model |
@@ -751,9 +882,12 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [real-zony/AliDDNSNet](https://github.com/real-zony/AliDDNSNet) | 120 | C# | 使用 C# 开发的开源 DDNS 工具，基于阿里云的 DNS API 接口。 | cn-crop-model |
 | [dingminhua/dsh-connect-qoder](https://github.com/dingminhua/dsh-connect-qoder) | 119 | TypeScript | Connect Qoder (Lingma CN / international) models to DeepSeek Harness through their PATs, with a multi-account pool, dail | cn-crop-model |
 | [doongz/notes](https://github.com/doongz/notes) | 119 | Markdown | 算法｜技能｜知识｜数学 | cn-crop-model |
+| [FutureForMe/Chinese_Medical_Natural_Language_Processing_Resources_and_Papers](https://github.com/FutureForMe/Chinese_Medical_Natural_Language_Processing_Resources_and_Papers) | 119 |  | 各大顶会医疗领域NLP论文与资源。NLP papers and resources in the medical field. | cn-crop-model |
 | [guzhou079-arch/deepseek-harness-android](https://github.com/guzhou079-arch/deepseek-harness-android) | 119 | JavaScript | 把 DeepSeek Harness 打包成能直接装的安卓 APK：不用 Termux、不用 root、不用配电脑，读屏/点按/虚拟屏/定时任务和整套技能都随包；它还能在手机上自己编译、打包、签名、发布。 Android APK for D | cn-crop-model |
 | [storyAura/Penna](https://github.com/storyAura/Penna) | 119 | Dart | Penna 羽毛笔 · Windows / Linux 桌面端的文生图提示词工作台 | cn-crop-model |
+| [shibing624/nerpy](https://github.com/shibing624/nerpy) | 118 | Python | 🌈  NERpy: Implementation of Named Entity Recognition using Python. 命名实体识别工具，支持BertSoftmax、BertSpan等模型，开箱即用。 | cn-crop-model |
 | [LevisonNN/LNDanmakuMaster](https://github.com/LevisonNN/LNDanmakuMaster) | 117 | Objective-C | A feature-rich danmaku component.弹幕组件。 | cn-crop-model |
+| [shuhongfan/GuliMall](https://github.com/shuhongfan/GuliMall) | 117 | JavaScript | gulimall（谷粒商城） 项目是一套电商项目，包括前台商城系统以及后台管理系统，基于 SpringCloud + SpringCloudAlibaba + MyBatis-Plus实现，采用 Docker 容器化部署。前台商城系统包括： | cn-crop-model |
 | [xc3qaq/WorkBuddy-Hub-Android](https://github.com/xc3qaq/WorkBuddy-Hub-Android) | 117 | Kotlin |  | cn-crop-model |
 | [chuspeeism/awesome-opus-5-5-videos](https://github.com/chuspeeism/awesome-opus-5-5-videos) | 116 |  | 分类收录 Claude Opus 5.5 视频案例，含 GitHub 内置播放器、作者与原帖链接。 | cn-crop-model |
 | [IvyYXX/relationship-agent](https://github.com/IvyYXX/relationship-agent) | 116 | Python |  | cn-crop-model |
@@ -761,13 +895,18 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [qq294716498/HongguoTV-Phone-TV-NoAds](https://github.com/qq294716498/HongguoTV-Phone-TV-NoAds) | 116 | Dart | 红果TV｜手机与 Android TV 通用的无广爽看体验版（非官方，源码开发快照） | cn-crop-model |
 | [tianma-if/awesome_product_design](https://github.com/tianma-if/awesome_product_design) | 116 |  | 🚀 现代产品经理与设计师的硬核武器库：系统化产品理论、前沿 AI 工作流、实战文档模板与工具箱，助你打造极致体验的产品。 | cn-crop-model |
 | [kujirashark/learingnote](https://github.com/kujirashark/learingnote) | 115 | JavaScript |  | cn-crop-model |
+| [peiss/ant-learn-python-concurrent](https://github.com/peiss/ant-learn-python-concurrent) | 115 | Python | Python并发编程专题 | mdl-lpy |
 | [QunShanHe/JLURoboVision](https://github.com/QunShanHe/JLURoboVision) | 115 | C | Standard Vision Software of TARS-GO Team, Jilin University on RoboMaster 2020 Robotic Competition | cn-crop-model |
 | [T8mars/Comfyui-Qwen-Image-2.1-MultiAngle-T8](https://github.com/T8mars/Comfyui-Qwen-Image-2.1-MultiAngle-T8) | 115 | JavaScript |  | cn-crop-model |
 | [hahahappyboy/GANForCartoon](https://github.com/hahahappyboy/GANForCartoon) | 114 | Python | 基于GAN的人像卡通化 | cn-crop-model |
+| [lemuria-wchen/imcs21-cblue](https://github.com/lemuria-wchen/imcs21-cblue) | 114 | Python | This is the repo of the medical dialogue dataset 'imcs21' in CBLUE@Tianchi | cn-crop-model |
 | [les1016/ai-digital-interview](https://github.com/les1016/ai-digital-interview) | 114 | Python | Chinese AI interview practice platform | cn-crop-model |
+| [rkneusel9/PracticalDeepLearningPython](https://github.com/rkneusel9/PracticalDeepLearningPython) | 114 | Python | Source code for the book "Practical Deep Learning: A Python-Based Introduction" (No Starch Press, 1st Edition) | mdl-lpy |
+| [Unsigned-Long/slam-tricks](https://github.com/Unsigned-Long/slam-tricks) | 114 | C++ | small, powerful and beautiful slam tricks with theory and practice | cn-crop-model |
 | [chenjin-cmd/xhs-account-teardown](https://github.com/chenjin-cmd/xhs-account-teardown) | 113 | Python | xhs-account-teardown | cn-crop-model |
 | [chuanjianghe1024-cmd/FluentControl](https://github.com/chuanjianghe1024-cmd/FluentControl) | 113 | C# | Windows 显示器控制与亮度调节工具，支持 DDC/CI 屏幕控制、多屏联动、对比度、输入源切换、系统音量和桌面组件。Windows monitor brightness control via DDC/CI, multi-monito | cn-crop-model |
 | [PlantSimulationLab/Helios](https://github.com/PlantSimulationLab/Helios) | 113 | C++ | Open-source 3D simulator of plants and their environment: functional-structural plant modeling (FSPM), dynamic plant mod | proc-evapotranspiration, proc-fspm |
+| [Violet24K/HowToUIUC](https://github.com/Violet24K/HowToUIUC) | 113 |  | Guide for surviving at UIUC (under development) | cn-crop-model |
 | [zhaoolee/jikemiji](https://github.com/zhaoolee/jikemiji) | 113 | JavaScript | 👌zhaoolee的Blog 《极客秘籍》 | cn-crop-model |
 | [gxfde/fde-workbench](https://github.com/gxfde/fde-workbench) | 112 | Python | Open-source FDE project workbench for research, AI opportunities, delivery and team collaboration. | cn-crop-model |
 | [rcdrones/UPSPACK_V3](https://github.com/rcdrones/UPSPACK_V3) | 112 | Python | this is UPSPACK_V3 repo , share code and manual | cn-crop-model |
@@ -775,10 +914,14 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [Zhao-666/CodeFPS](https://github.com/Zhao-666/CodeFPS) | 112 | C# | Use Unity3D engine to develop a FPS game that imition COD4 Traing Area. 使用Unity引擎实现的一款FPS游戏，实现《使命召唤4》训练靶场关卡 | cn-crop-model |
 | [cc8887/Godot-Locomotion](https://github.com/cc8887/Godot-Locomotion) | 111 | C# |  | cn-crop-model |
 | [HankLiy/guoapp](https://github.com/HankLiy/guoapp) | 111 | Dart | 红果鉴 / 真果鉴 Flutter多端短剧客户端，Android / Windows / iOS / Macos (GitHub Actions 构建) | cn-crop-model |
+| [haonanor/free-forever](https://github.com/haonanor/free-forever) | 111 |  | 【每日更新】收集永久免费的好产品，好服务，好应用，好API，好解决方案，翻墙 | cn-crop-model |
 | [hdgaadd/JavaSouth](https://github.com/hdgaadd/JavaSouth) | 111 |  | 一份《Java学习/进阶/面试指南》，助你通关面试、拿下Offer。⭐Star⭐支持开源文档完善下去 | cn-crop-model |
 | [HelloGitHub-Team/HelloDjango-REST-framework-tutorial](https://github.com/HelloGitHub-Team/HelloDjango-REST-framework-tutorial) | 111 | Python | 完全免费、开源的 HelloDjango 系列教程之 django REST framework | cn-crop-model |
 | [HEYD66/facet](https://github.com/HEYD66/facet) | 111 | JavaScript | 千面 Facet｜以用户隐私保护为核心、内置 AI 助手的开源多实例浏览器，支持独立会话、环境配置、代理管理和网页自动化。 | cn-crop-model |
+| [KimUyen/ConvLSTM-Pytorch](https://github.com/KimUyen/ConvLSTM-Pytorch) | 111 | Python | Implementation of ConvLSTM in pytorch applied for BCI (Brain Machine Interface) following paper: Convolutional LSTM Netw | mdl-lpy |
+| [nekosilverfox/Qt](https://github.com/nekosilverfox/Qt) | 111 | C++ | 【🔧更新中】关于 Qt 无比详细教程及案例实现。不仅涵盖了Qt基本控件的使用及讲解，还包含了大学和培训机构不会讲到的：插件设计及实现、基于 QTest 的静态动态、动态测试、CI/CD的使用等 | cn-crop-model |
 | [plusls/plusls-carpet-addition](https://github.com/plusls/plusls-carpet-addition) | 111 | Java | carpet addition for minecraft | cn-crop-model |
+| [Theta-Limited/OpenAthena-Legacy-Python](https://github.com/Theta-Limited/OpenAthena-Legacy-Python) | 111 | Python | OpenAthena allows common drones to spot precise geodetic locations | mdl-lpy |
 | [xdworks/naval](https://github.com/xdworks/naval) | 111 | Ruby |  | cn-crop-model |
 | [Aobanana-chan/Tiebanana](https://github.com/Aobanana-chan/Tiebanana) | 110 | Dart | 多平台Android/iOS/Windows的第三方百度贴吧客户端 | cn-crop-model |
 | [blanking003/cx-cocos](https://github.com/blanking003/cx-cocos) | 110 | JavaScript | App development framework based on cocos creator3.1.1 | cn-crop-model |
@@ -792,10 +935,12 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [BADBADBADBOY/DBnet-lite.pytorch](https://github.com/BADBADBADBOY/DBnet-lite.pytorch) | 108 | Python | A pytorch re-implementation of Real-time Scene Text Detection with Differentiable Binarization | mdl-lpy |
 | [jsdsg666/AutoWWTP-ASM-Demo](https://github.com/jsdsg666/AutoWWTP-ASM-Demo) | 108 | Python | LLM Agent for WWTP biotreatment on redefined ASM code library | cn-crop-model |
 | [onlyGuo/dnf-server-public](https://github.com/onlyGuo/dnf-server-public) | 108 | Java | dof后台 | cn-crop-model |
+| [FunnySaltyFish/ComposeDataSaver](https://github.com/FunnySaltyFish/ComposeDataSaver) | 107 | Kotlin | 在 Compose Multiplatform ( Android / JVM Desktop) 中优雅完成数据持久化 &#124; An elegant way to do data persistence in Compose Multiplat | cn-crop-model |
 | [FuSiry/Spectral-preprocessing-algorithm](https://github.com/FuSiry/Spectral-preprocessing-algorithm) | 107 | MATLAB | Common preprocessing such as sg, msc, SNV, first-order derivative, second-order derivative, etc. | cn-crop-model |
 | [xiaoguan521/guoapp](https://github.com/xiaoguan521/guoapp) | 107 | Dart |  | cn-crop-model |
 | [Deep-MI/LaPy](https://github.com/Deep-MI/LaPy) | 106 | Python | Toolbox for Differential Geometry on Triangle and Tetrahedra Meshes (FEM, Laplace, Poisson, Heat Flow ...) | mdl-lpy |
 | [RealCorebb/bbScope](https://github.com/RealCorebb/bbScope) | 106 |  | DIY 3D Digital Microscope | cn-crop-model |
+| [tobe-fe-dalao/3d-design](https://github.com/tobe-fe-dalao/3d-design) | 106 | Vue | 3DD  一个快速上手的3D模型调试工作台 | cn-crop-model |
 | [B1anYu/claude-telemetry-audit](https://github.com/B1anYu/claude-telemetry-audit) | 105 | Python |  | cn-crop-model |
 | [JohnLKkk/try3d](https://github.com/JohnLKkk/try3d) | 105 | JavaScript | Attempt on WebGL, refinement of rendering technology. | cn-crop-model |
 | [666888yjc/jiuyijian](https://github.com/666888yjc/jiuyijian) | 104 | TypeScript | 离线优先的就诊交接单 PWA：给家里人去门诊用（未经临床专业审核，不提供诊断或用药建议） | cn-crop-model |
@@ -805,22 +950,27 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [shuxidemosheng/dsh-todolist](https://github.com/shuxidemosheng/dsh-todolist) | 104 | JavaScript | DeepSeek Harness 任务清单插件：官方 todo_write 的增强 fork —— 优先级标签、完整清单渲染、可拖动的会话内浮动任务面板（位置记忆 / 双击复位 / 当前动作显示） | cn-crop-model |
 | [suconghou/u2web](https://github.com/suconghou/u2web) | 104 | Vue | stream youtube video with p2p | cn-crop-model |
 | [DataDog/datadog-lambda-python](https://github.com/DataDog/datadog-lambda-python) | 103 | Python | The Datadog AWS Lambda Layer for Python | mdl-lpy |
+| [happyfire/URasterizer](https://github.com/happyfire/URasterizer) | 103 | C# | URasterizer: A software rasterizer on top of Unity, accelerated by Job system & Compute Shader | cn-crop-model |
 | [johnson3d/titan3d](https://github.com/johnson3d/titan3d) | 103 | C++ | 一个通用3d游戏引擎 | cn-crop-model |
 | [kaifazhehcf/ics-park](https://github.com/kaifazhehcf/ics-park) | 103 | Java | 智慧园区管理系统：基于园区业务，深度挖掘流程与系统的关键结合点，发挥互联网的优势，系统主要实现园区的资产管理，企业服务及档案管理，园区的活动及商城的搭建。 | cn-crop-model |
+| [seuclkzsd/hsolve](https://github.com/seuclkzsd/hsolve) | 103 | C++ | hsolve：电磁仿真大规模非正定厄密特征值求解。Certified shift-invert eigensolver for large sparse Hermitian (indefinite, generalized) eigenpr | cn-crop-model |
 | [Staok/Awesome-K210](https://github.com/Staok/Awesome-K210) | 102 | Python | 收集关于K210的MaixPy开发和SDK IDE开发等的软硬件入门资料，帮助初学者快速了解、学习和使用K210 | cn-crop-model |
 | [xym-ee/control-theory](https://github.com/xym-ee/control-theory) | 102 | Python | 【笔记】学习工程中用到的控制理论以及相关的基础数学、机器人控制理论与机器人开发技术 | cn-crop-model |
 | [ZWY-research/Fusion-Research-Atlas](https://github.com/ZWY-research/Fusion-Research-Atlas) | 102 | TypeScript | An interactive, evidence-driven atlas of scientific questions, physical mechanisms, and research progress in fusion scie | cn-crop-model |
 | [122006/Zircon](https://github.com/122006/Zircon) | 101 | Java | 一款适用于java的语法插件，提供完备功能的『拓展方法、内插模板字符串、可选链、Elvis表达式』语法 | cn-crop-model |
 | [aehyok/blog](https://github.com/aehyok/blog) | 101 | TypeScript | 记录ChatGPT、AI 等,每天Coding工作中，生活中，读到，看到，听到的内容 | cn-crop-model |
+| [Bureaux-Tao/chip2020_relation_extraction](https://github.com/Bureaux-Tao/chip2020_relation_extraction) | 101 | Python | CHIP 2020 中文医学文本实体关系抽取 | cn-crop-model |
 | [Ericfengshi/FSAPMSDK](https://github.com/Ericfengshi/FSAPMSDK) | 101 | Objective-C | iOS APM (性能监控) - 数据采集实现调研。APM 监控，包含 系统信息、磁盘、CPU、内存、启动时间、FPS、卡顿、Crash、网络监控 等 | cn-crop-model |
 | [Ianzhyh/workbuddy-to-dsh](https://github.com/Ianzhyh/workbuddy-to-dsh) | 101 | JavaScript | 把本机 WorkBuddy 桌面端已登录的模型（DeepSeek / GLM / Kimi / MiniMax 等）变成本地的 OpenAI 与 Anthropic 兼容接口 —— Claude Code / opencode / Curs | cn-crop-model |
 | [JadeCong/Awesome-Robot-Learning](https://github.com/JadeCong/Awesome-Robot-Learning) | 101 |  | Awesome Lists about Robot Learning. | cn-crop-model |
 | [org-hejianhui/JavaStudy](https://github.com/org-hejianhui/JavaStudy) | 101 |  | 一角钱技术 All in One | cn-crop-model |
 | [yeyupiaoling/AudioClassification-PaddlePaddle](https://github.com/yeyupiaoling/AudioClassification-PaddlePaddle) | 101 | Python | 基于PaddlePaddle实现的音频分类，支持EcapaTdnn、PANNS、TDNN、Res2Net、ResNetSE等各种模型，还有多种预处理方法 | cn-crop-model |
 | [jacksplwxy/JavaScript-compiler](https://github.com/jacksplwxy/JavaScript-compiler) | 100 | TypeScript | 编程语言的本质：语言只是一串字符，我们认为它是什么，它就可以是什么 | cn-crop-model |
+| [liangkeshulizi/relativistic-ray-tracer](https://github.com/liangkeshulizi/relativistic-ray-tracer) | 100 | Python | An efficient relativistic ray tracer based on numpy. | cn-crop-model |
 | [threerocks/sweety-image-art-direction](https://github.com/threerocks/sweety-image-art-direction) | 100 |  | 图像美术指导：保留画风与主体，明确参考图用途，组织提示词并逐轮检查成图。Standalone, explicit-only AI art direction skill. | cn-crop-model |
 | [xbowen125-commits/Spatial_AI_NPC](https://github.com/xbowen125-commits/Spatial_AI_NPC) | 100 | Python | Multimodal embodied AI NPC system with spatial perception, voice, LLM agent, relationship memory, emotion, and Unity/VRM | cn-crop-model |
 | [xyycc11/luoxuan](https://github.com/xyycc11/luoxuan) | 100 | Python |  | cn-crop-model |
+| [Acgmart/Sekia_TechDemo](https://github.com/Acgmart/Sekia_TechDemo) | 99 | C# |  | cn-crop-model |
 | [AshenOneYe/WFHelper](https://github.com/AshenOneYe/WFHelper) | 99 | Python | 世界弹射物语护肝宝，24小时自动混铃铛共斗 | cn-crop-model |
 | [NyagekiFumenProject/OngekiFumenEditor](https://github.com/NyagekiFumenProject/OngekiFumenEditor) | 99 | C# | 音击谱面编辑器 | cn-crop-model |
 | [jenly1314/DrawBoard](https://github.com/jenly1314/DrawBoard) | 98 | Java | :art: DrawBoard 是一个自定义 View实现的画板；方便对图片进行编辑和各种涂鸦相关操作 | cn-crop-model |
@@ -837,174 +987,24 @@ Repositories found by discovery that nobody has classified yet. To list one, add
 | [hermosayhl/DeepUPE_pytorch](https://github.com/hermosayhl/DeepUPE_pytorch) | 96 | Python | unofficial inplementation of paper Underexposed Photo Enhancement using Deep Illumination Estimation(2019 CVPR) | cn-crop-model |
 | [JadeYui07/pikatang-pixel-art-skill](https://github.com/JadeYui07/pikatang-pixel-art-skill) | 96 | Python | A skill can generate Pikatang-inspired pixel art for characters, pets, rooms, and cozy game scenes. 该skill可以生成皮卡堂风格的像素插画 | cn-crop-model |
 | [KipSong/vite-chrome-extension](https://github.com/KipSong/vite-chrome-extension) | 96 | TypeScript | 又快又爽的开发 Chrome 扩展程序 | cn-crop-model |
+| [KyrieIrv11ng/Yolov5-driving-detection](https://github.com/KyrieIrv11ng/Yolov5-driving-detection) | 96 | Python | 疲劳检测-危险驾驶检测 | cn-crop-model |
 | [shuma12303/nebula-decode](https://github.com/shuma12303/nebula-decode) | 96 | JavaScript | Nebula-Decode — Cloudflare 单文件终端 | cn-crop-model |
 | [SilentLake-Tech-SkillHub/oh-my-ntu](https://github.com/SilentLake-Tech-SkillHub/oh-my-ntu) | 96 | Python | 给 AI 助手用的课程整理技能包：课件归档、中英对照 Notebook、复习笔记、速记卡、字幕整理、题库与模拟卷 | cn-crop-model |
 | [tanghaojie/Cesium-Workbench](https://github.com/tanghaojie/Cesium-Workbench) | 96 | TypeScript | AI 友好的开源三维地球工作台 &#124; Vue 3 + TypeScript + CesiumJS &#124; 3D Tiles、glTF、GeoJSON、空间工具与镜头输出。原 vue3-cesium-typescript-start-up-temp | cn-crop-model |
 | [zzbslayer/KokkoroBot-Multi-Platform](https://github.com/zzbslayer/KokkoroBot-Multi-Platform) | 96 | Python | 基于 HoshinoBot 的跨平台公主连结机器人，支持 discord, telegram, tomon等。A multi-platform bot for princess connect based on HoshinoBot, su | cn-crop-model |
 | [Andersen216/dsh-whale-girl-live2d](https://github.com/Andersen216/dsh-whale-girl-live2d) | 95 | JavaScript | 🐋 鲸鱼娘桌宠 · Whale Girl Live2D —— DSH（DeepSeek Harness）Web 界面里的 Live2D 桌宠：跟着 agent 的真实状态换表情与动作，点一下就能直接跟 agent 说话，右键是钱包。A Li | cn-crop-model |
 | [jeffzc24-cmyk/algorithm-practice-roadmap](https://github.com/jeffzc24-cmyk/algorithm-practice-roadmap) | 95 | HTML | 算法入门刷题规划：236 道题，覆盖 LeetCode、AtCoder、洛谷与 Codeforces；含章节题单、学习资料和离线交互网页。 | cn-crop-model |
+| [MalganisWu/red-bean-qing-tuan](https://github.com/MalganisWu/red-bean-qing-tuan) | 95 | TypeScript | 可嵌入的 TypeScript Agent Runtime —— model→tool 循环、checkpoint、interrupt 屏障，零生产依赖，可嵌进任何宿主。 | cn-crop-model |
 | [mySingleLive/shakeink-desktop](https://github.com/mySingleLive/shakeink-desktop) | 95 | TypeScript | 面向长篇小说的开源桌面 AI 创作工作台：人物、世界、剧情、伏笔与正文放进同一个创作空间 | cn-crop-model |
 | [phodal/water](https://github.com/phodal/water) | 95 |  | Water 是开源的下一代软件架构模式，专为云研发/云开发时代设计的软件架构。由实时开发环境 + 云编译、云转译、编程语言数据库等核心要素构建的新一代软件架构模式。 | cn-crop-model |
 | [sunshinehome/zidong](https://github.com/sunshinehome/zidong) | 95 |  |  | cn-crop-model |
+| [acl21/deep-active-learning-pytorch](https://github.com/acl21/deep-active-learning-pytorch) | 94 | Python | A PyTorch toolkit with 8 popular deep active learning query methods implemented. | mdl-lpy |
 | [An0nUD4Y/bloodhound-ldapx.py](https://github.com/An0nUD4Y/bloodhound-ldapx.py) | 94 | Python | Modified BloodHound.py CE ingestor for red team use. Obfuscates LDAP through ldapx, paces LDAP searches and host RPC, an | mdl-lpy |
+| [astonishqft/pnpm-monorepo-demo](https://github.com/astonishqft/pnpm-monorepo-demo) | 94 | JavaScript | pnpm + workspace + changeset 实现 monorepo | cn-crop-model |
 | [Aynamuk/MapleStoryAutoLevelUp-CN](https://github.com/Aynamuk/MapleStoryAutoLevelUp-CN) | 94 | Python | 冒险岛怀旧服（国服）自动练级工具 · 基于计算机视觉，免安装包解压即用（普通用户请看 README_用户版） | cn-crop-model |
 | [fangzhouxiaohai/seal-office](https://github.com/fangzhouxiaohai/seal-office) | 94 | TypeScript | 永久免费强大的AI办公软件，支持windows，macos，Android，IOS，鸿蒙平台，Web;已上架联想应用商店，微软应用商店，鸿蒙应用商店 | cn-crop-model |
 | [grant1499/smbms_java_web](https://github.com/grant1499/smbms_java_web) | 94 | Java | 基于Java web的超市管理系统，数据库课程设计 | cn-crop-model |
+| [mars-base/rime-input-method-guide](https://github.com/mars-base/rime-input-method-guide) | 94 |  | fcitx5 + Rime input method setup guide for Debian Linux | cn-crop-model |
 | [Modo0202/FintechRiskControlModeling](https://github.com/Modo0202/FintechRiskControlModeling) | 94 | Python | Python金融大数据风控建模实战：基于机器学习源代码 | cn-crop-model |
-| [resumejob/How-to-design-a-spike-system](https://github.com/resumejob/How-to-design-a-spike-system) | 94 |  | 如何设计一个秒杀系统 | cn-crop-model |
-| [coldsmelting/SamAI-AimBot](https://github.com/coldsmelting/SamAI-AimBot) | 93 | C++ | SamAI-AimBot — 基于 ONNX Runtime 的实时目标检测与辅助瞄准系统 | cn-crop-model |
-| [CosmosPsi/CosmosOS](https://github.com/CosmosPsi/CosmosOS) | 93 |  |  | cn-crop-model |
-| [csieflyman/multi-projects-architecture-with-Ktor](https://github.com/csieflyman/multi-projects-architecture-with-Ktor) | 93 | Kotlin | A Ktor real world example built on multi-projects architecture | cn-crop-model |
-| [Eronwu/Getting-Started-with-Bluetooth-Low-Energy-in-Chinese](https://github.com/Eronwu/Getting-Started-with-Bluetooth-Low-Energy-in-Chinese) | 93 |  | translate Book &lt;Getting Started with Bluetooth Low Energy&gt; in Chinese for Chinese study and research. | cn-crop-model |
-| [hiDaDeng/wordexpansion](https://github.com/hiDaDeng/wordexpansion) | 93 | Python | 使用SO_PMI互信息算法、词向量法快速构建不同领域(手机、汽车等)的专业情感词典 | cn-crop-model |
-| [mistnest/dsh-cuigengji-plugin](https://github.com/mistnest/dsh-cuigengji-plugin) | 93 | JavaScript | 催更姬：给大肥鱼一个小说工作台。写正文、理设定、画情节，和 AI 一起讨论、续写与改稿。 | cn-crop-model |
-| [ThreeSR/LeetCode](https://github.com/ThreeSR/LeetCode) | 93 | C++ | Zero LeetCode a day keeps the Offer away. | cn-crop-model |
-| [z2x3c4v5bz/exercises-c-teaching-manual-hong-4e](https://github.com/z2x3c4v5bz/exercises-c-teaching-manual-hong-4e) | 93 | C | 書籍「C 語言教學手冊 第四版」練習題我的解答，約於 2016 年左右完成，供同為自學的夥伴參考。 | cn-crop-model |
-| [zhiwei-c/Monte-Carlo-Path-Tracing](https://github.com/zhiwei-c/Monte-Carlo-Path-Tracing) | 93 | C++ | A simple Monte Carlo path tracer based on assignment 7 of GAMES101 originally, accelerated by C++ multithreading or CUDA | cn-crop-model |
-| [agilexrobotics/limo-doc](https://github.com/agilexrobotics/limo-doc) | 92 |  |  | cn-crop-model |
-| [eiriksgata/mirai-rulateday-dice](https://github.com/eiriksgata/mirai-rulateday-dice) | 92 | Java | 利用Mirai框架的Mirai-Console开发TRPG骰子插件模板。目前集成了大部分的常用指令，并在此基础上实现更多的跑团体系优化指令。例如COC7技能详细查询、DND5e技能列表查询、DND5e怪物图鉴等。目前处于测试阶段。 | cn-crop-model |
-| [GlowingTree880/L4D2_LittlePlugins](https://github.com/GlowingTree880/L4D2_LittlePlugins) | 92 | SourcePawn | L4D2_LittlePlugins | cn-crop-model |
-| [muyaoc/mcd-grail-radar](https://github.com/muyaoc/mcd-grail-radar) | 92 | Python |  | cn-crop-model |
-| [sl1673495/react-cart](https://github.com/sl1673495/react-cart) | 92 | TypeScript | React Hook + TypeScript 深入浅出实现一个购物车（性能优化、闭包陷阱、自定义hook） | cn-crop-model |
-| [workbzw/pixoffice](https://github.com/workbzw/pixoffice) | 92 | TypeScript |  | cn-crop-model |
-| [732124645/qiwu-vue-admin](https://github.com/732124645/qiwu-vue-admin) | 91 | TypeScript | 栖梧 Qiwu：NestJS 12 + Vue 3.5 + Element Plus 全栈管理后台模板。RBAC 与数据权限、代码生成、BPMN 工作流、多租户、MCP、uni-app 移动端，MIT 协议 | cn-crop-model |
-| [afkT/DevComponent](https://github.com/afkT/DevComponent) | 91 | Kotlin | :lemon:【100% Kotlin 实现 Android 项目组件化示例代码】基于 Android JetPack + Kotlin + Coroutines + MVVM 架构（DataBinding、ViewModel、Lifecy | cn-crop-model |
-| [Bulandent/blog](https://github.com/Bulandent/blog) | 91 |  | 高级前端进阶博客，记录个人前端成长之路。包括但不限制于：es6、node、vue、小程序、浏览器、网络、设计模式、算法和数据结构、web安全、性能优化、工程化等。 | cn-crop-model |
-| [IYuanM/weft_agent](https://github.com/IYuanM/weft_agent) | 91 | Python |  | cn-crop-model |
-| [JialiangFan/movie_recommend](https://github.com/JialiangFan/movie_recommend) | 91 | HTML | 基于协同过滤和spark-als的电影推荐系统 | cn-crop-model |
-| [NetW0rK1le3r/awesome-hacking-lists](https://github.com/NetW0rK1le3r/awesome-hacking-lists) | 91 |  |  | cn-crop-model |
-| [NewYoungCode/EzUI](https://github.com/NewYoungCode/EzUI) | 91 | C++ | win32 desktop GUI framework | cn-crop-model |
-| [unitedrhino/go-cad](https://github.com/unitedrhino/go-cad) | 91 | Go | 纯 Go 实现的 DWG/DXF 解析、渲染与写出库。支持 R9～R2018 读取、六代 DWG 容器写出、DXF/JSON 转换、中文 PNG/SVG 渲染、智能拆图与标题栏识别。37 张真实图纸与 LibreDWG 金标准值级对齐 10 | cn-crop-model |
-| [vertuer/ymjh](https://github.com/vertuer/ymjh) | 91 | Python | 一梦江湖脚本，悬赏，绝学，抢东西都能用 | cn-crop-model |
-| [erbanku/awesome](https://github.com/erbanku/awesome) | 90 |  | 🌟 My Awesome Repositories List. Automatically updates by GitHub Actions on UTC 00:00 & 16:00 | cn-crop-model |
-| [sssssjw11/touxian](https://github.com/sssssjw11/touxian) | 90 | Kotlin | 偷闲 · Touxian multi-platform release repository for the desktop attention workbench and Android app | cn-crop-model |
-| [usagiring/bilibili-live-danmaku](https://github.com/usagiring/bilibili-live-danmaku) | 90 | Vue |  | cn-crop-model |
-| [wangfin/SSLDPCA-IL-FaultDetection](https://github.com/wangfin/SSLDPCA-IL-FaultDetection) | 90 | Python | Semi-Supervised Density Peak Clustering Algorithm, Incremental Learning, Fault Detection（基于半监督密度聚类+增量学习的故障诊断） | cn-crop-model |
-| [wkgcass/Chara](https://github.com/wkgcass/Chara) | 90 | Java | Desktop anime characters implemented with JavaFX. JavaFX实现的桌面二次元角色。 | cn-crop-model |
-| [Charmve/PaperWeeklyAI](https://github.com/Charmve/PaperWeeklyAI) | 89 | Jupyter Notebook | 📚「@MaiweiAI」Studying papers in the fields of computer vision, NLP, and machine learning algorithms every week. | cn-crop-model |
-| [cristianoc20/Rebar_Detection](https://github.com/cristianoc20/Rebar_Detection) | 89 | Python | 钢筋数量识别 baseline 0.98336 | cn-crop-model |
-| [Illurin/VulkanGraphicsEngine](https://github.com/Illurin/VulkanGraphicsEngine) | 89 | C++ | 基于 Vulkan 的渲染引擎框架 | cn-crop-model |
-| [jeffrey86/100-interview-for-deeplearning-learning](https://github.com/jeffrey86/100-interview-for-deeplearning-learning) | 89 |  | 百面深度学习-学习 | cn-crop-model |
-| [lshhhhhhh/ai-school-op](https://github.com/lshhhhhhh/ai-school-op) | 89 | Python | AI 校园版《败犬女主太多了！》OP 制作过程：分镜、MiniMax H3 逐镜人物替换、拼接、超分；18 位 AI 娘人设与完整演员表 | cn-crop-model |
-| [luyixdu/ZYNQ_ov5640_hdmi_frame_difference](https://github.com/luyixdu/ZYNQ_ov5640_hdmi_frame_difference) | 89 | C | 帧差法运动目标检测，基于ZYNQ7020 | cn-crop-model |
-| [woshidandan/IAA_Tutorial](https://github.com/woshidandan/IAA_Tutorial) | 89 |  | 实验室【外部】美学课题组入门学习材料，加入课题组后，会有更详细的内部学习资料。 | cn-crop-model |
-| [wuyhong715/rikkahub-agent-pure](https://github.com/wuyhong715/rikkahub-agent-pure) | 89 | Kotlin | RikkaHub Agent · Pure — an Android AI agent that survives long runs. Independent hardening pass on the rikkahub on-devic | cn-crop-model |
-| [bayshier/open-source-games-zh](https://github.com/bayshier/open-source-games-zh) | 88 | Python | 开源游戏清单中文版 &#124; 250+ 开源游戏与商业游戏开源重制版合集 · 基于 bobeff/open-source-games（CC0） | cn-crop-model |
-| [code-ant/z7x-adb](https://github.com/code-ant/z7x-adb) | 88 | Java | 极米 Z7X 高亮版开启 ADB 图文教程及 Android 自动开启工具 | cn-crop-model |
-| [dcloudio/native-docs](https://github.com/dcloudio/native-docs) | 88 |  | uni小程序SDK & 5+ SDK 原生开发文档 | cn-crop-model |
-| [FuryMartin/Picf](https://github.com/FuryMartin/Picf) | 88 | Python | Picf 是一款智能相册，具有人脸识别分类、人脸搜索、相似图片筛查等功能。   Picf is a smart photo album, which can classify images by face, search images wi | cn-crop-model |
-| [HasorTech/dbvisitor](https://github.com/HasorTech/dbvisitor) | 88 | Java | dbVisitor is a JDBC-based unified data access layer realizing "One API Access Any DataBase". Its Dual-Layer Architecture | cn-crop-model |
-| [liangyimingcom/Use-SageMaker_XGBoost-convert-Time-Series-into-Supervised-Learning-for-predictive-maintenance](https://github.com/liangyimingcom/Use-SageMaker_XGBoost-convert-Time-Series-into-Supervised-Learning-for-predictive-maintenance) | 88 | Jupyter Notebook | 使用SageMaker+XGBoost，将时间序列转换为监督学习，完成预测性维护的实践 | cn-crop-model |
-| [RimoChan/cotrace](https://github.com/RimoChan/cotrace) | 88 | Python | 【cotrace】同事追踪器！ | cn-crop-model |
-| [tyson-hu/RazerBlade15-Base-Model-Hackintosh_macOS_Sonoma](https://github.com/tyson-hu/RazerBlade15-Base-Model-Hackintosh_macOS_Sonoma) | 88 | C++ | 一个关于RazerBlade15的黑苹果efi分享，macOS Big Sur/Monterey/Ventura/Sonoma的安装教程，以及一些优化分享。 | cn-crop-model |
-| [aitimos/pi-tab](https://github.com/aitimos/pi-tab) | 87 | HTML | 在浏览器中运行 Pi Agent。基于 Pi Durable，支持书签注入、Chrome 扩展、持久化会话和页面操作。Run Pi Agent in your browser with bookmarks or a Chrome exten | cn-crop-model |
-| [bbbestb/wuxianab1](https://github.com/bbbestb/wuxianab1) | 87 |  | 最好用的VPN梯子排行榜：电脑梯子 翻墙、免费翻墙、免费科学上网、免费节点、免费梯子、免费ss/v2ray/trojan节点、蓝灯、谷歌商店、翻墙梯子 | cn-crop-model |
-| [Hymwgk/PointNetGPD](https://github.com/Hymwgk/PointNetGPD) | 87 | Python | PointNetGPD实验复现与注释 | cn-crop-model |
-| [jeecgboot/JeecgBoot-vue3](https://github.com/jeecgboot/JeecgBoot-vue3) | 87 | Vue | 🔥JeecgBoot-Vue3版前端源码，采用 Vue3.0+TypeScript+Vite+Ant-Design-Vue等新技术方案，包括二次封装组件、utils、hooks、动态菜单、权限校验、按钮级别权限控制等功能。 是JeecgBo | cn-crop-model |
-| [Renshuxian-ai/Cocos-ai-copilot](https://github.com/Renshuxian-ai/Cocos-ai-copilot) | 87 |  |  | cn-crop-model |
-| [SuperIceCN/BlocklyNukkit](https://github.com/SuperIceCN/BlocklyNukkit) | 87 | JavaScript | 运行在nukkit服务器上的图形化插件制作器和JavaScript、python、Lua、PHP多语言解释器 | cn-crop-model |
-| [tianfeng66/psd-font-pack](https://github.com/tianfeng66/psd-font-pack) | 87 | Swift | Mac 上一键打包 PSD 用到的字体：检测缺失、自动补齐（Adobe 自带 / 本地字体库 / 免费字体下载），和 PSD 一起打成 zip | cn-crop-model |
-| [woodwhales/woodwhales-music](https://github.com/woodwhales/woodwhales-music) | 87 | Java | 基于 SpringBoot 开发的超简洁音乐播放器 | cn-crop-model |
-| [yzx-66/Java-CS-Record](https://github.com/yzx-66/Java-CS-Record) | 87 | Java | 记录准备春招实习过程中，学习与复习的知识（模块化整理，非面试题速成）。注：暂停更新，后续请移步博客 | cn-crop-model |
-| [0v3rride/Enum4LinuxPy](https://github.com/0v3rride/Enum4LinuxPy) | 86 | Python | Everyone's favorite SMB/SAMBA/CIFS enumeration tool ported over to Python. | mdl-lpy |
-| [sublimelsp/LSP-pylsp](https://github.com/sublimelsp/LSP-pylsp) | 86 | Shell | Convenience package for the Python Language Server | mdl-lpy |
-| [SummerRainCity/Unity3D-DrivingTestSimulation](https://github.com/SummerRainCity/Unity3D-DrivingTestSimulation) | 86 | C# | Unity3D Project - Subject two driving test simulation（Unity3D项目，科目二驾考模拟游戏） | cn-crop-model |
-| [ddouworld/mcd-menu-stage](https://github.com/ddouworld/mcd-menu-stage) | 85 | HTML | 麦麦出场图鉴：基于麦当劳 MCP 的预算选餐 Skill，先领券再推荐，剪影猜谜 HTML 菜单与 PNG 海报导出。 | cn-crop-model |
-| [maguangzu/Parking-Management-System](https://github.com/maguangzu/Parking-Management-System) | 85 | Java | SpringBoot停车场管理系统，原文地址：https://github.com/981011512/-- | cn-crop-model |
-| [stephenwang1011/leapauto](https://github.com/stephenwang1011/leapauto) | 85 | Kotlin | 零跑智控APP源代码 | cn-crop-model |
-| [yan-david-1/Tricks-about-analog-RF-IC-design](https://github.com/yan-david-1/Tricks-about-analog-RF-IC-design) | 85 |  |  | cn-crop-model |
-| [ad775/chengdu-IT](https://github.com/ad775/chengdu-IT) | 84 |  | 成都还不错的IT互联网公司 | cn-crop-model |
-| [ADNPolymerase/ha-appliance-card](https://github.com/ADNPolymerase/ha-appliance-card) | 84 | JavaScript | Animated Lovelace cards for 72 home appliances: laundry, kitchen, heating, thermostats, ventilation, humidifiers, robots | soil-carbon-crop |
-| [Alex-D-C/SiliCoDraw](https://github.com/Alex-D-C/SiliCoDraw) | 84 | HTML | Draw scientific figures in silico, together with your AI assistant.    Vibe code (with Claude Code) project for a free f | soil-carbon-crop |
-| [aql123/2021movie](https://github.com/aql123/2021movie) | 84 | Python | 电影推荐系统 | cn-crop-model |
-| [Jackpopc/DiveIntoCV](https://github.com/Jackpopc/DiveIntoCV) | 84 |  | Hands on computer vision with Tensorflow | cn-crop-model |
-| [jackychancjcjcj/Competition_notebook](https://github.com/jackychancjcjcj/Competition_notebook) | 84 |  | 数据竞赛笔记fork | cn-crop-model |
-| [jash-git/modern-cpp-tutorial](https://github.com/jash-git/modern-cpp-tutorial) | 84 | C++ | 《现代C++教程》&#91;modern-cpp-tutorial&#93; | cn-crop-model |
-| [lijinghai/WarmSearch](https://github.com/lijinghai/WarmSearch) | 84 |  | 🏫 失物招领网站 (SpringBoot + MybatisPlus + JWT) 实现前后端分离项目的后台管理系统 | cn-crop-model |
-| [lixiaoxiao9888-create/xuanhuan-combat-director](https://github.com/lixiaoxiao9888-create/xuanhuan-combat-director) | 84 | Python | 玄幻仙侠高燃打斗分镜提示词生成智能体 V2.6.0 Ultimate · Xuanhuan Combat Director — 电影工业级动作动力学 + 特效尺度几何 + 全量招式物理参数库与角色场景预设，适配 Seedance 2.5 / | cn-crop-model |
-| [zer0yu/How-to-Hack-Like-a-Pornstar](https://github.com/zer0yu/How-to-Hack-Like-a-Pornstar) | 84 |  | 《How to Hack Like a Pornstar》中文翻译 | cn-crop-model |
-| [zhutoumeme/mcd-git](https://github.com/zhutoumeme/mcd-git) | 84 | Python | 用 git 命令点麦当劳：add 放购物车，rebase 凑最省，push 确认后才下单；card 生成 1024 吃麦贡献图（3D 汉堡天际线 / 年度小票）。基于麦当劳 MCP Server，附 --demo 无 Token 试玩和 A | cn-crop-model |
-| [jweny/pocassistdb](https://github.com/jweny/pocassistdb) | 83 |  | database of pocassist（漏洞库） | cn-crop-model |
-| [NewLifeX/NewLife.Zero](https://github.com/NewLifeX/NewLife.Zero) | 83 | C# | 零代，项目脚手架，包括Web应用、WebApi接口、微服务、控制台、定时调度任务、大数据计算、物联网等项目模板 | cn-crop-model |
-| [ShaneLiu04/Stanford-CS336](https://github.com/ShaneLiu04/Stanford-CS336) | 83 | Python | 面向面试的Stanford CS336: Language Modeling from Scratch | cn-crop-model |
-| [3091485956-png/Vibe_helper](https://github.com/3091485956-png/Vibe_helper) | 82 | Shell | 从一句话产品想法到可开工交付包的 Agent Skill 套件，1 全流程 + 5 单点，中英双语 · Bilingual PM skill suite: from a one-sentence idea to a development- | cn-crop-model |
-| [BTDLOZC-SJTU/CompetitionTianChi_newsRecommendation](https://github.com/BTDLOZC-SJTU/CompetitionTianChi_newsRecommendation) | 82 | Jupyter Notebook | 天池大赛——新闻推荐场景下的用户行为预测挑战赛，SOLO赛，B榜排名5/5338 | cn-crop-model |
-| [doremy1203/doremy.float.phone](https://github.com/doremy1203/doremy.float.phone) | 82 | TypeScript |  | cn-crop-model |
-| [fanhuibin/zhaoxinpms](https://github.com/fanhuibin/zhaoxinpms) | 82 | JavaScript | 《肇新智慧物业》是一个免费开源的小型物业管理系统，涵盖停车、安保、客服、工单、收费、财务、办公自动化等模块，目标是构建一个软硬件一体的智慧物业解决方案。 | cn-crop-model |
-| [lppllppl920/DenseDescriptorLearning-Pytorch](https://github.com/lppllppl920/DenseDescriptorLearning-Pytorch) | 82 | Python | Official Repo for the paper "Extremely Dense Point Correspondences using a Learned Feature Descriptor" (CVPR 2020) | mdl-lpy |
-| [miaolapd/KF_Online_Assistant](https://github.com/miaolapd/KF_Online_Assistant) | 82 | JavaScript | KFOL必备！为绯月ScarletMoon论坛增加了大量人性化、自动化的功能…… | cn-crop-model |
-| [raining0109/Operating-System-Notes](https://github.com/raining0109/Operating-System-Notes) | 82 |  | 操作系统学习笔记 | cn-crop-model |
-| [StarSea99/starsea-mall](https://github.com/StarSea99/starsea-mall) | 82 | JavaScript | 基于springboot +thymeleaf 的小米商城管理系统 | cn-crop-model |
-| [fzls/dnf_calc](https://github.com/fzls/dnf_calc) | 81 | Python | 本计算器基于dawnclass所写(https://github.com/dawnclass/DF_Calculator) 、韩械汉化并加入国服特色的一键史诗搭配计算器，在其上进行了一些性能优化、扩展功能、易用性改动及bugfix。 | cn-crop-model |
-| [hayatky/sdr-dtv-poc](https://github.com/hayatky/sdr-dtv-poc) | 81 | Python | Experimental SDR digital TV receiver PoC with a web UI for channel scanning, viewing, and short TS recordings. | cn-crop-model |
-| [inspursoft/DevOps](https://github.com/inspursoft/DevOps) | 81 | Mustache | 信通院DevOps能力成熟度评估认证相关的文档、工具、流程以及经验。欢迎在Issue区提问，我们会尽快回答。 | cn-crop-model |
-| [KlearThink/ui-ux-designer-roadmap-2020](https://github.com/KlearThink/ui-ux-designer-roadmap-2020) | 81 |  | 成為 2020 UI UX Designer Roadmap | cn-crop-model |
-| [linksdl/meta-project-self_driving_cars_resources](https://github.com/linksdl/meta-project-self_driving_cars_resources) | 81 | HTML | This project for self-driving cars learning | cn-crop-model |
-| [ayss2188/custom-font-switcher](https://github.com/ayss2188/custom-font-switcher) | 80 | Shell |  | cn-crop-model |
-| [kepeihong/data](https://github.com/kepeihong/data) | 80 |  | Java架构师核心资料持续更新中，喜欢的同学点一下星星 | cn-crop-model |
-| [oxomkbk/Furnish](https://github.com/oxomkbk/Furnish) | 80 | HTML | Web装修设计工具，集 2D 平面布置与 three.js 3D 漫游于一体，内置 12 套户型、多方案管理与自定义家具库，支持多选编辑、对齐吸附、碰撞检查及三语暗色模式。 | cn-crop-model |
-| [sunnysky123/hongguo-web](https://github.com/sunnysky123/hongguo-web) | 80 | JavaScript | 红果短剧网页版 · 自托管 Node.js 播放器：纯 JS 实现接口签名与 CENC 解密，浏览器直接播放 / 批量下载，零第三方依赖，含 7 平台发行包。 | cn-crop-model |
-| [LKKlein/AI-Insects-Challenge](https://github.com/LKKlein/AI-Insects-Challenge) | 79 | Python | AI识虫练习赛第二名代码分享 | cn-crop-model |
-| [Mint-ARK/Alpha-Persei-Cluster](https://github.com/Mint-ARK/Alpha-Persei-Cluster) | 79 | Python | 深空之眼单机服务器（私服）。尽力构建一个服务器让游戏再次运行。欢迎反馈问题！ | cn-crop-model |
-| [sanduword/go-live-stream-ai](https://github.com/sanduword/go-live-stream-ai) | 79 | Go | 基于 Goland + Gin + Logrus+ OpenCv 4 + WebSocket + YoloV4 + Redis + Vue 3 的直播流（支持RTSP、RTMP、FLV、HLS）在线场景智能识别系统 | cn-crop-model |
-| [Sixerrr/FundamentalsOfComputerGraphics4_Chinese](https://github.com/Sixerrr/FundamentalsOfComputerGraphics4_Chinese) | 79 |  | 计算机图形学原理第四版中文翻译，欢迎同好加入翻译小分队 | cn-crop-model |
-| [wlgys8/GPUClothSimulationLearn](https://github.com/wlgys8/GPUClothSimulationLearn) | 79 | C# | Unity GPU布料物理模拟入门 | cn-crop-model |
-| [yuhche/Iris_Landmarks_PyTorch](https://github.com/yuhche/Iris_Landmarks_PyTorch) | 79 | Python | Iris landmarks localization. | mdl-lpy |
-| [ghosthamlet/gpt2-ml-torch](https://github.com/ghosthamlet/gpt2-ml-torch) | 78 | Python | Pytorch model for https://github.com/imcaspar/gpt2-ml | cn-crop-model |
-| [Jamie-Yang/weekly](https://github.com/Jamie-Yang/weekly) | 78 |  | 「前端见闻」周刊 - 收集前端领域的优质文章与新鲜工具（最新发布 2024-05-18） | cn-crop-model |
-| [tzfun/jvmm](https://github.com/tzfun/jvmm) | 78 | Java | jvmm是一个Java虚拟机和主机服务式监控工具，可快速接入Prometheus和Grafana，支持生成火焰图、Java代码热更、反编译等功能。 | cn-crop-model |
-| [WangZhenqing-RS/2021Tianchi_RS](https://github.com/WangZhenqing-RS/2021Tianchi_RS) | 78 | Python | 2021全国数字生态创新大赛-智能算法 | cn-crop-model |
-| [xudahua520/guoapp](https://github.com/xudahua520/guoapp) | 78 |  | 红果鉴/真果鉴 多端短剧应用源码镜像（GitHub Actions 构建） | cn-crop-model |
-| [d2l-ai/d2l-pytorch-colab](https://github.com/d2l-ai/d2l-pytorch-colab) | 77 | Jupyter Notebook | Automatically Generated Notebooks for Colab | mdl-lpy |
-| [Daoming-Chen/Uob_Robotics](https://github.com/Daoming-Chen/Uob_Robotics) | 77 | Jupyter Notebook | My robotics(Msc) notes from the university of bristol | cn-crop-model |
-| [handsomekai924/jobpilot](https://github.com/handsomekai924/jobpilot) | 77 | Python | BOSS 直聘自动投递系统 —— 登录、抓取职位、简历匹配、生成招呼语、一键投递，一条航段跑通。 | cn-crop-model |
-| [honxi1/Endfield-Poser](https://github.com/honxi1/Endfield-Poser) | 77 | C++ |  | cn-crop-model |
-| [kuhung/The-Managers-Path-CN](https://github.com/kuhung/The-Managers-Path-CN) | 77 |  | 技术领导者之路中文翻译 A Guide for Tech Leaders Navigating Growth & Change | cn-crop-model |
-| [lc82111/Active-Contour-Loss-pytorch](https://github.com/lc82111/Active-Contour-Loss-pytorch) | 77 | Jupyter Notebook | An unofficial pytorch implementation for  "Learning Active Contour Models for Medical Image Segmentation" by Chen, Xu, e | mdl-lpy |
-| [QuantEcon/lecture-python-programming](https://github.com/QuantEcon/lecture-python-programming) | 77 | JavaScript | Python Programming for Finance and Economics | mdl-lpy |
-| [RT-Thread/RT-AK](https://github.com/RT-Thread/RT-AK) | 77 | C | RT-Thread AI Kit | cn-crop-model |
-| [yukitsukai47/PenetrationTesting_cheatsheet](https://github.com/yukitsukai47/PenetrationTesting_cheatsheet) | 77 |  |  | cn-crop-model |
-| [bing-framework/Bing.MockData](https://github.com/bing-framework/Bing.MockData) | 76 | C# | 这是一个创建随机数据的简单生成器。可进行自定义配置，可生成城市、IP地址、MAC地址、Email地址、文章段落、手机号码、身份证号码、姓名、英文名等。 | cn-crop-model |
-| [BJLIYANLIANG/Security_Service_Interview](https://github.com/BJLIYANLIANG/Security_Service_Interview) | 76 |  | 安全面试经验汇总 (80+篇) | cn-crop-model |
-| [DeepVAC/TorchPod](https://github.com/DeepVAC/TorchPod) | 76 | Shell | 跨平台的容器化Linux桌面环境 | cn-crop-model |
-| [DongDavid/2020-House-purchase-record-in-Hangzhou](https://github.com/DongDavid/2020-House-purchase-record-in-Hangzhou) | 76 |  | 在杭州买房子的记录 | cn-crop-model |
-| [Router0824/OpsPilot-AI](https://github.com/Router0824/OpsPilot-AI) | 76 | TypeScript | 开源 AI 运营工作台：将会议、文档与项目动态转化为知识、决策、任务、风险、自动化工作流和组织记忆。 | cn-crop-model |
-| [seanys/CUMCM2020-Desert-Game](https://github.com/seanys/CUMCM2020-Desert-Game) | 76 | TeX | 2020数学建模国赛B题沙漠游戏，同济经管小组论文介绍、源码、Latex论文，全国一等奖 | cn-crop-model |
-| [sixtysevenlf/dsh-skill-blender-modeling](https://github.com/sixtysevenlf/dsh-skill-blender-modeling) | 76 |  | DSH skill v1.0 · Blender 建模与装配流程：多 Agent 分工范式（冻结 spec/写作用域/接口表）、参考图形体还原、六条必踩的坑、十道数值门装配审计；23 条配方；配套插件 dsh-blender-plugin | cn-crop-model |
-| [tomatoparkdao/omniailab-ai-director](https://github.com/tomatoparkdao/omniailab-ai-director) | 76 | JavaScript | OmniAiLab AI Director｜影视级全流程 AI 导演 Skill，也是会引导你做判断的决策系统：先定作品形态，再让你指定导演／摄影机／布光／美学（或交给它判断），从剧本解析到成片交付。An end-to-end AI dir | cn-crop-model |
-| [zhang943/lpn-pytorch](https://github.com/zhang943/lpn-pytorch) | 76 | Cuda |  | mdl-lpy |
-| [CPU-Code/notes](https://github.com/CPU-Code/notes) | 75 | HTML | 个人学习笔记 , 涵盖C , C++, Linux驱动, Linux内核, 嵌入式, 数据结构, 算法, QT, Android安卓, 音视频, 物联网 , 正在逐步更新 , 使用的typora编辑 , 大家可以使用 typora 打开查看 | cn-crop-model |
-| [eruditeLoong/jeecg-boot-iotcp](https://github.com/eruditeLoong/jeecg-boot-iotcp) | 75 | Java | 物联网平台系统 | cn-crop-model |
-| [FlyZhangY/-OpenCV-](https://github.com/FlyZhangY/-OpenCV-) | 75 | Jupyter Notebook | 本项目是基于OpenCV的人脸识别技术，将一个完整的视频中自己想要了解的某个具体的人物片段，通过将视频分割成帧并且训练需要提取人物的面部特征，通过主成分分析算法进行人脸模型清洗并通过特征脸算法进行人脸识别，将该人物从视频中识别出来并将他的片 | cn-crop-model |
-| [ISRC-CAS/c910-llvm](https://github.com/ISRC-CAS/c910-llvm) | 75 | LLVM | 平头哥玄铁C910的LLVM工具链支持，由PLCT实验室提供，非官方版本 | cn-crop-model |
-| [marmotedu/gocollect](https://github.com/marmotedu/gocollect) | 75 |  | Go项目Demo功能需求收集（会开源一个Demo涵盖所有功能展示） | cn-crop-model |
-| [newbienewbie/S7SvrSim](https://github.com/newbienewbie/S7SvrSim) | 75 | C# | S7 PLC 通讯模拟器 | cn-crop-model |
-| [Sraw/youmo-ime](https://github.com/Sraw/youmo-ime) | 75 | Kotlin | 幽默输入法 · Youmo IME: an offline Chinese input method for Android with its own pinyin engine and neural sentence reranking | cn-crop-model |
-| [zhuhu00/SLAM_Research_notes](https://github.com/zhuhu00/SLAM_Research_notes) | 75 |  | 每月SLAM论文追踪 | cn-crop-model |
-| [AharaOoO/acheng-director-skill](https://github.com/AharaOoO/acheng-director-skill) | 74 | Python | Acheng Director — 电影级导演综合引擎 · 影视工业级 AI 导演中枢 (MiniMax H3 / Seedance / 132运镜白模) | cn-crop-model |
-| [elastic/ecs-logging-python](https://github.com/elastic/ecs-logging-python) | 74 | Python |  | mdl-lpy |
-| [Tkwkrystal/bolgminiprogram](https://github.com/Tkwkrystal/bolgminiprogram) | 74 | JavaScript | 基于微信小程序云开发-文章类发布社交平台（小红书） | cn-crop-model |
-| [wanng-ide/VQA_to_multimodal_survey](https://github.com/wanng-ide/VQA_to_multimodal_survey) | 74 |  | Update 2020 | cn-crop-model |
-| [xiaour/yolo-data](https://github.com/xiaour/yolo-data) | 74 | JavaScript | 先进且稳定的企业级智能分析平台；面向企业问数、洞察分析的Data Agent，基于数据分析方法论打造可审计、可治理、可复现workflow | cn-crop-model |
-| [baibanbao/qu-ai-wei](https://github.com/baibanbao/qu-ai-wei) | 73 |  | 去 AI 味：中文写作的 AI 痕迹清理 skill。合并三家规则（含语料实测），并裁决它们互相矛盾的七处。A Claude skill for stripping AI tells from Chinese drafts. | cn-crop-model |
-| [lijinghai/MedicalSystem_uniapp](https://github.com/lijinghai/MedicalSystem_uniapp) | 73 | Vue | 医疗管理系统的app/微信小程序端 | cn-crop-model |
-| [lilymoonight/GamePadStudio](https://github.com/lilymoonight/GamePadStudio) | 73 | Python |  | cn-crop-model |
-| [Neo5093/mcd-party-buddy](https://github.com/Neo5093/mcd-party-buddy) | 73 | Python | 麦门派对搭子 PartyBuddy：基于麦当劳 MCP 的团建组织者 Skill —— 企业团餐预算搭配×满减优化×预约送达，麦麦派对/体验营一键预约。1024 程序员创意开发大赛参赛作品 | cn-crop-model |
-| [swordjs/app](https://github.com/swordjs/app) | 73 | JavaScript | 专门为互联网人打造的题解神器，神器在手，工作不愁 | cn-crop-model |
-| [xym-ee/motor-control](https://github.com/xym-ee/motor-control) | 73 | SCSS | 【笔记】电机原理、电机控制理论、电力电子技术，电机控制开源项目SimpleFOC学习。 | cn-crop-model |
-| [XYZliang/AutoZFBXiaoYuanFangYiSign](https://github.com/XYZliang/AutoZFBXiaoYuanFangYiSign) | 73 | Python | 江西高校支付宝校园防疫小程序的自动打卡Python脚本+GitHub自动打卡+云函数自动打卡 | cn-crop-model |
-| [yu1989324402/Xu](https://github.com/yu1989324402/Xu) | 73 | Java | Sure-Xu：支付宝芝麻粒生态免 root 自动化 Xposed 模块，纯协议调用，配套未来拟态纯白控制台 App。 | cn-crop-model |
-| [2908746449/hanshuang-mac](https://github.com/2908746449/hanshuang-mac) | 72 | Python | 寒霜破甲工具 · macOS 桌面版（Windows 便携版移植） | cn-crop-model |
-| [ceshihaox-dotcom/pilulier](https://github.com/ceshihaox-dotcom/pilulier) | 72 | JavaScript | 药丸 · 给 AI 伴侣用的一次性 prompt 片段：手动挑一颗，只作用下一次回复，用完即焚。零依赖 Web Component + 13 份药方。 | cn-crop-model |
-| [ftxcgwf/mcd-solver](https://github.com/ftxcgwf/mcd-solver) | 72 | Python | 基于麦当劳 MCP 的点单决策求解器：在预算、热量、钠约束下求解满足感最高的组合 | cn-crop-model |
-| [geeknull/lottery-3d](https://github.com/geeknull/lottery-3d) | 72 | TypeScript | lottery，年会抽奖程序，3D球体效果。 | cn-crop-model |
-| [Nisaka520/JevIntent](https://github.com/Nisaka520/JevIntent) | 72 | Java | 微信（FkWeChat 插件）：长按消息分析意图 / 情绪 / 回复姿态，只在本机弹提示，对方无感知 | cn-crop-model |
-| [peakui/matucode](https://github.com/peakui/matucode) | 72 | Java | 一站式学习与求职平台，集刷题、OJ、课程、面试、AI 助手、社区、协同编辑于一体。 | cn-crop-model |
-| [Z-H-Sun/tswKai](https://github.com/Z-H-Sun/tswKai) | 72 | Ruby | Tower of the Sorcerer for Windows Kai (改): Modifier of game variables and improvement of game experience | cn-crop-model |
-| [zhangkn/jd_seckill_anyi4Pythonback](https://github.com/zhangkn/jd_seckill_anyi4Pythonback) | 72 | Python | 抢茅台（备份） | cn-crop-model |
-| [bpx03/QEngine](https://github.com/bpx03/QEngine) | 71 | Cuda | Fast open-source (MIT) LLM inference engine in C++/CUDA for RTX 3090-class GPUs: Qwen3.8-Flash-Next (~1,000 tok/s with 8 | mdl-expert-n |
-| [dudu555-djiao/codex-workbuddy-gateway](https://github.com/dudu555-djiao/codex-workbuddy-gateway) | 71 | TypeScript | Local MCP gateway for directing and reviewing WorkBuddy desktop tasks from Codex | cn-crop-model |
-| [gaorenyes/gaorenyes.github.io](https://github.com/gaorenyes/gaorenyes.github.io) | 71 | JavaScript | 高人有术，超级辅助。八字排盘，阳历，阴历，公历，农历，佛历，道历，寿星天文历。 | cn-crop-model |
-| [Hermesfuxi/eagle](https://github.com/Hermesfuxi/eagle) | 71 | Java | 基于flink的电商实时数据分析、推荐、风控项目 | cn-crop-model |
 
-The 72970 remaining candidates, with fewer stars, are in `catalog/repositories.json`.
+The 78969 remaining candidates, with fewer stars, are in `catalog/repositories.json`.
