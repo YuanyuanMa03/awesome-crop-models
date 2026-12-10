@@ -1,29 +1,29 @@
 {
   "all_github_coverage_verified": false,
-  "attempted_at": "2026-12-09T16:39:23Z",
+  "attempted_at": "2026-12-10T18:06:14Z",
   "coverage_gaps": {
     "historical": 338,
-    "recent": 74
+    "recent": 75
   },
-  "finished_at": "2026-12-09T16:45:59Z",
-  "last_healthy_at": "2026-12-09T16:39:23Z",
+  "finished_at": "2026-12-10T18:12:59Z",
+  "last_healthy_at": "2026-12-10T18:06:14Z",
   "last_historical_pass_at": null,
   "maintainer_accounts": {
     "cycle": 14,
-    "new_repositories": 124,
-    "observed_at": "2026-12-09T16:39:23Z",
-    "pages": 10,
-    "remaining_accounts_or_pages": 5
+    "new_repositories": 23,
+    "observed_at": "2026-12-10T18:06:14Z",
+    "pages": 5,
+    "remaining_accounts_or_pages": 0
   },
-  "new_repository_identities": 5999,
+  "new_repository_identities": 6140,
   "owner_listing_gaps": 0,
   "pending_search_jobs": {
     "historical": 8,
     "recent": 4
   },
-  "previous_healthy_at": "2026-12-08T14:22:44Z",
+  "previous_healthy_at": "2026-12-09T16:39:23Z",
   "recent_search": {
-    "completed_windows": 588,
+    "completed_windows": 590,
     "coverage_gaps": [
       {
         "cycle": 2,
@@ -734,6 +734,16 @@
         "reason": "result_count_changed",
         "reported_total": 924,
         "start": "2026-10-10T06:39:11Z"
+      },
+      {
+        "cycle": 2,
+        "end": "2026-10-12T03:39:10Z",
+        "page": 3,
+        "previous_total": 709,
+        "query_id": "cn-crop-model",
+        "reason": "result_count_changed",
+        "reported_total": 710,
+        "start": "2026-10-11T16:24:11Z"
       }
     ],
     "coverage_note": "Completion means this query plan was traversed. GitHub search is mutable, may omit repositories, and does not prove coverage of all GitHub.",
@@ -741,22 +751,22 @@
     "cycle_end": "2026-10-22T11:09:10Z",
     "cycle_start": "2026-09-22T11:09:10Z",
     "cycle_started_at": "2026-10-22T11:09:10Z",
-    "discovered_repositories": 1700,
-    "observed_at": "2026-12-09T16:39:23Z",
+    "discovered_repositories": 1655,
+    "observed_at": "2026-12-10T18:06:14Z",
     "plan_completed": false,
     "remaining_jobs": 4,
     "requests": 20,
     "status": "partial",
-    "unresolved_gap_count": 74
+    "unresolved_gap_count": 75
   },
   "refresh": {
     "checked_repositories": 40,
-    "known_identities": 90059,
+    "known_identities": 96058,
     "new_repositories": 0,
-    "observed_at": "2026-12-09T16:39:23Z",
+    "observed_at": "2026-12-10T18:06:14Z",
     "seed_count": 15291
   },
   "requests": 160,
   "status": "partial_budget",
-  "tracked_repositories": 96058
+  "tracked_repositories": 102198
 }
